@@ -1,0 +1,13 @@
+{% extends 'base.html' %}{% from '_macros.html' import csrf %}{% block title %}Shortlist model{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Shortlist-likelihood model</h1><p>A scikit-learn classifier that estimates how likely a pending application is to reach the shortlist.</p></div>
+  <form method="post">{{ csrf() }}<button class="btn btn-primary btn-sm"><i class="bi bi-arrow-repeat"></i> Retrain</button></form></div>
+{% if card %}
+{% if not card.usable %}<div class="alert alert-warning"><b>Not used in the app.</b> {{ card.note }}</div>{% endif %}
+<div class="row g-3"><div class="col-lg-6"><div class="panel"><div class="panel-head"><h2>Model card</h2></div><div class="panel-body"><dl class="facts">
+  <dt>Selected model</dt><dd>{{ card.model }}</dd><dt>Training rows</dt><dd>{{ card.rows }} decided applications</dd><dt>Shortlist rate</dt><dd>{{ (card.positive_rate * 100)|round(1) }}%</dd>
+  {% for n, v in card.cv_roc_auc.items() %}<dt>{{ n }}</dt><dd>ROC-AUC {{ v[0] }} <span class="muted">± {{ v[1] }} (5-fold CV)</span></dd>{% endfor %}</dl>
+  {% if card.usable %}<p class="form-hint mb-0">{{ card.note }}</p>{% endif %}<p class="form-hint mb-0">Usability threshold: ROC-AUC ≥ {{ card.min_auc }}.</p></div></div></div>
+<div class="col-lg-6"><div class="panel"><div class="panel-head"><h2>Strongest signals</h2></div><div class="table-responsive"><table class="table"><tbody>{% for n, v in card.top_features %}<tr><td>{{ n }}</td><td class="num">{{ v }}</td></tr>{% endfor %}</tbody></table></div></div></div></div>
+{% else %}<div class="panel empty">No model trained yet. Click Retrain.</div>{% endif %}
+{% endblock %}

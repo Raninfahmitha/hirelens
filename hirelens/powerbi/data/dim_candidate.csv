@@ -1,0 +1,501 @@
+CandidateKey,CandidateID,CandidateName,Gender,City,Education,ExperienceYears,Source,ResumeScore
+1,C0001,Santhosh Ahmed,Female,Chennai,B.Tech,3.0,Company Website,66
+2,C0002,Nisha Ali,Male,Coimbatore,B.Tech,2.0,LinkedIn,60
+3,C0003,Aditya Sharma,Male,Hyderabad,M.Tech,3.0,Company Website,79
+4,C0004,Meera Joseph,Male,Mumbai,MCA,1.0,Naukri,55
+5,C0005,Imran Menon,Male,Bengaluru,B.E.,0.0,LinkedIn,61
+6,C0006,Keerthi Rao,Female,Singapore,B.Sc,1.0,LinkedIn,50
+7,C0007,Aisha Khan,Male,Pune,BCA,1.0,Indeed,62
+8,C0008,Rahul Reddy,Female,Bengaluru,B.Sc,3.0,LinkedIn,62
+9,C0009,Aisha Joseph,Female,Mumbai,MBA,1.0,Company Website,69
+10,C0010,Imran Singh,Male,Hyderabad,MBA,0.0,Naukri,54
+11,C0011,Priya Ali,Female,Chennai,M.Tech,2.0,Company Website,69
+12,C0012,Kavin Patel,Male,Mumbai,MBA,8.0,Job Fair,98
+13,C0013,Aisha Iyer,Female,Chennai,MCA,4.0,Company Website,77
+14,C0014,Priya Reddy,Male,Kochi,MBA,0.0,Naukri,42
+15,C0015,Nisha Sharma,Male,Coimbatore,MCA,0.0,Company Website,47
+16,C0016,Nisha Sharma,Female,Coimbatore,MCA,3.0,Company Website,78
+17,C0017,Fathima Khan,Male,Coimbatore,B.Tech,2.0,Indeed,56
+18,C0018,Rohan Khan,Female,Bengaluru,B.Tech,3.0,Company Website,76
+19,C0019,Keerthi Sharma,Female,Coimbatore,B.E.,0.0,Referral,42
+20,C0020,Aditya Bose,Female,Chennai,MCA,2.0,Job Fair,74
+21,C0021,Meera Iyer,Female,Chennai,BCA,3.0,Job Fair,81
+22,C0022,Harish Patel,Female,Chennai,MBA,0.0,Company Website,62
+23,C0023,Santhosh Das,Female,Hyderabad,B.Tech,0.0,LinkedIn,61
+24,C0024,Aditya Patel,Male,Pune,B.Tech,1.0,Company Website,44
+25,C0025,Harish Reddy,Female,Bengaluru,B.Sc,2.0,LinkedIn,58
+26,C0026,Keerthi Reddy,Female,Coimbatore,B.Tech,3.0,Indeed,77
+27,C0027,Rohan Iyer,Male,Bengaluru,B.Sc,5.0,Job Fair,79
+28,C0028,Aisha Kumar,Male,Mumbai,BCA,2.0,Job Fair,59
+29,C0029,Aisha Joseph,Male,Mumbai,MBA,0.0,LinkedIn,58
+30,C0030,Ananya Nair,Male,Hyderabad,MCA,3.0,Referral,69
+31,C0031,Rohan Khan,Male,Hyderabad,MBA,0.0,Job Fair,68
+32,C0032,Nisha Iyer,Male,Coimbatore,M.Tech,2.0,Indeed,50
+33,C0033,Vikram Nair,Male,Coimbatore,B.Sc,3.0,LinkedIn,63
+34,C0034,Zoya Ahmed,Male,Singapore,M.Tech,3.0,Job Fair,68
+35,C0035,Vikram Kumar,Male,Singapore,M.Tech,3.0,Referral,70
+36,C0036,Sneha Nair,Male,Coimbatore,MCA,1.0,Indeed,67
+37,C0037,Aarav Reddy,Male,Hyderabad,B.Sc,5.0,LinkedIn,90
+38,C0038,Meera Singh,Male,Singapore,BCA,1.0,Referral,65
+39,C0039,Zoya Joseph,Female,Coimbatore,M.Tech,6.0,Company Website,93
+40,C0040,Sneha Iyer,Female,Coimbatore,BCA,0.0,Company Website,53
+41,C0041,Harish Singh,Male,Kochi,MCA,0.0,LinkedIn,69
+42,C0042,Vikram Khan,Male,Pune,MCA,1.0,Naukri,57
+43,C0043,Arjun Patel,Female,Mumbai,B.E.,4.0,Referral,61
+44,C0044,Kavin Joseph,Male,Hyderabad,BCA,0.0,Company Website,54
+45,C0045,Sneha Singh,Female,Chennai,M.Tech,3.0,Naukri,77
+46,C0046,Zoya Singh,Female,Mumbai,B.E.,3.0,Referral,70
+47,C0047,Aditya Nair,Female,Chennai,MCA,1.0,LinkedIn,62
+48,C0048,Keerthi Kumar,Male,Singapore,B.Sc,3.0,Naukri,61
+49,C0049,Aarav Das,Female,Bengaluru,MBA,3.0,Naukri,59
+50,C0050,Zoya Das,Female,Kochi,B.E.,4.0,Company Website,63
+51,C0051,Meera Joseph,Female,Bengaluru,B.Sc,4.0,Referral,83
+52,C0052,Fathima Sharma,Male,Chennai,M.Tech,1.0,Indeed,61
+53,C0053,Fathima Ali,Male,Kochi,MBA,4.0,Company Website,73
+54,C0054,Imran Das,Male,Mumbai,MCA,8.0,Indeed,96
+55,C0055,Vikram Singh,Female,Kochi,B.Tech,0.0,Naukri,61
+56,C0056,Aarav Sharma,Male,Bengaluru,B.E.,0.0,Indeed,56
+57,C0057,Keerthi Nair,Male,Coimbatore,BCA,2.0,Indeed,68
+58,C0058,Ananya Rao,Female,Mumbai,BCA,2.0,Indeed,69
+59,C0059,Priya Reddy,Female,Kochi,B.E.,1.0,Indeed,64
+60,C0060,Santhosh Reddy,Male,Hyderabad,MCA,0.0,Indeed,50
+61,C0061,Santhosh Menon,Female,Singapore,BCA,4.0,LinkedIn,88
+62,C0062,Zoya Khan,Female,Mumbai,B.E.,2.0,LinkedIn,52
+63,C0063,Kavin Menon,Female,Kochi,BCA,4.0,Job Fair,81
+64,C0064,Imran Rao,Male,Bengaluru,MBA,3.0,LinkedIn,75
+65,C0065,Ananya Singh,Female,Coimbatore,B.Tech,3.0,Indeed,98
+66,C0066,Santhosh Bose,Male,Mumbai,B.E.,4.0,Naukri,78
+67,C0067,Zoya Kumar,Male,Kochi,B.Tech,1.0,Company Website,55
+68,C0068,Aisha Khan,Female,Mumbai,B.Sc,7.0,LinkedIn,70
+69,C0069,Rohan Nair,Female,Kochi,MCA,1.0,Job Fair,70
+70,C0070,Rohan Sharma,Male,Pune,B.Sc,1.0,Company Website,63
+71,C0071,Fathima Menon,Male,Chennai,M.Tech,2.0,Company Website,59
+72,C0072,Priya Reddy,Female,Mumbai,B.E.,0.0,Referral,54
+73,C0073,Vikram Ahmed,Male,Bengaluru,BCA,1.0,LinkedIn,56
+74,C0074,Vikram Khan,Male,Kochi,B.E.,1.0,Referral,72
+75,C0075,Keerthi Ali,Male,Mumbai,M.Tech,3.0,Naukri,55
+76,C0076,Nisha Joseph,Male,Pune,MCA,3.0,Referral,85
+77,C0077,Harish Das,Male,Kochi,B.Sc,1.0,Company Website,45
+78,C0078,Rahul Sharma,Male,Kochi,M.Tech,2.0,LinkedIn,82
+79,C0079,Arjun Iyer,Male,Pune,B.Sc,0.0,Company Website,43
+80,C0080,Aarav Kumar,Male,Bengaluru,MBA,6.0,Referral,72
+81,C0081,Priya Patel,Female,Singapore,B.Sc,5.0,Indeed,64
+82,C0082,Vikram Menon,Female,Pune,M.Tech,0.0,Company Website,59
+83,C0083,Kavin Ahmed,Male,Hyderabad,B.Sc,2.0,LinkedIn,59
+84,C0084,Aarav Das,Female,Pune,B.E.,5.0,Referral,66
+85,C0085,Zoya Reddy,Female,Kochi,MBA,2.0,Naukri,70
+86,C0086,Meera Nair,Male,Chennai,B.Tech,3.0,Indeed,61
+87,C0087,Ananya Ali,Female,Hyderabad,B.E.,4.0,Naukri,68
+88,C0088,Keerthi Sharma,Male,Coimbatore,M.Tech,1.0,Naukri,68
+89,C0089,Zoya Bose,Male,Mumbai,MBA,4.0,Company Website,78
+90,C0090,Aisha Reddy,Male,Bengaluru,B.E.,1.0,Company Website,52
+91,C0091,Ananya Joseph,Male,Coimbatore,B.Tech,2.0,Job Fair,63
+92,C0092,Ananya Menon,Male,Mumbai,BCA,3.0,LinkedIn,65
+93,C0093,Zoya Kumar,Female,Singapore,MBA,4.0,LinkedIn,82
+94,C0094,Kavin Joseph,Female,Hyderabad,B.E.,2.0,Naukri,70
+95,C0095,Vikram Khan,Female,Hyderabad,M.Tech,2.0,Naukri,73
+96,C0096,Vikram Kumar,Female,Chennai,MBA,3.0,LinkedIn,69
+97,C0097,Nisha Das,Female,Bengaluru,BCA,1.0,Company Website,76
+98,C0098,Ananya Ali,Male,Mumbai,M.Tech,5.0,Referral,87
+99,C0099,Rohan Ahmed,Male,Singapore,B.Tech,2.0,Company Website,54
+100,C0100,Kavin Ahmed,Male,Pune,MCA,0.0,LinkedIn,71
+101,C0101,Divya Patel,Male,Singapore,BCA,4.0,Naukri,84
+102,C0102,Ananya Ahmed,Male,Bengaluru,B.Tech,3.0,LinkedIn,62
+103,C0103,Fathima Iyer,Female,Pune,M.Tech,3.0,Naukri,78
+104,C0104,Aarav Das,Male,Singapore,M.Tech,0.0,LinkedIn,42
+105,C0105,Arjun Patel,Female,Mumbai,B.E.,1.0,Company Website,55
+106,C0106,Aisha Patel,Female,Coimbatore,MBA,4.0,Indeed,74
+107,C0107,Harish Sharma,Male,Bengaluru,B.Tech,2.0,Indeed,62
+108,C0108,Zoya Kumar,Female,Mumbai,B.Tech,5.0,Company Website,84
+109,C0109,Priya Patel,Male,Coimbatore,B.Sc,0.0,Naukri,44
+110,C0110,Imran Bose,Female,Coimbatore,MBA,2.0,Referral,74
+111,C0111,Zoya Ali,Male,Pune,MCA,3.0,Referral,70
+112,C0112,Rohan Khan,Female,Bengaluru,BCA,1.0,Indeed,74
+113,C0113,Rahul Reddy,Female,Bengaluru,MCA,2.0,Referral,74
+114,C0114,Imran Khan,Male,Hyderabad,MCA,2.0,Naukri,53
+115,C0115,Meera Khan,Male,Singapore,MCA,0.0,Naukri,58
+116,C0116,Arjun Das,Male,Singapore,B.Tech,4.0,Referral,85
+117,C0117,Rahul Kumar,Male,Chennai,MCA,2.0,Referral,62
+118,C0118,Harish Singh,Female,Singapore,M.Tech,3.0,Job Fair,60
+119,C0119,Arjun Nair,Female,Mumbai,B.Sc,3.0,Indeed,70
+120,C0120,Divya Reddy,Male,Pune,MBA,2.0,Indeed,65
+121,C0121,Harish Nair,Female,Bengaluru,MCA,5.0,Indeed,83
+122,C0122,Ananya Singh,Female,Hyderabad,B.Sc,2.0,Job Fair,48
+123,C0123,Aisha Ahmed,Male,Hyderabad,B.Sc,3.0,Company Website,72
+124,C0124,Meera Khan,Male,Coimbatore,MBA,0.0,Job Fair,66
+125,C0125,Zoya Patel,Male,Kochi,B.Sc,5.0,Referral,78
+126,C0126,Meera Sharma,Female,Kochi,MBA,6.0,Naukri,98
+127,C0127,Aisha Ahmed,Male,Hyderabad,BCA,4.0,Naukri,84
+128,C0128,Aisha Reddy,Male,Bengaluru,BCA,4.0,Indeed,56
+129,C0129,Rahul Singh,Male,Hyderabad,M.Tech,2.0,Naukri,71
+130,C0130,Imran Sharma,Female,Mumbai,M.Tech,6.0,LinkedIn,73
+131,C0131,Aarav Das,Male,Chennai,MCA,0.0,Company Website,55
+132,C0132,Harish Singh,Female,Pune,MCA,0.0,LinkedIn,54
+133,C0133,Nisha Rao,Female,Kochi,M.Tech,3.0,LinkedIn,62
+134,C0134,Rahul Sharma,Male,Singapore,MBA,2.0,LinkedIn,74
+135,C0135,Aditya Joseph,Male,Coimbatore,B.Sc,1.0,LinkedIn,50
+136,C0136,Imran Bose,Male,Coimbatore,B.Tech,2.0,Indeed,53
+137,C0137,Meera Nair,Female,Kochi,B.E.,6.0,Company Website,82
+138,C0138,Divya Das,Male,Mumbai,B.Sc,3.0,Indeed,78
+139,C0139,Zoya Menon,Male,Chennai,MBA,2.0,LinkedIn,63
+140,C0140,Imran Nair,Male,Bengaluru,B.E.,1.0,LinkedIn,52
+141,C0141,Aarav Rao,Female,Bengaluru,M.Tech,0.0,Referral,67
+142,C0142,Kavin Sharma,Female,Pune,MCA,3.0,Job Fair,73
+143,C0143,Arjun Singh,Male,Hyderabad,BCA,2.0,Job Fair,53
+144,C0144,Rahul Iyer,Male,Hyderabad,M.Tech,1.0,Company Website,47
+145,C0145,Aditya Rao,Male,Singapore,B.Sc,0.0,Referral,46
+146,C0146,Imran Menon,Male,Pune,BCA,3.0,Naukri,75
+147,C0147,Priya Patel,Male,Hyderabad,M.Tech,1.0,Naukri,60
+148,C0148,Rahul Menon,Male,Singapore,B.E.,1.0,Job Fair,71
+149,C0149,Santhosh Kumar,Female,Bengaluru,MCA,5.0,Referral,68
+150,C0150,Meera Ali,Female,Mumbai,B.Tech,2.0,Company Website,63
+151,C0151,Fathima Ali,Female,Mumbai,BCA,1.0,Referral,51
+152,C0152,Rohan Iyer,Male,Hyderabad,MCA,1.0,Indeed,55
+153,C0153,Sneha Iyer,Female,Kochi,B.Sc,0.0,Indeed,58
+154,C0154,Arjun Ahmed,Male,Singapore,MCA,3.0,LinkedIn,69
+155,C0155,Ananya Ahmed,Female,Singapore,B.E.,1.0,LinkedIn,52
+156,C0156,Kavin Nair,Male,Singapore,MBA,6.0,Naukri,98
+157,C0157,Divya Khan,Male,Kochi,BCA,1.0,Naukri,62
+158,C0158,Rohan Khan,Male,Hyderabad,B.Sc,0.0,LinkedIn,52
+159,C0159,Zoya Rao,Male,Hyderabad,BCA,4.0,Company Website,57
+160,C0160,Aarav Das,Male,Kochi,B.Sc,8.0,Company Website,78
+161,C0161,Nisha Kumar,Female,Coimbatore,MBA,1.0,Company Website,57
+162,C0162,Aisha Rao,Female,Kochi,B.Tech,1.0,Indeed,64
+163,C0163,Divya Menon,Male,Singapore,B.E.,1.0,Job Fair,79
+164,C0164,Rohan Ali,Male,Coimbatore,BCA,3.0,Job Fair,68
+165,C0165,Arjun Nair,Male,Mumbai,M.Tech,3.0,Indeed,84
+166,C0166,Nisha Kumar,Female,Kochi,B.Sc,1.0,LinkedIn,62
+167,C0167,Fathima Ali,Female,Chennai,B.E.,3.0,LinkedIn,76
+168,C0168,Priya Bose,Female,Mumbai,B.Sc,2.0,Company Website,71
+169,C0169,Zoya Sharma,Male,Kochi,M.Tech,1.0,LinkedIn,42
+170,C0170,Imran Menon,Male,Kochi,BCA,0.0,Job Fair,52
+171,C0171,Harish Nair,Female,Chennai,B.E.,4.0,Company Website,73
+172,C0172,Imran Khan,Male,Bengaluru,MBA,3.0,LinkedIn,75
+173,C0173,Meera Patel,Male,Chennai,B.Sc,3.0,Indeed,78
+174,C0174,Fathima Patel,Male,Mumbai,MCA,1.0,Company Website,64
+175,C0175,Imran Singh,Male,Singapore,MCA,5.0,Indeed,84
+176,C0176,Harish Ali,Female,Bengaluru,MCA,5.0,LinkedIn,76
+177,C0177,Santhosh Kumar,Male,Kochi,B.E.,4.0,LinkedIn,64
+178,C0178,Sneha Nair,Female,Mumbai,M.Tech,3.0,Company Website,87
+179,C0179,Rahul Khan,Male,Bengaluru,B.Tech,0.0,Job Fair,65
+180,C0180,Priya Singh,Male,Kochi,BCA,3.0,Naukri,57
+181,C0181,Nisha Iyer,Male,Coimbatore,B.E.,3.0,Naukri,74
+182,C0182,Aarav Iyer,Female,Mumbai,B.E.,1.0,LinkedIn,61
+183,C0183,Imran Iyer,Female,Chennai,B.Tech,5.0,Referral,72
+184,C0184,Rahul Menon,Female,Mumbai,B.E.,0.0,LinkedIn,51
+185,C0185,Fathima Kumar,Male,Mumbai,B.Sc,2.0,LinkedIn,72
+186,C0186,Keerthi Ali,Female,Pune,MBA,2.0,Naukri,61
+187,C0187,Vikram Iyer,Male,Hyderabad,B.Sc,0.0,Naukri,42
+188,C0188,Arjun Iyer,Female,Kochi,B.Tech,0.0,Naukri,42
+189,C0189,Zoya Rao,Female,Singapore,B.E.,2.0,Indeed,48
+190,C0190,Harish Bose,Male,Singapore,B.E.,0.0,Naukri,52
+191,C0191,Nisha Rao,Female,Kochi,B.Tech,6.0,Naukri,92
+192,C0192,Keerthi Menon,Male,Pune,B.Sc,0.0,Indeed,57
+193,C0193,Keerthi Ali,Female,Kochi,M.Tech,1.0,Job Fair,59
+194,C0194,Nisha Sharma,Female,Chennai,MBA,1.0,Referral,61
+195,C0195,Aarav Singh,Male,Kochi,B.E.,2.0,Indeed,63
+196,C0196,Zoya Singh,Male,Chennai,B.Sc,7.0,Referral,77
+197,C0197,Aisha Sharma,Male,Pune,B.Sc,2.0,LinkedIn,76
+198,C0198,Ananya Bose,Female,Kochi,BCA,5.0,LinkedIn,58
+199,C0199,Aarav Iyer,Female,Kochi,B.E.,3.0,Indeed,65
+200,C0200,Keerthi Nair,Male,Pune,M.Tech,4.0,Job Fair,63
+201,C0201,Arjun Nair,Male,Bengaluru,B.E.,3.0,Referral,60
+202,C0202,Santhosh Menon,Male,Mumbai,B.Tech,1.0,Naukri,50
+203,C0203,Rahul Rao,Male,Mumbai,M.Tech,2.0,Naukri,64
+204,C0204,Sneha Ali,Male,Bengaluru,B.Sc,2.0,LinkedIn,60
+205,C0205,Arjun Rao,Female,Bengaluru,B.Tech,3.0,Indeed,69
+206,C0206,Rahul Sharma,Female,Hyderabad,MCA,1.0,Company Website,52
+207,C0207,Ananya Patel,Male,Pune,B.Sc,0.0,Indeed,68
+208,C0208,Rohan Das,Female,Singapore,BCA,0.0,Naukri,45
+209,C0209,Aditya Reddy,Male,Hyderabad,B.Sc,4.0,Job Fair,59
+210,C0210,Kavin Ali,Male,Coimbatore,B.Tech,0.0,Company Website,47
+211,C0211,Arjun Ali,Male,Pune,B.Tech,4.0,Company Website,72
+212,C0212,Zoya Kumar,Male,Pune,BCA,7.0,Referral,93
+213,C0213,Imran Nair,Male,Pune,M.Tech,3.0,LinkedIn,68
+214,C0214,Rahul Nair,Male,Hyderabad,M.Tech,1.0,Indeed,53
+215,C0215,Aisha Khan,Female,Coimbatore,BCA,0.0,Referral,57
+216,C0216,Priya Nair,Male,Singapore,M.Tech,1.0,Company Website,65
+217,C0217,Sneha Ahmed,Female,Pune,B.E.,3.0,Company Website,76
+218,C0218,Priya Nair,Male,Coimbatore,B.E.,0.0,Indeed,42
+219,C0219,Divya Joseph,Male,Bengaluru,BCA,3.0,Indeed,60
+220,C0220,Ananya Iyer,Male,Mumbai,B.E.,0.0,Job Fair,57
+221,C0221,Fathima Menon,Female,Singapore,B.E.,5.0,Company Website,69
+222,C0222,Fathima Patel,Female,Kochi,B.E.,6.0,Indeed,79
+223,C0223,Nisha Reddy,Female,Kochi,MCA,4.0,Indeed,61
+224,C0224,Divya Singh,Female,Mumbai,B.E.,7.0,LinkedIn,86
+225,C0225,Arjun Ali,Female,Coimbatore,BCA,2.0,Job Fair,64
+226,C0226,Aisha Das,Male,Singapore,B.E.,2.0,Naukri,78
+227,C0227,Rahul Khan,Male,Hyderabad,B.Sc,4.0,Indeed,67
+228,C0228,Fathima Patel,Male,Hyderabad,B.Sc,4.0,Company Website,58
+229,C0229,Divya Ali,Male,Pune,BCA,2.0,Referral,68
+230,C0230,Sneha Joseph,Female,Chennai,MCA,3.0,Naukri,75
+231,C0231,Aisha Sharma,Male,Singapore,B.Sc,4.0,Naukri,76
+232,C0232,Divya Reddy,Female,Hyderabad,B.Tech,3.0,Referral,69
+233,C0233,Kavin Ali,Female,Hyderabad,MBA,4.0,LinkedIn,76
+234,C0234,Sneha Rao,Female,Coimbatore,MCA,0.0,Referral,64
+235,C0235,Rahul Ahmed,Female,Coimbatore,B.Tech,2.0,Indeed,68
+236,C0236,Divya Rao,Female,Hyderabad,MBA,4.0,LinkedIn,70
+237,C0237,Aditya Nair,Male,Hyderabad,MBA,0.0,Job Fair,60
+238,C0238,Zoya Rao,Male,Hyderabad,M.Tech,0.0,Indeed,67
+239,C0239,Nisha Ali,Male,Mumbai,B.Tech,3.0,LinkedIn,50
+240,C0240,Aditya Joseph,Male,Kochi,B.E.,4.0,Company Website,75
+241,C0241,Vikram Iyer,Female,Hyderabad,MCA,4.0,Naukri,75
+242,C0242,Arjun Reddy,Female,Pune,M.Tech,5.0,Referral,74
+243,C0243,Aisha Iyer,Female,Hyderabad,B.E.,4.0,Referral,75
+244,C0244,Rahul Rao,Female,Kochi,B.Tech,0.0,Company Website,42
+245,C0245,Aarav Nair,Male,Singapore,BCA,2.0,Referral,55
+246,C0246,Divya Kumar,Male,Bengaluru,MCA,0.0,Indeed,44
+247,C0247,Aisha Joseph,Female,Singapore,B.E.,2.0,LinkedIn,55
+248,C0248,Nisha Ahmed,Male,Kochi,B.Tech,7.0,Indeed,81
+249,C0249,Aisha Ahmed,Female,Bengaluru,M.Tech,3.0,Referral,74
+250,C0250,Kavin Reddy,Male,Mumbai,M.Tech,1.0,Naukri,55
+251,C0251,Nisha Singh,Male,Coimbatore,MCA,1.0,Referral,71
+252,C0252,Fathima Kumar,Female,Chennai,M.Tech,2.0,Job Fair,54
+253,C0253,Rahul Menon,Male,Bengaluru,B.Sc,3.0,LinkedIn,64
+254,C0254,Rohan Nair,Male,Chennai,MCA,7.0,Referral,98
+255,C0255,Imran Nair,Male,Bengaluru,B.E.,2.0,Job Fair,67
+256,C0256,Meera Joseph,Female,Singapore,MCA,3.0,Job Fair,73
+257,C0257,Meera Reddy,Female,Singapore,M.Tech,2.0,LinkedIn,58
+258,C0258,Aarav Kumar,Female,Kochi,BCA,2.0,Referral,78
+259,C0259,Arjun Kumar,Female,Pune,B.E.,4.0,Indeed,62
+260,C0260,Santhosh Ahmed,Male,Kochi,MBA,2.0,Naukri,76
+261,C0261,Rahul Kumar,Female,Pune,B.Tech,1.0,Company Website,66
+262,C0262,Kavin Menon,Female,Kochi,B.Sc,3.0,Indeed,64
+263,C0263,Vikram Patel,Female,Chennai,M.Tech,4.0,Job Fair,80
+264,C0264,Santhosh Iyer,Female,Coimbatore,MCA,5.0,LinkedIn,86
+265,C0265,Priya Iyer,Male,Coimbatore,B.E.,2.0,Indeed,54
+266,C0266,Keerthi Reddy,Female,Singapore,MBA,3.0,Job Fair,74
+267,C0267,Rohan Bose,Female,Bengaluru,B.Tech,4.0,LinkedIn,59
+268,C0268,Rahul Khan,Female,Hyderabad,B.Sc,4.0,Job Fair,60
+269,C0269,Priya Rao,Male,Singapore,M.Tech,3.0,Job Fair,66
+270,C0270,Meera Rao,Male,Singapore,BCA,5.0,LinkedIn,64
+271,C0271,Ananya Bose,Male,Chennai,B.E.,3.0,Job Fair,71
+272,C0272,Vikram Iyer,Female,Bengaluru,B.Sc,4.0,LinkedIn,63
+273,C0273,Sneha Patel,Male,Singapore,B.Tech,0.0,Indeed,61
+274,C0274,Aisha Reddy,Female,Singapore,BCA,3.0,Referral,62
+275,C0275,Zoya Bose,Male,Bengaluru,B.Sc,5.0,LinkedIn,76
+276,C0276,Sneha Rao,Male,Pune,B.Tech,0.0,Job Fair,42
+277,C0277,Aarav Ahmed,Female,Mumbai,B.Sc,0.0,LinkedIn,58
+278,C0278,Fathima Joseph,Female,Kochi,M.Tech,0.0,LinkedIn,63
+279,C0279,Divya Bose,Male,Pune,M.Tech,4.0,Referral,74
+280,C0280,Ananya Sharma,Male,Kochi,B.E.,0.0,LinkedIn,46
+281,C0281,Arjun Ahmed,Female,Coimbatore,BCA,2.0,Referral,65
+282,C0282,Aisha Ahmed,Female,Hyderabad,MCA,0.0,LinkedIn,68
+283,C0283,Arjun Ahmed,Male,Coimbatore,BCA,3.0,Job Fair,71
+284,C0284,Ananya Khan,Male,Mumbai,B.Sc,4.0,Referral,84
+285,C0285,Aditya Patel,Male,Pune,B.Sc,5.0,Indeed,81
+286,C0286,Vikram Joseph,Male,Singapore,BCA,3.0,Company Website,60
+287,C0287,Sneha Das,Female,Bengaluru,MBA,1.0,Job Fair,60
+288,C0288,Meera Rao,Male,Coimbatore,BCA,1.0,Job Fair,66
+289,C0289,Aisha Bose,Male,Chennai,M.Tech,2.0,LinkedIn,59
+290,C0290,Zoya Ali,Female,Mumbai,B.E.,4.0,Indeed,62
+291,C0291,Aisha Patel,Female,Singapore,MCA,2.0,Indeed,60
+292,C0292,Priya Das,Female,Coimbatore,MBA,7.0,Company Website,90
+293,C0293,Kavin Ali,Male,Mumbai,B.Sc,1.0,Company Website,57
+294,C0294,Ananya Ali,Female,Pune,MCA,2.0,Company Website,58
+295,C0295,Zoya Ahmed,Male,Singapore,B.Sc,4.0,Naukri,78
+296,C0296,Nisha Menon,Male,Chennai,B.E.,5.0,Company Website,85
+297,C0297,Vikram Rao,Female,Mumbai,B.Sc,6.0,Naukri,85
+298,C0298,Imran Joseph,Female,Bengaluru,B.Sc,1.0,LinkedIn,67
+299,C0299,Meera Ahmed,Female,Bengaluru,B.Tech,3.0,Referral,76
+300,C0300,Priya Nair,Female,Coimbatore,B.E.,3.0,Indeed,87
+301,C0301,Sneha Ahmed,Male,Mumbai,BCA,0.0,LinkedIn,47
+302,C0302,Aarav Menon,Female,Chennai,BCA,8.0,LinkedIn,91
+303,C0303,Aisha Reddy,Male,Singapore,MBA,0.0,Indeed,60
+304,C0304,Priya Bose,Male,Singapore,MBA,4.0,Referral,74
+305,C0305,Priya Sharma,Male,Coimbatore,B.E.,0.0,Company Website,44
+306,C0306,Aarav Kumar,Female,Chennai,MBA,0.0,Indeed,73
+307,C0307,Ananya Menon,Male,Pune,BCA,0.0,LinkedIn,47
+308,C0308,Fathima Iyer,Female,Hyderabad,MCA,3.0,Indeed,59
+309,C0309,Fathima Nair,Female,Coimbatore,M.Tech,3.0,Indeed,64
+310,C0310,Nisha Ali,Male,Bengaluru,B.Tech,3.0,Job Fair,64
+311,C0311,Sneha Rao,Female,Chennai,BCA,2.0,LinkedIn,72
+312,C0312,Arjun Nair,Male,Chennai,M.Tech,0.0,LinkedIn,58
+313,C0313,Rahul Rao,Female,Pune,B.Tech,4.0,Indeed,61
+314,C0314,Rahul Ali,Male,Pune,B.Tech,0.0,Job Fair,50
+315,C0315,Harish Singh,Female,Kochi,BCA,0.0,LinkedIn,54
+316,C0316,Priya Singh,Male,Coimbatore,MBA,4.0,Referral,62
+317,C0317,Keerthi Menon,Male,Hyderabad,M.Tech,4.0,LinkedIn,86
+318,C0318,Aarav Sharma,Male,Coimbatore,M.Tech,3.0,LinkedIn,82
+319,C0319,Aisha Joseph,Female,Chennai,B.Tech,2.0,Naukri,57
+320,C0320,Meera Singh,Male,Kochi,B.Sc,4.0,Company Website,72
+321,C0321,Zoya Iyer,Female,Chennai,B.Tech,2.0,Job Fair,53
+322,C0322,Imran Menon,Female,Pune,M.Tech,1.0,LinkedIn,60
+323,C0323,Aditya Menon,Male,Chennai,B.Tech,3.0,Referral,71
+324,C0324,Imran Khan,Female,Pune,BCA,0.0,Job Fair,78
+325,C0325,Zoya Rao,Male,Mumbai,BCA,0.0,Naukri,58
+326,C0326,Divya Singh,Male,Hyderabad,B.Sc,3.0,Job Fair,61
+327,C0327,Aditya Patel,Female,Pune,MCA,3.0,Company Website,62
+328,C0328,Kavin Khan,Female,Coimbatore,B.Tech,2.0,Indeed,80
+329,C0329,Nisha Singh,Male,Kochi,M.Tech,1.0,LinkedIn,61
+330,C0330,Vikram Iyer,Male,Chennai,MBA,0.0,Job Fair,61
+331,C0331,Priya Menon,Female,Singapore,MBA,1.0,Naukri,63
+332,C0332,Aarav Nair,Male,Bengaluru,B.E.,4.0,Indeed,70
+333,C0333,Fathima Khan,Male,Chennai,B.E.,3.0,LinkedIn,70
+334,C0334,Keerthi Singh,Male,Singapore,M.Tech,4.0,Referral,80
+335,C0335,Aarav Sharma,Male,Coimbatore,B.Sc,5.0,Job Fair,75
+336,C0336,Aarav Bose,Male,Coimbatore,B.E.,2.0,Job Fair,62
+337,C0337,Priya Khan,Female,Kochi,M.Tech,5.0,Referral,72
+338,C0338,Rahul Kumar,Male,Coimbatore,B.Tech,1.0,Company Website,45
+339,C0339,Vikram Ahmed,Male,Chennai,B.Sc,6.0,LinkedIn,91
+340,C0340,Santhosh Kumar,Female,Pune,MBA,4.0,Referral,72
+341,C0341,Aditya Joseph,Female,Bengaluru,MCA,0.0,Indeed,42
+342,C0342,Keerthi Joseph,Female,Coimbatore,B.E.,5.0,LinkedIn,82
+343,C0343,Sneha Bose,Female,Chennai,B.Tech,4.0,Referral,75
+344,C0344,Keerthi Ali,Female,Coimbatore,B.E.,2.0,Company Website,67
+345,C0345,Zoya Sharma,Female,Bengaluru,MBA,1.0,Indeed,51
+346,C0346,Sneha Patel,Female,Kochi,BCA,0.0,Indeed,56
+347,C0347,Imran Nair,Male,Coimbatore,B.E.,1.0,Company Website,43
+348,C0348,Kavin Reddy,Female,Bengaluru,MCA,0.0,LinkedIn,60
+349,C0349,Santhosh Iyer,Female,Chennai,B.Tech,3.0,Naukri,59
+350,C0350,Imran Singh,Female,Kochi,B.Sc,5.0,Company Website,76
+351,C0351,Priya Das,Female,Chennai,B.Sc,3.0,Company Website,68
+352,C0352,Divya Iyer,Female,Kochi,MBA,2.0,Job Fair,69
+353,C0353,Ananya Rao,Male,Singapore,B.E.,5.0,Indeed,74
+354,C0354,Aditya Bose,Female,Hyderabad,B.Sc,4.0,Indeed,66
+355,C0355,Nisha Sharma,Male,Singapore,BCA,6.0,Naukri,75
+356,C0356,Rohan Rao,Female,Hyderabad,B.E.,1.0,LinkedIn,76
+357,C0357,Rahul Das,Female,Kochi,MBA,4.0,Referral,79
+358,C0358,Harish Ahmed,Female,Chennai,MBA,5.0,Job Fair,95
+359,C0359,Sneha Das,Female,Mumbai,MBA,5.0,Job Fair,65
+360,C0360,Nisha Ahmed,Male,Hyderabad,M.Tech,3.0,Company Website,63
+361,C0361,Zoya Kumar,Female,Chennai,B.Tech,4.0,LinkedIn,82
+362,C0362,Harish Ahmed,Male,Hyderabad,BCA,3.0,Job Fair,62
+363,C0363,Vikram Ali,Female,Pune,MBA,0.0,LinkedIn,49
+364,C0364,Harish Kumar,Male,Pune,B.Sc,1.0,Indeed,57
+365,C0365,Vikram Joseph,Male,Singapore,B.E.,4.0,Indeed,73
+366,C0366,Priya Nair,Male,Mumbai,B.Sc,0.0,Job Fair,42
+367,C0367,Priya Sharma,Female,Singapore,B.Sc,4.0,Naukri,90
+368,C0368,Arjun Joseph,Female,Singapore,BCA,2.0,Naukri,56
+369,C0369,Aditya Bose,Male,Pune,MCA,0.0,LinkedIn,61
+370,C0370,Imran Kumar,Female,Mumbai,MBA,5.0,Company Website,77
+371,C0371,Nisha Menon,Female,Mumbai,M.Tech,1.0,LinkedIn,47
+372,C0372,Arjun Bose,Female,Mumbai,B.Tech,2.0,Naukri,69
+373,C0373,Santhosh Kumar,Male,Singapore,B.Sc,1.0,Indeed,59
+374,C0374,Imran Ahmed,Male,Bengaluru,BCA,3.0,Referral,72
+375,C0375,Aditya Menon,Female,Singapore,M.Tech,0.0,Job Fair,47
+376,C0376,Meera Sharma,Male,Coimbatore,MBA,2.0,Naukri,71
+377,C0377,Kavin Ali,Female,Singapore,MBA,7.0,LinkedIn,80
+378,C0378,Rahul Khan,Female,Coimbatore,MBA,3.0,Naukri,70
+379,C0379,Rohan Ali,Male,Kochi,B.Tech,1.0,Company Website,67
+380,C0380,Keerthi Kumar,Male,Mumbai,B.E.,3.0,Indeed,72
+381,C0381,Ananya Nair,Male,Hyderabad,M.Tech,0.0,Referral,52
+382,C0382,Divya Patel,Male,Mumbai,M.Tech,2.0,LinkedIn,67
+383,C0383,Santhosh Menon,Female,Pune,B.E.,7.0,Company Website,84
+384,C0384,Aarav Patel,Male,Mumbai,MBA,0.0,Naukri,56
+385,C0385,Priya Kumar,Female,Singapore,B.E.,3.0,Naukri,67
+386,C0386,Aarav Ahmed,Female,Bengaluru,BCA,0.0,Referral,55
+387,C0387,Fathima Khan,Male,Coimbatore,M.Tech,0.0,Referral,60
+388,C0388,Arjun Sharma,Female,Mumbai,BCA,2.0,Referral,75
+389,C0389,Divya Rao,Male,Singapore,B.E.,1.0,Indeed,53
+390,C0390,Aditya Sharma,Female,Hyderabad,B.E.,3.0,Naukri,61
+391,C0391,Rahul Sharma,Male,Chennai,BCA,3.0,LinkedIn,67
+392,C0392,Aisha Menon,Male,Coimbatore,B.E.,4.0,Company Website,59
+393,C0393,Santhosh Das,Male,Kochi,M.Tech,0.0,Referral,53
+394,C0394,Imran Reddy,Male,Pune,MBA,3.0,Referral,77
+395,C0395,Fathima Khan,Male,Hyderabad,B.Sc,1.0,Indeed,42
+396,C0396,Keerthi Ahmed,Male,Pune,B.Tech,4.0,Naukri,65
+397,C0397,Keerthi Khan,Male,Pune,B.E.,0.0,Naukri,54
+398,C0398,Imran Reddy,Male,Bengaluru,B.E.,0.0,LinkedIn,52
+399,C0399,Vikram Patel,Male,Chennai,B.Sc,0.0,LinkedIn,52
+400,C0400,Imran Rao,Female,Coimbatore,B.Tech,0.0,LinkedIn,48
+401,C0401,Kavin Bose,Male,Hyderabad,B.Tech,3.0,LinkedIn,69
+402,C0402,Ananya Singh,Female,Chennai,M.Tech,5.0,LinkedIn,70
+403,C0403,Ananya Reddy,Male,Mumbai,BCA,2.0,Job Fair,70
+404,C0404,Aarav Patel,Male,Coimbatore,B.Sc,3.0,Indeed,74
+405,C0405,Rahul Nair,Female,Pune,B.Tech,0.0,Naukri,53
+406,C0406,Keerthi Khan,Female,Kochi,B.E.,2.0,LinkedIn,63
+407,C0407,Rahul Reddy,Female,Coimbatore,BCA,2.0,Indeed,64
+408,C0408,Imran Reddy,Female,Kochi,MBA,1.0,Referral,72
+409,C0409,Aarav Das,Male,Hyderabad,MCA,4.0,Referral,85
+410,C0410,Meera Nair,Male,Singapore,B.E.,5.0,Company Website,83
+411,C0411,Aisha Iyer,Female,Bengaluru,B.Sc,4.0,LinkedIn,65
+412,C0412,Nisha Das,Female,Bengaluru,B.E.,2.0,LinkedIn,60
+413,C0413,Aisha Joseph,Male,Kochi,B.E.,3.0,Job Fair,86
+414,C0414,Keerthi Ahmed,Female,Bengaluru,B.Tech,5.0,Naukri,93
+415,C0415,Sneha Bose,Female,Coimbatore,MCA,1.0,Referral,63
+416,C0416,Rohan Singh,Male,Hyderabad,M.Tech,1.0,Referral,48
+417,C0417,Keerthi Bose,Male,Pune,BCA,3.0,Naukri,68
+418,C0418,Harish Patel,Male,Kochi,BCA,3.0,Job Fair,66
+419,C0419,Harish Singh,Female,Coimbatore,B.Sc,3.0,LinkedIn,69
+420,C0420,Meera Sharma,Male,Kochi,B.Tech,4.0,Indeed,65
+421,C0421,Aisha Rao,Male,Bengaluru,B.E.,4.0,Company Website,79
+422,C0422,Aditya Kumar,Male,Chennai,M.Tech,3.0,Job Fair,70
+423,C0423,Imran Khan,Female,Singapore,B.Tech,2.0,Referral,61
+424,C0424,Keerthi Ahmed,Male,Mumbai,BCA,2.0,Naukri,49
+425,C0425,Aditya Menon,Female,Pune,BCA,7.0,Naukri,97
+426,C0426,Sneha Ahmed,Male,Coimbatore,MCA,6.0,Indeed,91
+427,C0427,Zoya Joseph,Male,Singapore,B.E.,1.0,Indeed,61
+428,C0428,Ananya Rao,Female,Kochi,B.E.,4.0,LinkedIn,64
+429,C0429,Fathima Kumar,Male,Hyderabad,MCA,5.0,Naukri,76
+430,C0430,Aditya Das,Female,Coimbatore,MBA,6.0,LinkedIn,89
+431,C0431,Vikram Menon,Male,Chennai,B.E.,5.0,Indeed,72
+432,C0432,Zoya Singh,Female,Mumbai,B.Tech,1.0,Naukri,63
+433,C0433,Meera Nair,Male,Kochi,B.E.,1.0,Referral,53
+434,C0434,Aisha Menon,Male,Hyderabad,MBA,6.0,LinkedIn,81
+435,C0435,Arjun Rao,Male,Chennai,M.Tech,0.0,Job Fair,42
+436,C0436,Imran Singh,Female,Coimbatore,MBA,0.0,Indeed,66
+437,C0437,Sneha Bose,Female,Hyderabad,MBA,1.0,Company Website,83
+438,C0438,Aarav Khan,Male,Hyderabad,MCA,5.0,Indeed,98
+439,C0439,Aarav Khan,Male,Mumbai,BCA,4.0,Referral,77
+440,C0440,Harish Joseph,Male,Coimbatore,MCA,1.0,Company Website,60
+441,C0441,Sneha Khan,Female,Singapore,MBA,5.0,LinkedIn,74
+442,C0442,Rohan Joseph,Male,Coimbatore,BCA,0.0,Company Website,59
+443,C0443,Ananya Ali,Male,Pune,BCA,1.0,Naukri,56
+444,C0444,Aditya Bose,Male,Pune,B.E.,3.0,Job Fair,72
+445,C0445,Imran Joseph,Male,Hyderabad,BCA,2.0,Referral,64
+446,C0446,Aarav Patel,Male,Bengaluru,MBA,5.0,LinkedIn,63
+447,C0447,Imran Menon,Male,Coimbatore,MBA,0.0,Job Fair,44
+448,C0448,Priya Bose,Male,Pune,MCA,3.0,Company Website,54
+449,C0449,Meera Rao,Male,Hyderabad,M.Tech,1.0,LinkedIn,46
+450,C0450,Imran Ali,Male,Hyderabad,MBA,3.0,LinkedIn,65
+451,C0451,Sneha Ali,Female,Chennai,M.Tech,2.0,Company Website,81
+452,C0452,Priya Patel,Female,Chennai,MCA,1.0,Indeed,64
+453,C0453,Priya Patel,Male,Chennai,B.Sc,4.0,LinkedIn,83
+454,C0454,Aditya Joseph,Female,Hyderabad,MBA,2.0,Job Fair,63
+455,C0455,Harish Ahmed,Female,Bengaluru,M.Tech,2.0,Indeed,68
+456,C0456,Zoya Joseph,Male,Chennai,B.E.,5.0,LinkedIn,75
+457,C0457,Meera Iyer,Female,Singapore,MCA,1.0,Job Fair,60
+458,C0458,Rohan Nair,Female,Kochi,B.Tech,0.0,Company Website,60
+459,C0459,Keerthi Nair,Female,Coimbatore,MBA,2.0,Company Website,70
+460,C0460,Rohan Bose,Male,Singapore,MBA,0.0,Indeed,50
+461,C0461,Imran Khan,Male,Chennai,M.Tech,4.0,Company Website,64
+462,C0462,Divya Sharma,Female,Mumbai,B.Tech,3.0,Referral,67
+463,C0463,Zoya Sharma,Male,Chennai,M.Tech,1.0,Indeed,53
+464,C0464,Meera Iyer,Male,Singapore,M.Tech,0.0,Company Website,56
+465,C0465,Fathima Bose,Female,Singapore,B.Tech,3.0,Naukri,64
+466,C0466,Kavin Rao,Female,Kochi,B.Sc,0.0,Company Website,42
+467,C0467,Ananya Singh,Male,Bengaluru,BCA,3.0,LinkedIn,75
+468,C0468,Imran Menon,Female,Mumbai,MCA,4.0,Company Website,94
+469,C0469,Keerthi Nair,Male,Hyderabad,B.E.,5.0,Indeed,78
+470,C0470,Keerthi Ali,Female,Mumbai,MBA,1.0,Referral,65
+471,C0471,Sneha Ahmed,Female,Kochi,B.Tech,5.0,Job Fair,70
+472,C0472,Santhosh Patel,Female,Kochi,MCA,2.0,Company Website,70
+473,C0473,Aditya Patel,Male,Bengaluru,BCA,2.0,Referral,55
+474,C0474,Priya Reddy,Male,Kochi,BCA,0.0,LinkedIn,52
+475,C0475,Meera Singh,Male,Hyderabad,MCA,5.0,Referral,75
+476,C0476,Kavin Joseph,Male,Pune,MCA,0.0,LinkedIn,57
+477,C0477,Ananya Das,Male,Singapore,MCA,5.0,Referral,85
+478,C0478,Rohan Ali,Female,Bengaluru,MCA,0.0,Naukri,56
+479,C0479,Imran Singh,Male,Hyderabad,B.E.,4.0,Job Fair,68
+480,C0480,Arjun Das,Female,Kochi,MCA,1.0,LinkedIn,55
+481,C0481,Aarav Rao,Male,Pune,MCA,2.0,Naukri,55
+482,C0482,Aditya Ahmed,Female,Mumbai,M.Tech,3.0,Naukri,72
+483,C0483,Aarav Sharma,Female,Kochi,B.E.,3.0,LinkedIn,67
+484,C0484,Imran Bose,Male,Kochi,MBA,0.0,Company Website,53
+485,C0485,Aarav Das,Male,Kochi,B.E.,5.0,Referral,98
+486,C0486,Ananya Das,Male,Mumbai,B.E.,3.0,Indeed,64
+487,C0487,Nisha Ali,Female,Hyderabad,B.Tech,3.0,Company Website,79
+488,C0488,Fathima Das,Male,Mumbai,MBA,5.0,Company Website,79
+489,C0489,Santhosh Patel,Female,Mumbai,B.Sc,5.0,Indeed,77
+490,C0490,Zoya Reddy,Male,Chennai,B.Sc,4.0,Indeed,77
+491,C0491,Vikram Khan,Female,Bengaluru,B.Tech,1.0,Company Website,53
+492,C0492,Aditya Iyer,Male,Chennai,B.E.,4.0,Indeed,83
+493,C0493,Aisha Patel,Male,Hyderabad,MBA,2.0,LinkedIn,76
+494,C0494,Vikram Patel,Male,Mumbai,BCA,3.0,Referral,60
+495,C0495,Sneha Das,Male,Kochi,B.Sc,1.0,Indeed,62
+496,C0496,Priya Nair,Female,Mumbai,B.Sc,5.0,Naukri,86
+497,C0497,Nisha Rao,Male,Bengaluru,B.Tech,4.0,LinkedIn,60
+498,C0498,Zoya Menon,Female,Chennai,B.E.,4.0,LinkedIn,78
+499,C0499,Priya Reddy,Male,Bengaluru,B.Tech,3.0,Naukri,73
+500,C0500,Arjun Reddy,Female,Bengaluru,MBA,0.0,Company Website,42

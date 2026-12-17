@@ -1,0 +1,19 @@
+{% extends 'base.html' %}{% from '_macros.html' import csrf %}{% block title %}{{ 'Edit vacancy' if job else 'New vacancy' }}{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>{{ 'Edit vacancy' if job else 'New vacancy' }}</h1><p>Required skills weigh double in the matching score.</p></div></div>
+<form method="post" novalidate>{{ csrf() }}
+<div class="panel" style="max-width:880px"><div class="panel-body"><div class="row g-3">
+  <div class="col-md-6"><label class="form-label" for="title">Job title *</label><input class="form-control" id="title" name="title" value="{{ form.get('title') or '' }}" required></div>
+  <div class="col-md-3"><label class="form-label" for="department">Department</label><input class="form-control" id="department" name="department" value="{{ form.get('department') or '' }}"></div>
+  <div class="col-md-3"><label class="form-label" for="location">Location</label><input class="form-control" id="location" name="location" value="{{ form.get('location') or '' }}"></div>
+  <div class="col-md-3"><label class="form-label" for="min_experience">Minimum experience (years)</label><input class="form-control" id="min_experience" name="min_experience" type="number" min="0" max="40" step="0.5" value="{{ form.get('min_experience') or 0 }}"></div>
+  <div class="col-md-3"><label class="form-label" for="openings">Openings</label><input class="form-control" id="openings" name="openings" type="number" min="1" value="{{ form.get('openings') or 1 }}"></div>
+  <div class="col-12"><label class="form-label" for="required">Required skills *</label><input class="form-control" id="required" name="required" value="{{ form.get('required') or '' }}" placeholder="SQL, Excel, Power BI">
+    <div class="mt-2" data-skill-target="#required">{% for s in taxonomy %}<button type="button" class="chip border-0" data-skill="{{ s }}">+ {{ s }}</button>{% endfor %}</div></div>
+  <div class="col-12"><label class="form-label" for="preferred">Preferred skills</label><input class="form-control" id="preferred" name="preferred" value="{{ form.get('preferred') or '' }}" placeholder="Python, Tableau">
+    <div class="mt-2" data-skill-target="#preferred">{% for s in taxonomy[:12] %}<button type="button" class="chip border-0" data-skill="{{ s }}">+ {{ s }}</button>{% endfor %}</div></div>
+  <div class="col-12"><label class="form-label" for="description">Description</label><textarea class="form-control" id="description" name="description" rows="4">{{ form.get('description') or '' }}</textarea></div>
+</div></div></div>
+<div class="d-flex gap-2 mt-3"><button class="btn btn-primary" type="submit">{{ 'Save vacancy' if job else 'Create vacancy' }}</button><a class="btn btn-outline-secondary" href="{{ url_for('jobs.detail', jid=job.id) if job else url_for('jobs.index') }}">Cancel</a></div>
+</form>
+{% endblock %}

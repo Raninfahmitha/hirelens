@@ -1,0 +1,30 @@
+{% macro badge(s) %}<span class="st st-{{ STATUS_CLASS[s] }}">{{ s }}</span>{% endmacro %}
+
+{% macro track(s) %}{% set n = stage_index(s) %}
+<span class="track {{ 'is-rejected' if s == 'Rejected' }} {{ 'is-selected' if s == 'Selected' }}" title="{{ s }}" aria-label="Pipeline stage: {{ s }}">{% for i in range(1, 6) %}<i class="{{ 'on' if i <= n }}"></i>{% endfor %}</span>
+{% endmacro %}
+
+{% macro avatar(name, cls='') %}<span class="avatar {{ cls }}" aria-hidden="true">{{ ''.join(name.split()[:2] | map('first')) | upper }}</span>{% endmacro %}
+
+{% macro meter(v, cls='') %}<span class="meter {{ cls }}"><b style="width: {{ [[v or 0, 0] | max, 100] | min }}%"></b></span>{% endmacro %}
+
+{% macro verdict(m) %}<span class="verdict {{ m.verdict.split()[0] }}">{{ m.verdict }}</span>{% endmacro %}
+
+{% macro pager(page, endpoint, args) %}
+{% if page.total %}
+<div class="pager">
+  <span>Showing {{ page.first }}-{{ page.last }} of {{ page.total }}</span>
+  {% if page.pages > 1 %}<span class="pages">
+    {% if page.has_prev %}<a href="{{ url_for(endpoint, page=page.prev_num, **args) }}" aria-label="Previous page">‹</a>{% endif %}
+    {% for p in page.iter_pages(left_edge=1, right_edge=1, left_current=1, right_current=2) %}
+      {% if p %}{% if p == page.page %}<span class="cur">{{ p }}</span>{% else %}<a href="{{ url_for(endpoint, page=p, **args) }}">{{ p }}</a>{% endif %}{% else %}<span>…</span>{% endif %}
+    {% endfor %}
+    {% if page.has_next %}<a href="{{ url_for(endpoint, page=page.next_num, **args) }}" aria-label="Next page">›</a>{% endif %}
+  </span>{% endif %}
+</div>
+{% endif %}
+{% endmacro %}
+
+{% macro csrf() %}<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">{% endmacro %}
+
+{% macro skill_chips(names, cls='') %}{% for n in names %}<span class="chip {{ cls }}">{{ n }}</span>{% endfor %}{% endmacro %}

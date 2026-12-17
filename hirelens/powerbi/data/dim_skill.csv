@@ -1,0 +1,36 @@
+SkillKey,Skill,Category
+1,Python,Programming
+2,Java,Programming
+3,JavaScript,Programming
+4,C++,Programming
+5,HTML/CSS,Web
+6,Flask,Web
+7,Django,Web
+8,React,Web
+9,Node.js,Web
+10,REST APIs,Web
+11,SQL,Data
+12,MySQL,Data
+13,MongoDB,Data
+14,Excel,Data
+15,Power BI,Data
+16,Tableau,Data
+17,Statistics,Data
+18,Pandas,Data
+19,NumPy,Data
+20,Matplotlib,Data
+21,Data Visualization,Data
+22,ETL,Data
+23,Machine Learning,ML
+24,Scikit-learn,ML
+25,Deep Learning,ML
+26,NLP,ML
+27,TensorFlow,ML
+28,Git,Engineering
+29,AWS,Engineering
+30,Docker,Engineering
+31,Linux,Engineering
+32,Testing,Engineering
+33,Agile,Engineering
+34,Communication,Soft
+35,Leadership,Soft

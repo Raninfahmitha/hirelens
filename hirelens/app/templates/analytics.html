@@ -1,0 +1,89 @@
+{% extends 'base.html' %}{% block title %}Analytics{% endblock %}
+{% block content %}
+{% set k = data.kpis %}
+<div class="page-head">
+  <div><h1>Recruitment analytics</h1><p>Computed live from the relational database with Pandas. Same KPIs are available in Power BI via the star-schema export.</p></div>
+  <a class="btn btn-outline-secondary btn-sm" href="{{ url_for('main.export_applications') }}"><i class="bi bi-download"></i> Export dataset (CSV)</a>
+</div>
+{% if data.empty %}<div class="panel empty">No data yet.</div>{% else %}
+<nav class="section-nav" aria-label="Sections">
+  <a href="#kpi">KPIs</a><a href="#funnel">Funnel</a><a href="#demographics">Demographics</a><a href="#roles">Job roles</a>
+  <a href="#sources">Sources</a><a href="#skills">Skills demand</a><a href="#trends">Trends</a><a href="#tth">Time to hire</a>
+</nav>
+
+<section id="kpi" class="kpis">
+  <div class="kpi"><div class="v">{{ k.total_applications }}</div><div class="l">Total applications</div></div>
+  <div class="kpi"><div class="v">{{ k.shortlisting_rate }}<small>%</small></div><div class="l">Shortlisting rate</div></div>
+  <div class="kpi"><div class="v">{{ k.selection_rate }}<small>%</small></div><div class="l">Selection rate</div></div>
+  <div class="kpi"><div class="v">{{ k.rejection_rate }}<small>%</small></div><div class="l">Rejection rate</div></div>
+  <div class="kpi"><div class="v">{{ k.applications_per_vacancy }}</div><div class="l">Applications per vacancy</div></div>
+  <div class="kpi"><div class="v">{{ k.avg_time_to_hire }}<small>days</small></div><div class="l">Average time-to-hire</div></div>
+</section>
+
+<section id="funnel" class="panel mb-3">
+  <div class="panel-head"><h2>Hiring funnel</h2><small>Interview-to-selection conversion: {{ k.interview_to_selection }}%</small></div>
+  <div class="funnel">{% for f in data.funnel %}
+    <div class="f-row"><div class="f-label">{{ f.stage }}</div>
+      <div class="f-bar"><span style="width: {{ [f.pct_of_applied, 9] | max }}%">{{ f.count }}</span></div>
+      <div class="f-step">{% if loop.first %}baseline{% else %}<b>{{ f.step_conversion }}%</b> advance · {{ f.pct_of_applied }}% overall{% endif %}</div></div>
+  {% endfor %}</div>
+</section>
+
+<section id="demographics" class="mb-3">
+  <div class="row g-3">
+    <div class="col-lg-4"><div class="panel h-100"><div class="panel-head"><h2>Gender</h2></div><div class="panel-body"><div class="chart-box"><canvas id="gender"></canvas></div></div></div></div>
+    <div class="col-lg-4"><div class="panel h-100"><div class="panel-head"><h2>Education level</h2></div><div class="panel-body"><div class="chart-box"><canvas id="education"></canvas></div></div></div></div>
+    <div class="col-lg-4"><div class="panel h-100"><div class="panel-head"><h2>Experience (years)</h2></div><div class="panel-body"><div class="chart-box"><canvas id="experience"></canvas></div></div></div></div>
+    <div class="col-12"><div class="panel"><div class="panel-head"><h2>Applications by location</h2></div><div class="panel-body"><div class="chart-box"><canvas id="city"></canvas></div></div></div></div>
+  </div>
+</section>
+
+<section id="roles" class="panel mb-3">
+  <div class="panel-head"><h2>Job-role analytics</h2><small>Shortlist and selection performance by role</small></div>
+  <div class="panel-body"><div class="chart-box"><canvas id="roles-chart"></canvas></div></div>
+  <div class="table-responsive"><table class="table">
+    <thead><tr><th>Role</th><th class="num">Applications</th><th class="num">Shortlist rate</th><th class="num">Selection rate</th><th class="num">Avg resume score</th><th class="num">Avg suitability</th><th class="num">Avg time-to-hire</th></tr></thead>
+    <tbody>{% for r in data.roles %}<tr><td><b>{{ r.title }}</b></td><td class="num">{{ r.applications }}</td><td class="num">{{ r.shortlist_rate }}%</td><td class="num">{{ r.selection_rate }}%</td><td class="num">{{ r.avg_resume }}</td><td class="num">{{ r.avg_suitability }}</td><td class="num">{{ r.avg_tth if r.avg_tth else '-' }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+</section>
+
+<section id="sources" class="panel mb-3">
+  <div class="panel-head"><h2>Recruitment source effectiveness</h2><small>Ranked by selection rate</small></div>
+  <div class="row g-0">
+    <div class="col-lg-6 p-3"><div class="chart-box"><canvas id="sources-chart"></canvas></div></div>
+    <div class="col-lg-6"><div class="table-responsive"><table class="table">
+      <thead><tr><th>Source</th><th class="num">Applications</th><th class="num">Selected</th><th class="num">Selection rate</th><th class="num">Avg resume</th></tr></thead>
+      <tbody>{% for r in data.sources %}<tr><td><b>{{ r.source }}</b></td><td class="num">{{ r.applications }}</td><td class="num">{{ r.selected }}</td><td class="num">{{ r.selection_rate }}%</td><td class="num">{{ r.avg_resume }}</td></tr>{% endfor %}</tbody>
+    </table></div></div>
+  </div>
+</section>
+
+<section id="skills" class="mb-3"><div class="row g-3">
+  <div class="col-lg-6"><div class="panel h-100"><div class="panel-head"><h2>Skills candidates bring</h2><small>Applicants per skill</small></div><div class="panel-body"><div class="chart-box tall"><canvas id="supply"></canvas></div></div></div></div>
+  <div class="col-lg-6"><div class="panel h-100"><div class="panel-head"><h2>Skills vacancies demand</h2><small>Vacancies requiring each skill</small></div><div class="panel-body"><div class="chart-box tall"><canvas id="demand"></canvas></div></div></div></div>
+  <div class="col-12"><div class="panel"><div class="panel-head"><h2>Scarcest in-demand skills</h2><small>Lowest share of candidates holding a skill that vacancies ask for</small></div>
+    <div class="table-responsive"><table class="table"><thead><tr><th>Skill</th><th class="num">Vacancies requiring</th><th class="num">Candidates with skill</th><th>Coverage of candidate pool</th></tr></thead>
+    <tbody>{% for g in data.skills.gap %}<tr><td><b>{{ g.skill }}</b></td><td class="num">{{ g.jobs_requiring|int }}</td><td class="num">{{ g.candidates|int }}</td><td style="min-width:200px"><span class="meter"><b style="width: {{ g.coverage_pct }}%"></b></span>{{ g.coverage_pct }}%</td></tr>{% endfor %}</tbody></table></div></div></div>
+</div></section>
+
+<section id="trends" class="panel mb-3"><div class="panel-head"><h2>Monthly recruitment trends</h2><small>Applications, shortlisted and hires by month</small></div><div class="panel-body"><div class="chart-box tall"><canvas id="trend"></canvas></div></div></section>
+
+<section id="tth" class="panel mb-3">
+  <div class="panel-head"><h2>Time-to-hire analysis</h2><small>Days from application to selection, {{ data.time_to_hire.stats.n }} hires</small></div>
+  <div class="panel-body">
+    <div class="stat-cluster"><div><b>{{ data.time_to_hire.stats.mean }}</b><span>Mean days</span></div><div><b>{{ data.time_to_hire.stats.median }}</b><span>Median</span></div><div><b>{{ data.time_to_hire.stats.p75 }}</b><span>75th percentile</span></div><div><b>{{ data.time_to_hire.stats.p90 }}</b><span>90th percentile</span></div></div>
+    <div class="row g-3">
+      <div class="col-lg-4"><div class="chart-box"><canvas id="tth-hist"></canvas></div></div>
+      <div class="col-lg-4"><div class="chart-box"><canvas id="tth-role"></canvas></div></div>
+      <div class="col-lg-4"><div class="chart-box"><canvas id="tth-source"></canvas></div></div>
+    </div>
+  </div>
+</section>
+{% endif %}
+<script type="application/json" id="data">{{ data|tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+<script>HL.analyticsPage(HL.data());</script>
+{% endblock %}

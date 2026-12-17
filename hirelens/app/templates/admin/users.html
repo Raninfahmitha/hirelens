@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% from '_macros.html' import csrf %}{% block title %}Users{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Users and audit trail</h1><p>Manage access. Audit events are stored in {{ backend }}.</p></div></div>
+<div class="panel mb-3"><div class="table-responsive"><table class="table"><thead><tr><th>User</th><th>Role</th><th>Status</th><th>Last sign-in</th><th></th></tr></thead><tbody>
+{% for u in users %}<tr><td><b>{{ u.name }}</b><small class="d-block muted">{{ u.email }}</small></td>
+  <td><form method="post" action="{{ url_for('admin.update_user', uid=u.id) }}" class="d-flex gap-2">{{ csrf() }}<input type="hidden" name="action" value="set_role">
+    <select class="form-select form-select-sm" name="role" style="width:120px" {{ 'disabled' if u.id == current_user.id }} onchange="this.form.submit()" aria-label="Role for {{ u.name }}"><option {{ 'selected' if u.role == 'recruiter' }}>recruiter</option><option {{ 'selected' if u.role == 'admin' }}>admin</option></select></form></td>
+  <td><span class="st {{ 'st-selected' if u.is_active_user else 'st-rejected' }}">{{ 'Active' if u.is_active_user else 'Disabled' }}</span></td>
+  <td>{{ u.last_login_at|datetime }}</td>
+  <td class="text-end">{% if u.id != current_user.id %}<form method="post" action="{{ url_for('admin.update_user', uid=u.id) }}">{{ csrf() }}<input type="hidden" name="action" value="toggle_active"><button class="btn btn-outline-secondary btn-sm">{{ 'Disable' if u.is_active_user else 'Enable' }}</button></form>{% endif %}</td></tr>{% endfor %}
+</tbody></table></div></div>
+<div class="panel"><div class="panel-head"><h2>Recent audit events</h2></div><div class="table-responsive"><table class="table"><thead><tr><th>Time (UTC)</th><th>Event</th><th>User</th><th>Detail</th></tr></thead><tbody>
+{% for e in events %}<tr><td>{{ e.ts }}</td><td><b>{{ e.event }}</b></td><td>{{ e.user or '-' }}</td><td class="muted">{{ e.target or e.candidate or e.path or (e['from'] ~ ' → ' ~ e.to if e.to else '') }}</td></tr>
+{% else %}<tr><td colspan="4" class="empty">No events yet.</td></tr>{% endfor %}</tbody></table></div></div>
+{% endblock %}

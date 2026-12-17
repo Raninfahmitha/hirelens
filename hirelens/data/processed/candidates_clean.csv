@@ -1,0 +1,501 @@
+CandidateID,CandidateName,Gender,Education,ExperienceYears,City,JobRole,Source,Skills,ResumeScore,ApplicationDate,Status,Shortlisted,TimeToHireDays,Experience_Outlier,ResumeScore_Outlier,TimeToHire_Outlier,ApplicationMonth
+C0001,Santhosh Ahmed,Female,B.Tech,3.0,Chennai,HR Analyst,Company Website,"Excel, Git, Python, Statistics",66,2025-05-06,Interview Scheduled,True,,False,False,False,2025-05
+C0002,Nisha Ali,Male,B.Tech,2.0,Coimbatore,Data Analyst,LinkedIn,"Excel, HTML/CSS, Power BI, SQL, Statistics",60,2025-11-05,Selected,True,20.0,False,False,False,2025-11
+C0003,Aditya Sharma,Male,M.Tech,3.0,Hyderabad,Data Analyst,Company Website,"Excel, Java, Power BI, Python, SQL, Statistics",79,2025-06-24,Rejected,False,,False,False,False,2025-06
+C0004,Meera Joseph,Male,MCA,1.0,Mumbai,Business Analyst,Naukri,"Communication, Python, Statistics",55,2025-08-24,Rejected,False,,False,False,False,2025-08
+C0005,Imran Menon,Male,B.E.,0.0,Bengaluru,QA Engineer,LinkedIn,"Communication, HTML/CSS, Power BI, Python, Tableau",61,2025-04-27,Interview Scheduled,True,,False,False,False,2025-04
+C0006,Keerthi Rao,Female,B.Sc,1.0,Singapore,Software Developer,LinkedIn,"AWS, Excel, Git",50,2025-05-17,Shortlisted,True,,False,False,False,2025-05
+C0007,Aisha Khan,Male,BCA,1.0,Pune,Software Developer,Indeed,"Git, Java, Power BI, SQL",62,2025-11-24,Interview Scheduled,True,,False,False,False,2025-11
+C0008,Rahul Reddy,Female,B.Sc,3.0,Bengaluru,Data Scientist,LinkedIn,"Communication, Git, Machine Learning, Power BI, Python, Statistics",62,2025-10-18,Rejected,False,,False,False,False,2025-10
+C0009,Aisha Joseph,Female,MBA,1.0,Mumbai,Software Developer,Company Website,"Excel, Java, Machine Learning, Power BI, SQL, Statistics",69,2025-08-08,Interview Scheduled,True,,False,False,False,2025-08
+C0010,Imran Singh,Male,MBA,0.0,Hyderabad,Software Developer,Naukri,"AWS, Communication, HTML/CSS",54,2025-08-05,Rejected,False,,False,False,False,2025-08
+C0011,Priya Ali,Female,M.Tech,2.0,Chennai,QA Engineer,Company Website,"Communication, Git, Java, Python, Tableau",69,2025-02-28,Rejected,False,,False,False,False,2025-02
+C0012,Kavin Patel,Male,MBA,8.0,Mumbai,HR Analyst,Job Fair,"Git, Statistics, Tableau",98,2025-04-02,Selected,True,26.0,False,False,False,2025-04
+C0013,Aisha Iyer,Female,MCA,4.0,Chennai,Software Developer,Company Website,"Java, Python, Tableau",77,2025-09-08,Selected,True,14.0,False,False,False,2025-09
+C0014,Priya Reddy,Male,MBA,0.0,Kochi,Data Analyst,Naukri,"Excel, Git, Machine Learning, Power BI, SQL, Statistics",42,2025-09-30,Under Review,False,,False,False,False,2025-09
+C0015,Nisha Sharma,Male,MCA,0.0,Coimbatore,Software Developer,Company Website,"HTML/CSS, Machine Learning, Power BI, Python, Statistics",47,2025-07-24,Rejected,False,,False,False,False,2025-07
+C0016,Nisha Sharma,Female,MCA,3.0,Coimbatore,Data Analyst,Company Website,"Excel, Git, HTML/CSS, Power BI, SQL",78,2025-01-04,Under Review,False,,False,False,False,2025-01
+C0017,Fathima Khan,Male,B.Tech,2.0,Coimbatore,Business Analyst,Indeed,"AWS, Excel, Machine Learning, Statistics",56,2025-09-06,Selected,True,14.0,False,False,False,2025-09
+C0018,Rohan Khan,Female,B.Tech,3.0,Bengaluru,Software Developer,Company Website,"AWS, Communication, Machine Learning, Power BI, Python, SQL",76,2025-07-01,Rejected,False,,False,False,False,2025-07
+C0019,Keerthi Sharma,Female,B.E.,0.0,Coimbatore,Software Developer,Referral,"Excel, Machine Learning, Power BI, Python, Statistics, Tableau",42,2025-03-13,Interview Scheduled,True,,False,False,False,2025-03
+C0020,Aditya Bose,Female,MCA,2.0,Chennai,HR Analyst,Job Fair,"Communication, Git, Machine Learning, Power BI",74,2025-05-02,Interview Scheduled,True,,False,False,False,2025-05
+C0021,Meera Iyer,Female,BCA,3.0,Chennai,Software Developer,Job Fair,"Communication, Excel, Machine Learning, Python, Statistics, Tableau",81,2025-05-16,Shortlisted,True,,False,False,False,2025-05
+C0022,Harish Patel,Female,MBA,0.0,Chennai,QA Engineer,Company Website,"AWS, Machine Learning, Statistics",62,2025-01-30,Selected,True,34.0,False,False,False,2025-01
+C0023,Santhosh Das,Female,B.Tech,0.0,Hyderabad,QA Engineer,LinkedIn,"AWS, Communication, Power BI, Python",61,2025-02-04,Applied,False,,False,False,False,2025-02
+C0024,Aditya Patel,Male,B.Tech,1.0,Pune,QA Engineer,Company Website,"Git, HTML/CSS, Java, Power BI, Tableau",44,2025-10-17,Rejected,False,,False,False,False,2025-10
+C0025,Harish Reddy,Female,B.Sc,2.0,Bengaluru,Data Scientist,LinkedIn,"Machine Learning, Power BI, Python, Statistics",58,2025-11-15,Applied,False,,False,False,False,2025-11
+C0026,Keerthi Reddy,Female,B.Tech,3.0,Coimbatore,Business Analyst,Indeed,"AWS, HTML/CSS, Java, SQL, Statistics, Tableau",77,2025-03-22,Under Review,False,,False,False,False,2025-03
+C0027,Rohan Iyer,Male,B.Sc,5.0,Bengaluru,Software Developer,Job Fair,"AWS, HTML/CSS, Power BI, Tableau",79,2025-10-11,Rejected,False,,False,False,False,2025-10
+C0028,Aisha Kumar,Male,BCA,2.0,Mumbai,QA Engineer,Job Fair,"Communication, Git, Tableau",59,2025-01-27,Under Review,False,,False,False,False,2025-01
+C0029,Aisha Joseph,Male,MBA,0.0,Mumbai,Software Developer,LinkedIn,"AWS, Excel, Python, SQL, Statistics, Tableau",58,2025-08-15,Rejected,False,,False,False,False,2025-08
+C0030,Ananya Nair,Male,MCA,3.0,Hyderabad,QA Engineer,Referral,"HTML/CSS, Java, Power BI, SQL, Statistics",69,2025-01-22,Shortlisted,True,,False,False,False,2025-01
+C0031,Rohan Khan,Male,MBA,0.0,Hyderabad,QA Engineer,Job Fair,"Communication, Excel, HTML/CSS, SQL",68,2025-05-02,Applied,False,,False,False,False,2025-05
+C0032,Nisha Iyer,Male,M.Tech,2.0,Coimbatore,HR Analyst,Indeed,"Communication, Machine Learning, SQL",50,2025-12-26,Rejected,False,,False,False,False,2025-12
+C0033,Vikram Nair,Male,B.Sc,3.0,Coimbatore,Business Analyst,LinkedIn,"Communication, Java, Python, Tableau",63,2025-12-04,Rejected,False,,False,False,False,2025-12
+C0034,Zoya Ahmed,Male,M.Tech,3.0,Singapore,HR Analyst,Job Fair,"AWS, Excel, Python, SQL, Tableau",68,2025-03-01,Rejected,False,,False,False,False,2025-03
+C0035,Vikram Kumar,Male,M.Tech,3.0,Singapore,HR Analyst,Referral,"AWS, Communication, Power BI",70,2025-09-19,Interview Scheduled,True,,False,False,False,2025-09
+C0036,Sneha Nair,Male,MCA,1.0,Coimbatore,Data Analyst,Indeed,"AWS, Excel, Java, Power BI, Python, SQL",67,2025-02-05,Shortlisted,True,,False,False,False,2025-02
+C0037,Aarav Reddy,Male,B.Sc,5.0,Hyderabad,HR Analyst,LinkedIn,"AWS, Communication, Excel, Git, Statistics, Tableau",90,2025-12-07,Rejected,False,,False,False,False,2025-12
+C0038,Meera Singh,Male,BCA,1.0,Singapore,Software Developer,Referral,"Excel, Machine Learning, Python, Statistics",65,2025-08-15,Rejected,False,,False,False,False,2025-08
+C0039,Zoya Joseph,Female,M.Tech,6.0,Coimbatore,Data Analyst,Company Website,"Excel, Git, Power BI, SQL",93,2025-04-26,Selected,True,22.0,False,False,False,2025-04
+C0040,Sneha Iyer,Female,BCA,0.0,Coimbatore,Data Scientist,Company Website,"Communication, Excel, Machine Learning, Power BI, Python, Statistics",53,2025-07-16,Rejected,False,,False,False,False,2025-07
+C0041,Harish Singh,Male,MCA,0.0,Kochi,HR Analyst,LinkedIn,"Excel, HTML/CSS, Machine Learning",69,2025-05-08,Rejected,False,,False,False,False,2025-05
+C0042,Vikram Khan,Male,MCA,1.0,Pune,Data Scientist,Naukri,"Excel, Git, Machine Learning, Python, Statistics, Tableau",57,2025-10-08,Under Review,False,,False,False,False,2025-10
+C0043,Arjun Patel,Female,B.E.,4.0,Mumbai,HR Analyst,Referral,"Git, Java, Statistics, Tableau",61,2025-05-27,Shortlisted,True,,False,False,False,2025-05
+C0044,Kavin Joseph,Male,BCA,0.0,Hyderabad,Software Developer,Company Website,"Communication, HTML/CSS, Java, Machine Learning, SQL, Statistics",54,2025-02-02,Under Review,False,,False,False,False,2025-02
+C0045,Sneha Singh,Female,M.Tech,3.0,Chennai,Data Scientist,Naukri,"Java, Machine Learning, Python, SQL, Statistics, Tableau",77,2025-10-22,Rejected,False,,False,False,False,2025-10
+C0046,Zoya Singh,Female,B.E.,3.0,Mumbai,Data Scientist,Referral,"Communication, Git, Java, Machine Learning, Python, Statistics",70,2025-01-15,Under Review,False,,False,False,False,2025-01
+C0047,Aditya Nair,Female,MCA,1.0,Chennai,Data Scientist,LinkedIn,"Excel, Machine Learning, Python, SQL, Statistics, Tableau",62,2025-08-08,Under Review,False,,False,False,False,2025-08
+C0048,Keerthi Kumar,Male,B.Sc,3.0,Singapore,Data Scientist,Naukri,"Communication, Machine Learning, Python, SQL, Statistics, Tableau",61,2025-07-14,Selected,True,30.0,False,False,False,2025-07
+C0049,Aarav Das,Female,MBA,3.0,Bengaluru,Software Developer,Naukri,"Git, Power BI, SQL",59,2025-11-30,Interview Scheduled,True,,False,False,False,2025-11
+C0050,Zoya Das,Female,B.E.,4.0,Kochi,Software Developer,Company Website,"Excel, Java, Machine Learning, Tableau",63,2025-10-16,Rejected,False,,False,False,False,2025-10
+C0051,Meera Joseph,Female,B.Sc,4.0,Bengaluru,Software Developer,Referral,"AWS, Communication, Git, Java, Power BI, Python",83,2025-06-09,Interview Scheduled,True,,False,False,False,2025-06
+C0052,Fathima Sharma,Male,M.Tech,1.0,Chennai,QA Engineer,Indeed,"Communication, Java, Python, SQL, Statistics",61,2025-08-08,Rejected,False,,False,False,False,2025-08
+C0053,Fathima Ali,Male,MBA,4.0,Kochi,Business Analyst,Company Website,"Git, HTML/CSS, Statistics, Tableau",73,2025-08-11,Under Review,False,,False,False,False,2025-08
+C0054,Imran Das,Male,MCA,8.0,Mumbai,HR Analyst,Indeed,"Machine Learning, Power BI, Tableau",96,2025-05-06,Rejected,False,,False,False,False,2025-05
+C0055,Vikram Singh,Female,B.Tech,0.0,Kochi,Business Analyst,Naukri,"AWS, Git, Java, Machine Learning, Power BI, Tableau",61,2025-04-04,Selected,True,29.0,False,False,False,2025-04
+C0056,Aarav Sharma,Male,B.E.,0.0,Bengaluru,QA Engineer,Indeed,"AWS, Communication, HTML/CSS, Machine Learning, Power BI, Statistics",56,2025-07-28,Applied,False,,False,False,False,2025-07
+C0057,Keerthi Nair,Male,BCA,2.0,Coimbatore,Software Developer,Indeed,"Communication, Git, Java, Machine Learning, Statistics",68,2025-10-25,Selected,True,30.0,False,False,False,2025-10
+C0058,Ananya Rao,Female,BCA,2.0,Mumbai,HR Analyst,Indeed,"HTML/CSS, Java, Power BI",69,2025-04-29,Applied,False,,False,False,False,2025-04
+C0059,Priya Reddy,Female,B.E.,1.0,Kochi,Software Developer,Indeed,"Git, Java, Power BI, Python, Tableau",64,2025-10-29,Under Review,False,,False,False,False,2025-10
+C0060,Santhosh Reddy,Male,MCA,0.0,Hyderabad,HR Analyst,Indeed,"Excel, HTML/CSS, Machine Learning, Python, SQL",50,2025-01-28,Applied,False,,False,False,False,2025-01
+C0061,Santhosh Menon,Female,BCA,4.0,Singapore,Data Scientist,LinkedIn,"Communication, Git, HTML/CSS, Machine Learning, Python, Statistics",88,2025-01-27,Selected,True,9.0,False,False,False,2025-01
+C0062,Zoya Khan,Female,B.E.,2.0,Mumbai,Software Developer,LinkedIn,"AWS, Communication, Statistics",52,2025-05-08,Interview Scheduled,True,,False,False,False,2025-05
+C0063,Kavin Menon,Female,BCA,4.0,Kochi,QA Engineer,Job Fair,"AWS, Communication, Git, Python, SQL, Tableau",81,2025-06-02,Rejected,False,,False,False,False,2025-06
+C0064,Imran Rao,Male,MBA,3.0,Bengaluru,Business Analyst,LinkedIn,"Communication, Excel, SQL",75,2025-03-30,Applied,False,,False,False,False,2025-03
+C0065,Ananya Singh,Female,B.Tech,3.0,Coimbatore,Business Analyst,Indeed,"AWS, Git, Machine Learning, Power BI, Python, Tableau",98,2025-05-25,Interview Scheduled,True,,False,False,False,2025-05
+C0066,Santhosh Bose,Male,B.E.,4.0,Mumbai,HR Analyst,Naukri,"AWS, Excel, Tableau",78,2025-02-06,Rejected,False,,False,False,False,2025-02
+C0067,Zoya Kumar,Male,B.Tech,1.0,Kochi,Data Scientist,Company Website,"AWS, Git, Machine Learning, Python, Statistics, Tableau",55,2025-12-25,Rejected,False,,False,False,False,2025-12
+C0068,Aisha Khan,Female,B.Sc,7.0,Mumbai,HR Analyst,LinkedIn,"AWS, Git, Tableau",70,2025-04-28,Interview Scheduled,True,,False,False,False,2025-04
+C0069,Rohan Nair,Female,MCA,1.0,Kochi,Data Scientist,Job Fair,"Git, HTML/CSS, Java, Machine Learning, Python, Statistics",70,2025-04-03,Shortlisted,True,,False,False,False,2025-04
+C0070,Rohan Sharma,Male,B.Sc,1.0,Pune,Software Developer,Company Website,"Excel, Java, Machine Learning, Python, SQL, Statistics",63,2025-05-28,Rejected,False,,False,False,False,2025-05
+C0071,Fathima Menon,Male,M.Tech,2.0,Chennai,QA Engineer,Company Website,"Communication, Java, Power BI, SQL, Statistics, Tableau",59,2025-10-05,Interview Scheduled,True,,False,False,False,2025-10
+C0072,Priya Reddy,Female,B.E.,0.0,Mumbai,Data Analyst,Referral,"Excel, HTML/CSS, Machine Learning, Power BI, Python, SQL",54,2025-05-28,Rejected,False,,False,False,False,2025-05
+C0073,Vikram Ahmed,Male,BCA,1.0,Bengaluru,QA Engineer,LinkedIn,"Excel, Git, Machine Learning, Python, Statistics, Tableau",56,2025-02-28,Selected,True,29.0,False,False,False,2025-02
+C0074,Vikram Khan,Male,B.E.,1.0,Kochi,Data Scientist,Referral,"AWS, Excel, Machine Learning, Python, Statistics",72,2025-07-16,Rejected,False,,False,False,False,2025-07
+C0075,Keerthi Ali,Male,M.Tech,3.0,Mumbai,Business Analyst,Naukri,"AWS, Excel, Git, HTML/CSS, Machine Learning",55,2025-05-25,Interview Scheduled,True,,False,False,False,2025-05
+C0076,Nisha Joseph,Male,MCA,3.0,Pune,Business Analyst,Referral,"AWS, Communication, HTML/CSS, Power BI",85,2025-06-14,Shortlisted,True,,False,False,False,2025-06
+C0077,Harish Das,Male,B.Sc,1.0,Kochi,Data Analyst,Company Website,"Excel, Git, HTML/CSS, Machine Learning, Power BI, SQL",45,2025-07-15,Rejected,False,,False,False,False,2025-07
+C0078,Rahul Sharma,Male,M.Tech,2.0,Kochi,Data Analyst,LinkedIn,"Communication, Excel, HTML/CSS, Power BI, SQL",82,2025-08-22,Selected,True,34.0,False,False,False,2025-08
+C0079,Arjun Iyer,Male,B.Sc,0.0,Pune,Business Analyst,Company Website,"Git, Java, Machine Learning, SQL, Statistics, Tableau",43,2025-06-18,Shortlisted,True,,False,False,False,2025-06
+C0080,Aarav Kumar,Male,MBA,6.0,Bengaluru,Software Developer,Referral,"Excel, Machine Learning, Tableau",72,2025-02-20,Rejected,False,,False,False,False,2025-02
+C0081,Priya Patel,Female,B.Sc,5.0,Singapore,Data Analyst,Indeed,"AWS, Communication, Excel, Power BI, SQL, Statistics",64,2025-03-16,Under Review,False,,False,False,False,2025-03
+C0082,Vikram Menon,Female,M.Tech,0.0,Pune,QA Engineer,Company Website,"AWS, Excel, HTML/CSS, Machine Learning, Power BI, Tableau",59,2025-05-04,Interview Scheduled,True,,False,False,False,2025-05
+C0083,Kavin Ahmed,Male,B.Sc,2.0,Hyderabad,Data Scientist,LinkedIn,"Communication, Git, Machine Learning, Python, Statistics, Tableau",59,2025-06-26,Shortlisted,True,,False,False,False,2025-06
+C0084,Aarav Das,Female,B.E.,5.0,Pune,Data Analyst,Referral,"Communication, Excel, HTML/CSS, Power BI, SQL, Tableau",66,2025-10-22,Shortlisted,True,,False,False,False,2025-10
+C0085,Zoya Reddy,Female,MBA,2.0,Kochi,QA Engineer,Naukri,"AWS, HTML/CSS, Java, Power BI",70,2025-05-27,Applied,False,,False,False,False,2025-05
+C0086,Meera Nair,Male,B.Tech,3.0,Chennai,HR Analyst,Indeed,"AWS, Excel, Java",61,2025-08-14,Selected,True,9.0,False,False,False,2025-08
+C0087,Ananya Ali,Female,B.E.,4.0,Hyderabad,Software Developer,Naukri,"Excel, Git, Java, Machine Learning, Tableau",68,2025-07-07,Selected,True,32.0,False,False,False,2025-07
+C0088,Keerthi Sharma,Male,M.Tech,1.0,Coimbatore,Software Developer,Naukri,"Communication, Excel, Java, Python, SQL, Statistics",68,2025-12-12,Interview Scheduled,True,,False,False,False,2025-12
+C0089,Zoya Bose,Male,MBA,4.0,Mumbai,Business Analyst,Company Website,"Git, Machine Learning, Power BI, Python, SQL",78,2025-11-23,Under Review,False,,False,False,False,2025-11
+C0090,Aisha Reddy,Male,B.E.,1.0,Bengaluru,QA Engineer,Company Website,"Communication, Excel, Git, Python, SQL",52,2025-08-26,Under Review,False,,False,False,False,2025-08
+C0091,Ananya Joseph,Male,B.Tech,2.0,Coimbatore,Data Analyst,Job Fair,"Excel, Java, Machine Learning, Power BI, SQL, Statistics",63,2025-03-11,Under Review,False,,False,False,False,2025-03
+C0092,Ananya Menon,Male,BCA,3.0,Mumbai,QA Engineer,LinkedIn,"HTML/CSS, Java, Machine Learning, Power BI",65,2025-07-09,Shortlisted,True,,False,False,False,2025-07
+C0093,Zoya Kumar,Female,MBA,4.0,Singapore,QA Engineer,LinkedIn,"HTML/CSS, Machine Learning, Power BI, Python",82,2025-05-22,Selected,True,27.0,False,False,False,2025-05
+C0094,Kavin Joseph,Female,B.E.,2.0,Hyderabad,Business Analyst,Naukri,"AWS, Power BI, Statistics",70,2025-04-16,Rejected,False,,False,False,False,2025-04
+C0095,Vikram Khan,Female,M.Tech,2.0,Hyderabad,Business Analyst,Naukri,"Excel, Git, Tableau",73,2025-11-02,Selected,True,24.0,False,False,False,2025-11
+C0096,Vikram Kumar,Female,MBA,3.0,Chennai,Data Analyst,LinkedIn,"AWS, Excel, Java, Power BI, SQL",69,2025-07-03,Shortlisted,True,,False,False,False,2025-07
+C0097,Nisha Das,Female,BCA,1.0,Bengaluru,HR Analyst,Company Website,"AWS, Java, Machine Learning, Python, Statistics, Tableau",76,2025-09-01,Rejected,False,,False,False,False,2025-09
+C0098,Ananya Ali,Male,M.Tech,5.0,Mumbai,HR Analyst,Referral,"Communication, Git, Machine Learning",87,2025-01-16,Under Review,False,,False,False,False,2025-01
+C0099,Rohan Ahmed,Male,B.Tech,2.0,Singapore,Data Analyst,Company Website,"AWS, Excel, Git, Power BI, SQL, Tableau",54,2025-02-03,Selected,True,29.0,False,False,False,2025-02
+C0100,Kavin Ahmed,Male,MCA,0.0,Pune,Data Scientist,LinkedIn,"Git, HTML/CSS, Machine Learning, Python, Statistics",71,2025-12-26,Shortlisted,True,,False,False,False,2025-12
+C0101,Divya Patel,Male,BCA,4.0,Singapore,Software Developer,Naukri,"AWS, Communication, HTML/CSS, Java, Machine Learning, Python",84,2025-07-24,Selected,True,15.0,False,False,False,2025-07
+C0102,Ananya Ahmed,Male,B.Tech,3.0,Bengaluru,Data Analyst,LinkedIn,"Excel, Git, Java, Power BI, SQL, Statistics",62,2025-02-19,Selected,True,28.0,False,False,False,2025-02
+C0103,Fathima Iyer,Female,M.Tech,3.0,Pune,HR Analyst,Naukri,"AWS, Java, Power BI, Python, Tableau",78,2025-01-27,Selected,True,11.0,False,False,False,2025-01
+C0104,Aarav Das,Male,M.Tech,0.0,Singapore,Business Analyst,LinkedIn,"AWS, Communication, Git, Statistics",42,2025-05-23,Applied,False,,False,False,False,2025-05
+C0105,Arjun Patel,Female,B.E.,1.0,Mumbai,Data Analyst,Company Website,"AWS, Communication, Excel, Java, Power BI, SQL",55,2025-06-08,Shortlisted,True,,False,False,False,2025-06
+C0106,Aisha Patel,Female,MBA,4.0,Coimbatore,Data Analyst,Indeed,"Excel, Git, Java, Power BI, SQL, Tableau",74,2025-08-21,Selected,True,35.0,False,False,False,2025-08
+C0107,Harish Sharma,Male,B.Tech,2.0,Bengaluru,QA Engineer,Indeed,"AWS, Communication, HTML/CSS, Machine Learning, Python, Tableau",62,2025-12-05,Rejected,False,,False,False,False,2025-12
+C0108,Zoya Kumar,Female,B.Tech,5.0,Mumbai,Data Scientist,Company Website,"Git, Machine Learning, Python, SQL, Statistics, Tableau",84,2025-10-31,Applied,False,,False,False,False,2025-10
+C0109,Priya Patel,Male,B.Sc,0.0,Coimbatore,Software Developer,Naukri,"Communication, Java, Machine Learning, Python, SQL",44,2025-05-11,Rejected,False,,False,False,False,2025-05
+C0110,Imran Bose,Female,MBA,2.0,Coimbatore,QA Engineer,Referral,"AWS, Communication, Git, Python, SQL",74,2025-12-09,Rejected,False,,False,False,False,2025-12
+C0111,Zoya Ali,Male,MCA,3.0,Pune,Business Analyst,Referral,"Communication, Git, Java, Python, SQL, Tableau",70,2025-12-30,Interview Scheduled,True,,False,False,False,2025-12
+C0112,Rohan Khan,Female,BCA,1.0,Bengaluru,Data Analyst,Indeed,"Communication, Excel, Power BI, Python, SQL, Statistics",74,2025-10-29,Interview Scheduled,True,,False,False,False,2025-10
+C0113,Rahul Reddy,Female,MCA,2.0,Bengaluru,Data Analyst,Referral,"Excel, Git, Java, Power BI, Python, SQL",74,2025-04-10,Rejected,False,,False,False,False,2025-04
+C0114,Imran Khan,Male,MCA,2.0,Hyderabad,Software Developer,Naukri,"Excel, Git, Machine Learning",53,2025-12-02,Interview Scheduled,True,,False,False,False,2025-12
+C0115,Meera Khan,Male,MCA,0.0,Singapore,HR Analyst,Naukri,"Excel, Git, Machine Learning, Python, Statistics",58,2025-11-18,Interview Scheduled,True,,False,False,False,2025-11
+C0116,Arjun Das,Male,B.Tech,4.0,Singapore,QA Engineer,Referral,"AWS, Git, Java, Machine Learning, SQL, Tableau",85,2025-06-08,Applied,False,,False,False,False,2025-06
+C0117,Rahul Kumar,Male,MCA,2.0,Chennai,Data Scientist,Referral,"AWS, Java, Machine Learning, Python, Statistics",62,2025-10-20,Applied,False,,False,False,False,2025-10
+C0118,Harish Singh,Female,M.Tech,3.0,Singapore,Data Analyst,Job Fair,"AWS, Excel, Machine Learning, Power BI, SQL",60,2025-02-13,Applied,False,,False,False,False,2025-02
+C0119,Arjun Nair,Female,B.Sc,3.0,Mumbai,Business Analyst,Indeed,"Git, HTML/CSS, Java",70,2025-06-23,Shortlisted,True,,False,False,False,2025-06
+C0120,Divya Reddy,Male,MBA,2.0,Pune,QA Engineer,Indeed,"AWS, Excel, Java, Python",65,2025-12-03,Under Review,False,,False,False,False,2025-12
+C0121,Harish Nair,Female,MCA,5.0,Bengaluru,Software Developer,Indeed,"Communication, Excel, Git, Python, Statistics",83,2025-07-12,Under Review,False,,False,False,False,2025-07
+C0122,Ananya Singh,Female,B.Sc,2.0,Hyderabad,Business Analyst,Job Fair,"AWS, Excel, HTML/CSS, Power BI, Python, Statistics",48,2025-06-24,Selected,True,34.0,False,False,False,2025-06
+C0123,Aisha Ahmed,Male,B.Sc,3.0,Hyderabad,HR Analyst,Company Website,"AWS, Excel, HTML/CSS, Machine Learning",72,2025-03-20,Interview Scheduled,True,,False,False,False,2025-03
+C0124,Meera Khan,Male,MBA,0.0,Coimbatore,HR Analyst,Job Fair,"AWS, HTML/CSS, Machine Learning, Power BI, Statistics",66,2025-11-09,Interview Scheduled,True,,False,False,False,2025-11
+C0125,Zoya Patel,Male,B.Sc,5.0,Kochi,Software Developer,Referral,"AWS, Communication, Excel, HTML/CSS, Power BI, Statistics",78,2025-05-25,Under Review,False,,False,False,False,2025-05
+C0126,Meera Sharma,Female,MBA,6.0,Kochi,Data Analyst,Naukri,"Excel, HTML/CSS, Power BI, Python, SQL, Statistics",98,2025-10-11,Shortlisted,True,,False,False,False,2025-10
+C0127,Aisha Ahmed,Male,BCA,4.0,Hyderabad,Business Analyst,Naukri,"Communication, Java, Machine Learning, SQL",84,2025-02-16,Rejected,False,,False,False,False,2025-02
+C0128,Aisha Reddy,Male,BCA,4.0,Bengaluru,Software Developer,Indeed,"Excel, Git, Java, Python, Statistics",56,2025-01-15,Shortlisted,True,,False,False,False,2025-01
+C0129,Rahul Singh,Male,M.Tech,2.0,Hyderabad,HR Analyst,Naukri,"AWS, Git, HTML/CSS, Python, SQL, Tableau",71,2025-08-29,Under Review,False,,False,False,False,2025-08
+C0130,Imran Sharma,Female,M.Tech,6.0,Mumbai,Data Analyst,LinkedIn,"AWS, Communication, Excel, Power BI, SQL",73,2025-03-04,Applied,False,,False,False,False,2025-03
+C0131,Aarav Das,Male,MCA,0.0,Chennai,Data Scientist,Company Website,"Excel, HTML/CSS, Machine Learning, Python, Statistics, Tableau",55,2025-10-22,Applied,False,,False,False,False,2025-10
+C0132,Harish Singh,Female,MCA,0.0,Pune,Software Developer,LinkedIn,"Java, Python, Statistics",54,2025-12-09,Rejected,False,,False,False,False,2025-12
+C0133,Nisha Rao,Female,M.Tech,3.0,Kochi,Data Scientist,LinkedIn,"Java, Machine Learning, Python, SQL, Statistics, Tableau",62,2025-07-18,Rejected,False,,False,False,False,2025-07
+C0134,Rahul Sharma,Male,MBA,2.0,Singapore,QA Engineer,LinkedIn,"AWS, Excel, Git, HTML/CSS, Machine Learning",74,2025-06-30,Rejected,False,,False,False,False,2025-06
+C0135,Aditya Joseph,Male,B.Sc,1.0,Coimbatore,Data Analyst,LinkedIn,"Excel, Java, Power BI, SQL, Statistics, Tableau",50,2025-04-13,Rejected,False,,False,False,False,2025-04
+C0136,Imran Bose,Male,B.Tech,2.0,Coimbatore,Business Analyst,Indeed,"Communication, Java, Python, Statistics, Tableau",53,2025-01-25,Shortlisted,True,,False,False,False,2025-01
+C0137,Meera Nair,Female,B.E.,6.0,Kochi,Business Analyst,Company Website,"Communication, Excel, Git, HTML/CSS, Python",82,2025-07-08,Selected,True,24.0,False,False,False,2025-07
+C0138,Divya Das,Male,B.Sc,3.0,Mumbai,Data Analyst,Indeed,"Excel, Git, Java, Machine Learning, Power BI, SQL",78,2025-11-05,Selected,True,34.0,False,False,False,2025-11
+C0139,Zoya Menon,Male,MBA,2.0,Chennai,Business Analyst,LinkedIn,"AWS, Communication, Excel, Java, SQL, Statistics",63,2025-11-23,Interview Scheduled,True,,False,False,False,2025-11
+C0140,Imran Nair,Male,B.E.,1.0,Bengaluru,Data Analyst,LinkedIn,"AWS, Communication, Excel, Java, Power BI, SQL",52,2025-11-27,Shortlisted,True,,False,False,False,2025-11
+C0141,Aarav Rao,Female,M.Tech,0.0,Bengaluru,Data Scientist,Referral,"Communication, Java, Machine Learning, Python, Statistics, Tableau",67,2025-09-29,Interview Scheduled,True,,False,False,False,2025-09
+C0142,Kavin Sharma,Female,MCA,3.0,Pune,Data Scientist,Job Fair,"HTML/CSS, Machine Learning, Power BI, Python, Statistics, Tableau",73,2025-03-02,Shortlisted,True,,False,False,False,2025-03
+C0143,Arjun Singh,Male,BCA,2.0,Hyderabad,Data Analyst,Job Fair,"Excel, Git, HTML/CSS, Java, Power BI, SQL",53,2025-08-16,Rejected,False,,False,False,False,2025-08
+C0144,Rahul Iyer,Male,M.Tech,1.0,Hyderabad,Business Analyst,Company Website,"Java, Power BI, Python, Statistics",47,2025-12-25,Selected,True,13.0,False,False,False,2025-12
+C0145,Aditya Rao,Male,B.Sc,0.0,Singapore,Data Analyst,Referral,"AWS, Excel, Git, Power BI, Python, SQL",46,2025-10-10,Rejected,False,,False,False,False,2025-10
+C0146,Imran Menon,Male,BCA,3.0,Pune,QA Engineer,Naukri,"Git, Java, Machine Learning, Python",75,2025-02-07,Under Review,False,,False,False,False,2025-02
+C0147,Priya Patel,Male,M.Tech,1.0,Hyderabad,Software Developer,Naukri,"Excel, HTML/CSS, Machine Learning, Python, SQL, Statistics",60,2025-03-08,Interview Scheduled,True,,False,False,False,2025-03
+C0148,Rahul Menon,Male,B.E.,1.0,Singapore,HR Analyst,Job Fair,"Git, Power BI, Python, Statistics, Tableau",71,2025-09-23,Rejected,False,,False,False,False,2025-09
+C0149,Santhosh Kumar,Female,MCA,5.0,Bengaluru,QA Engineer,Referral,"AWS, Excel, Git, Java",68,2025-03-28,Shortlisted,True,,False,False,False,2025-03
+C0150,Meera Ali,Female,B.Tech,2.0,Mumbai,Data Analyst,Company Website,"AWS, Excel, Git, Machine Learning, Power BI, SQL",63,2025-10-20,Rejected,False,,False,False,False,2025-10
+C0151,Fathima Ali,Female,BCA,1.0,Mumbai,HR Analyst,Referral,"Communication, Excel, Machine Learning",51,2025-12-19,Rejected,False,,False,False,False,2025-12
+C0152,Rohan Iyer,Male,MCA,1.0,Hyderabad,Business Analyst,Indeed,"Communication, Excel, Java, Python, Statistics",55,2025-06-13,Rejected,False,,False,False,False,2025-06
+C0153,Sneha Iyer,Female,B.Sc,0.0,Kochi,Data Analyst,Indeed,"AWS, Communication, Excel, Power BI, SQL, Tableau",58,2025-02-19,Rejected,False,,False,False,False,2025-02
+C0154,Arjun Ahmed,Male,MCA,3.0,Singapore,Business Analyst,LinkedIn,"AWS, Git, Machine Learning, SQL, Statistics, Tableau",69,2025-03-23,Under Review,False,,False,False,False,2025-03
+C0155,Ananya Ahmed,Female,B.E.,1.0,Singapore,Software Developer,LinkedIn,"AWS, Communication, Git, Machine Learning, SQL, Tableau",52,2025-05-25,Applied,False,,False,False,False,2025-05
+C0156,Kavin Nair,Male,MBA,6.0,Singapore,Business Analyst,Naukri,"AWS, Communication, SQL",98,2025-07-07,Selected,True,24.0,False,False,False,2025-07
+C0157,Divya Khan,Male,BCA,1.0,Kochi,Data Analyst,Naukri,"Communication, Excel, Power BI, Python, SQL",62,2025-05-24,Shortlisted,True,,False,False,False,2025-05
+C0158,Rohan Khan,Male,B.Sc,0.0,Hyderabad,QA Engineer,LinkedIn,"AWS, Excel, Git, Java, SQL, Statistics",52,2025-09-18,Interview Scheduled,True,,False,False,False,2025-09
+C0159,Zoya Rao,Male,BCA,4.0,Hyderabad,QA Engineer,Company Website,"AWS, Excel, HTML/CSS, Java",57,2025-09-21,Selected,True,19.0,False,False,False,2025-09
+C0160,Aarav Das,Male,B.Sc,8.0,Kochi,QA Engineer,Company Website,"Communication, Git, Java, Python, SQL, Tableau",78,2025-06-03,Selected,True,16.0,False,False,False,2025-06
+C0161,Nisha Kumar,Female,MBA,1.0,Coimbatore,Business Analyst,Company Website,"AWS, Communication, Excel, Git, HTML/CSS, Statistics",57,2025-10-26,Selected,True,28.0,False,False,False,2025-10
+C0162,Aisha Rao,Female,B.Tech,1.0,Kochi,Software Developer,Indeed,"AWS, Communication, HTML/CSS, Machine Learning, Power BI, Statistics",64,2025-03-19,Under Review,False,,False,False,False,2025-03
+C0163,Divya Menon,Male,B.E.,1.0,Singapore,QA Engineer,Job Fair,"Excel, HTML/CSS, Java, Machine Learning, Statistics, Tableau",79,2025-09-02,Rejected,False,,False,False,False,2025-09
+C0164,Rohan Ali,Male,BCA,3.0,Coimbatore,QA Engineer,Job Fair,"Git, HTML/CSS, Machine Learning, Power BI, Tableau",68,2025-05-23,Rejected,False,,False,False,False,2025-05
+C0165,Arjun Nair,Male,M.Tech,3.0,Mumbai,QA Engineer,Indeed,"AWS, Communication, Excel, Java, SQL, Tableau",84,2025-10-21,Rejected,False,,False,False,False,2025-10
+C0166,Nisha Kumar,Female,B.Sc,1.0,Kochi,HR Analyst,LinkedIn,"Excel, Power BI, Python, Statistics, Tableau",62,2025-10-03,Rejected,False,,False,False,False,2025-10
+C0167,Fathima Ali,Female,B.E.,3.0,Chennai,HR Analyst,LinkedIn,"AWS, Excel, Git, Power BI, Python, SQL",76,2025-06-19,Shortlisted,True,,False,False,False,2025-06
+C0168,Priya Bose,Female,B.Sc,2.0,Mumbai,Business Analyst,Company Website,"Communication, Excel, SQL, Statistics",71,2025-02-15,Shortlisted,True,,False,False,False,2025-02
+C0169,Zoya Sharma,Male,M.Tech,1.0,Kochi,Data Scientist,LinkedIn,"AWS, Machine Learning, Python, SQL, Statistics, Tableau",42,2025-05-29,Interview Scheduled,True,,False,False,False,2025-05
+C0170,Imran Menon,Male,BCA,0.0,Kochi,Business Analyst,Job Fair,"Excel, Java, Power BI, Python, Statistics, Tableau",52,2025-03-10,Shortlisted,True,,False,False,False,2025-03
+C0171,Harish Nair,Female,B.E.,4.0,Chennai,HR Analyst,Company Website,"AWS, Communication, Excel, Git",73,2025-06-01,Rejected,False,,False,False,False,2025-06
+C0172,Imran Khan,Male,MBA,3.0,Bengaluru,Data Scientist,LinkedIn,"Java, Machine Learning, Power BI, Python, SQL, Statistics",75,2025-03-13,Rejected,False,,False,False,False,2025-03
+C0173,Meera Patel,Male,B.Sc,3.0,Chennai,Business Analyst,Indeed,"Git, Machine Learning, Python, SQL",78,2025-07-04,Under Review,False,,False,False,False,2025-07
+C0174,Fathima Patel,Male,MCA,1.0,Mumbai,HR Analyst,Company Website,"AWS, Excel, Git, Java, Power BI",64,2025-11-24,Rejected,False,,False,False,False,2025-11
+C0175,Imran Singh,Male,MCA,5.0,Singapore,HR Analyst,Indeed,"AWS, Git, Power BI, Python, Statistics, Tableau",84,2025-10-09,Rejected,False,,False,False,False,2025-10
+C0176,Harish Ali,Female,MCA,5.0,Bengaluru,Data Analyst,LinkedIn,"AWS, Excel, HTML/CSS, Power BI, SQL, Statistics",76,2025-10-08,Selected,True,17.0,False,False,False,2025-10
+C0177,Santhosh Kumar,Male,B.E.,4.0,Kochi,HR Analyst,LinkedIn,"Communication, Excel, Machine Learning, Power BI, SQL, Statistics",64,2025-09-19,Interview Scheduled,True,,False,False,False,2025-09
+C0178,Sneha Nair,Female,M.Tech,3.0,Mumbai,HR Analyst,Company Website,"AWS, HTML/CSS, Power BI, Python, SQL",87,2025-07-22,Rejected,False,,False,False,False,2025-07
+C0179,Rahul Khan,Male,B.Tech,0.0,Bengaluru,QA Engineer,Job Fair,"Communication, Excel, Tableau",65,2025-08-30,Applied,False,,False,False,False,2025-08
+C0180,Priya Singh,Male,BCA,3.0,Kochi,Business Analyst,Naukri,"Excel, Git, Java, Python, SQL, Statistics",57,2025-07-13,Interview Scheduled,True,,False,False,False,2025-07
+C0181,Nisha Iyer,Male,B.E.,3.0,Coimbatore,QA Engineer,Naukri,"AWS, Communication, Git, Machine Learning, Statistics",74,2025-01-12,Applied,False,,False,False,False,2025-01
+C0182,Aarav Iyer,Female,B.E.,1.0,Mumbai,Business Analyst,LinkedIn,"AWS, Communication, Git",61,2025-02-27,Interview Scheduled,True,,False,False,False,2025-02
+C0183,Imran Iyer,Female,B.Tech,5.0,Chennai,Data Analyst,Referral,"Communication, Excel, Power BI, SQL",72,2025-12-11,Applied,False,,False,False,False,2025-12
+C0184,Rahul Menon,Female,B.E.,0.0,Mumbai,Data Analyst,LinkedIn,"AWS, Excel, HTML/CSS, Java, Power BI, SQL",51,2025-10-22,Under Review,False,,False,False,False,2025-10
+C0185,Fathima Kumar,Male,B.Sc,2.0,Mumbai,Data Scientist,LinkedIn,"Communication, Git, HTML/CSS, Machine Learning, Python, Statistics",72,2025-10-30,Shortlisted,True,,False,False,False,2025-10
+C0186,Keerthi Ali,Female,MBA,2.0,Pune,HR Analyst,Naukri,"Communication, Excel, Git, HTML/CSS, Statistics, Tableau",61,2025-06-13,Rejected,False,,False,False,False,2025-06
+C0187,Vikram Iyer,Male,B.Sc,0.0,Hyderabad,Software Developer,Naukri,"Communication, Excel, Git, HTML/CSS, Python, Statistics",42,2025-01-30,Applied,False,,False,False,False,2025-01
+C0188,Arjun Iyer,Female,B.Tech,0.0,Kochi,HR Analyst,Naukri,"Communication, HTML/CSS, SQL, Tableau",42,2025-02-17,Shortlisted,True,,False,False,False,2025-02
+C0189,Zoya Rao,Female,B.E.,2.0,Singapore,Data Scientist,Indeed,"HTML/CSS, Machine Learning, Power BI, Python, Statistics",48,2025-01-08,Rejected,False,,False,False,False,2025-01
+C0190,Harish Bose,Male,B.E.,0.0,Singapore,Data Scientist,Naukri,"Git, Java, Machine Learning, Python, Statistics, Tableau",52,2025-07-14,Shortlisted,True,,False,False,False,2025-07
+C0191,Nisha Rao,Female,B.Tech,6.0,Kochi,Data Scientist,Naukri,"Communication, HTML/CSS, Java, Machine Learning, Python, Statistics",92,2025-06-13,Selected,True,25.0,False,False,False,2025-06
+C0192,Keerthi Menon,Male,B.Sc,0.0,Pune,Data Analyst,Indeed,"AWS, Communication, Excel, HTML/CSS, Power BI, SQL",57,2025-04-11,Rejected,False,,False,False,False,2025-04
+C0193,Keerthi Ali,Female,M.Tech,1.0,Kochi,Business Analyst,Job Fair,"AWS, Excel, Git, Java, Machine Learning, Statistics",59,2025-11-25,Shortlisted,True,,False,False,False,2025-11
+C0194,Nisha Sharma,Female,MBA,1.0,Chennai,QA Engineer,Referral,"Communication, Excel, SQL",61,2025-02-08,Rejected,False,,False,False,False,2025-02
+C0195,Aarav Singh,Male,B.E.,2.0,Kochi,Data Analyst,Indeed,"AWS, Excel, Git, Machine Learning, Power BI, SQL",63,2025-11-13,Rejected,False,,False,False,False,2025-11
+C0196,Zoya Singh,Male,B.Sc,7.0,Chennai,QA Engineer,Referral,"AWS, Excel, Git, HTML/CSS, Python, Statistics",77,2025-12-24,Selected,True,13.0,False,False,False,2025-12
+C0197,Aisha Sharma,Male,B.Sc,2.0,Pune,Business Analyst,LinkedIn,"AWS, Git, Java, Power BI, Python, Tableau",76,2025-07-27,Shortlisted,True,,False,False,False,2025-07
+C0198,Ananya Bose,Female,BCA,5.0,Kochi,Data Scientist,LinkedIn,"Communication, Java, Machine Learning, Python, Statistics",58,2025-01-05,Selected,True,25.0,False,False,False,2025-01
+C0199,Aarav Iyer,Female,B.E.,3.0,Kochi,Software Developer,Indeed,"AWS, Excel, Java, SQL, Statistics",65,2025-02-08,Shortlisted,True,,False,False,False,2025-02
+C0200,Keerthi Nair,Male,M.Tech,4.0,Pune,HR Analyst,Job Fair,"AWS, Communication, HTML/CSS, Power BI",63,2025-06-03,Rejected,False,,False,False,False,2025-06
+C0201,Arjun Nair,Male,B.E.,3.0,Bengaluru,HR Analyst,Referral,"Communication, Power BI, Python",60,2025-06-27,Rejected,False,,False,False,False,2025-06
+C0202,Santhosh Menon,Male,B.Tech,1.0,Mumbai,Business Analyst,Naukri,"AWS, Communication, Java, Power BI, Python, Statistics",50,2025-08-19,Rejected,False,,False,False,False,2025-08
+C0203,Rahul Rao,Male,M.Tech,2.0,Mumbai,Data Analyst,Naukri,"Communication, Excel, Power BI, SQL, Tableau",64,2025-02-07,Interview Scheduled,True,,False,False,False,2025-02
+C0204,Sneha Ali,Male,B.Sc,2.0,Bengaluru,Business Analyst,LinkedIn,"AWS, Excel, Java, Machine Learning, Python, Tableau",60,2025-06-07,Interview Scheduled,True,,False,False,False,2025-06
+C0205,Arjun Rao,Female,B.Tech,3.0,Bengaluru,Data Analyst,Indeed,"Communication, Excel, HTML/CSS, Power BI, SQL, Tableau",69,2025-02-17,Interview Scheduled,True,,False,False,False,2025-02
+C0206,Rahul Sharma,Female,MCA,1.0,Hyderabad,QA Engineer,Company Website,"Git, HTML/CSS, Machine Learning, Tableau",52,2025-03-28,Rejected,False,,False,False,False,2025-03
+C0207,Ananya Patel,Male,B.Sc,0.0,Pune,Data Scientist,Indeed,"Git, Machine Learning, Power BI, Python, Statistics, Tableau",68,2025-02-09,Under Review,False,,False,False,False,2025-02
+C0208,Rohan Das,Female,BCA,0.0,Singapore,Data Analyst,Naukri,"Communication, Excel, Java, Machine Learning, Power BI, SQL",45,2025-07-14,Interview Scheduled,True,,False,False,False,2025-07
+C0209,Aditya Reddy,Male,B.Sc,4.0,Hyderabad,Data Scientist,Job Fair,"Git, HTML/CSS, Machine Learning, Power BI, Python, Statistics",59,2025-06-13,Shortlisted,True,,False,False,False,2025-06
+C0210,Kavin Ali,Male,B.Tech,0.0,Coimbatore,Business Analyst,Company Website,"Git, Machine Learning, SQL, Statistics",47,2025-10-07,Under Review,False,,False,False,False,2025-10
+C0211,Arjun Ali,Male,B.Tech,4.0,Pune,HR Analyst,Company Website,"Communication, Excel, Power BI, Statistics, Tableau",72,2025-03-13,Shortlisted,True,,False,False,False,2025-03
+C0212,Zoya Kumar,Male,BCA,7.0,Pune,QA Engineer,Referral,"Java, Power BI, Python",93,2025-07-04,Selected,True,12.0,False,False,False,2025-07
+C0213,Imran Nair,Male,M.Tech,3.0,Pune,Business Analyst,LinkedIn,"AWS, Git, HTML/CSS, Power BI, Statistics",68,2025-02-20,Shortlisted,True,,False,False,False,2025-02
+C0214,Rahul Nair,Male,M.Tech,1.0,Hyderabad,Data Scientist,Indeed,"Communication, HTML/CSS, Machine Learning, Python, Statistics, Tableau",53,2025-01-13,Selected,True,30.0,False,False,False,2025-01
+C0215,Aisha Khan,Female,BCA,0.0,Coimbatore,Business Analyst,Referral,"Excel, Git, HTML/CSS, Java, Machine Learning, Python",57,2025-06-28,Interview Scheduled,True,,False,False,False,2025-06
+C0216,Priya Nair,Male,M.Tech,1.0,Singapore,Data Analyst,Company Website,"Excel, HTML/CSS, Power BI, SQL, Statistics",65,2025-12-13,Selected,True,24.0,False,False,False,2025-12
+C0217,Sneha Ahmed,Female,B.E.,3.0,Pune,Data Scientist,Company Website,"AWS, Communication, Machine Learning, Python, SQL, Statistics",76,2025-04-06,Interview Scheduled,True,,False,False,False,2025-04
+C0218,Priya Nair,Male,B.E.,0.0,Coimbatore,HR Analyst,Indeed,"AWS, Python, Statistics",42,2025-12-27,Rejected,False,,False,False,False,2025-12
+C0219,Divya Joseph,Male,BCA,3.0,Bengaluru,Software Developer,Indeed,"AWS, Communication, Git, HTML/CSS, Python",60,2025-09-08,Selected,True,18.0,False,False,False,2025-09
+C0220,Ananya Iyer,Male,B.E.,0.0,Mumbai,QA Engineer,Job Fair,"Excel, Git, Java",57,2025-10-30,Rejected,False,,False,False,False,2025-10
+C0221,Fathima Menon,Female,B.E.,5.0,Singapore,Data Analyst,Company Website,"AWS, Communication, Excel, HTML/CSS, Power BI, SQL",69,2025-09-19,Shortlisted,True,,False,False,False,2025-09
+C0222,Fathima Patel,Female,B.E.,6.0,Kochi,QA Engineer,Indeed,"AWS, Git, Java, Machine Learning, SQL",79,2025-04-06,Interview Scheduled,True,,False,False,False,2025-04
+C0223,Nisha Reddy,Female,MCA,4.0,Kochi,Data Scientist,Indeed,"Excel, Git, HTML/CSS, Machine Learning, Python, Statistics",61,2025-09-09,Selected,True,7.0,False,False,False,2025-09
+C0224,Divya Singh,Female,B.E.,7.0,Mumbai,Business Analyst,LinkedIn,"AWS, Communication, HTML/CSS, Python, Statistics, Tableau",86,2025-08-23,Selected,True,24.0,False,False,False,2025-08
+C0225,Arjun Ali,Female,BCA,2.0,Coimbatore,HR Analyst,Job Fair,"HTML/CSS, Machine Learning, SQL, Tableau",64,2025-02-22,Selected,True,18.0,False,False,False,2025-02
+C0226,Aisha Das,Male,B.E.,2.0,Singapore,Software Developer,Naukri,"AWS, Communication, Excel, HTML/CSS, Power BI, Statistics",78,2025-11-09,Shortlisted,True,,False,False,False,2025-11
+C0227,Rahul Khan,Male,B.Sc,4.0,Hyderabad,QA Engineer,Indeed,"AWS, HTML/CSS, Python, Statistics, Tableau",67,2025-12-27,Interview Scheduled,True,,False,False,False,2025-12
+C0228,Fathima Patel,Male,B.Sc,4.0,Hyderabad,Data Analyst,Company Website,"Communication, Excel, Java, Power BI, SQL",58,2025-03-09,Rejected,False,,False,False,False,2025-03
+C0229,Divya Ali,Male,BCA,2.0,Pune,HR Analyst,Referral,"Communication, Statistics, Tableau",68,2025-11-21,Shortlisted,True,,False,False,False,2025-11
+C0230,Sneha Joseph,Female,MCA,3.0,Chennai,Business Analyst,Naukri,"Communication, Git, HTML/CSS, Java, Python, Statistics",75,2025-02-17,Interview Scheduled,True,,False,False,False,2025-02
+C0231,Aisha Sharma,Male,B.Sc,4.0,Singapore,Data Scientist,Naukri,"AWS, Java, Machine Learning, Python, SQL, Statistics",76,2025-06-22,Shortlisted,True,,False,False,False,2025-06
+C0232,Divya Reddy,Female,B.Tech,3.0,Hyderabad,Data Analyst,Referral,"AWS, Excel, Git, Power BI, SQL, Tableau",69,2025-01-01,Selected,True,27.0,False,False,False,2025-01
+C0233,Kavin Ali,Female,MBA,4.0,Hyderabad,Business Analyst,LinkedIn,"Communication, HTML/CSS, Power BI, Python, Statistics",76,2025-11-17,Selected,True,7.0,False,False,False,2025-11
+C0234,Sneha Rao,Female,MCA,0.0,Coimbatore,Software Developer,Referral,"Java, Python, SQL",64,2025-08-16,Applied,False,,False,False,False,2025-08
+C0235,Rahul Ahmed,Female,B.Tech,2.0,Coimbatore,Data Scientist,Indeed,"HTML/CSS, Java, Machine Learning, Python, Statistics, Tableau",68,2025-02-22,Under Review,False,,False,False,False,2025-02
+C0236,Divya Rao,Female,MBA,4.0,Hyderabad,HR Analyst,LinkedIn,"AWS, Excel, Git",70,2025-10-16,Selected,True,21.0,False,False,False,2025-10
+C0237,Aditya Nair,Male,MBA,0.0,Hyderabad,HR Analyst,Job Fair,"AWS, Excel, Git, Power BI, Python, Tableau",60,2025-11-12,Rejected,False,,False,False,False,2025-11
+C0238,Zoya Rao,Male,M.Tech,0.0,Hyderabad,Business Analyst,Indeed,"AWS, Power BI, Statistics",67,2025-11-27,Rejected,False,,False,False,False,2025-11
+C0239,Nisha Ali,Male,B.Tech,3.0,Mumbai,HR Analyst,LinkedIn,"Communication, HTML/CSS, SQL, Tableau",50,2025-11-07,Rejected,False,,False,False,False,2025-11
+C0240,Aditya Joseph,Male,B.E.,4.0,Kochi,Data Analyst,Company Website,"Excel, HTML/CSS, Java, Power BI, SQL",75,2025-02-06,Rejected,False,,False,False,False,2025-02
+C0241,Vikram Iyer,Female,MCA,4.0,Hyderabad,Business Analyst,Naukri,"AWS, Python, SQL",75,2025-02-07,Applied,False,,False,False,False,2025-02
+C0242,Arjun Reddy,Female,M.Tech,5.0,Pune,Data Analyst,Referral,"Communication, Excel, HTML/CSS, Power BI, Python, SQL",74,2025-11-18,Shortlisted,True,,False,False,False,2025-11
+C0243,Aisha Iyer,Female,B.E.,4.0,Hyderabad,QA Engineer,Referral,"Communication, Power BI, Tableau",75,2025-07-20,Under Review,False,,False,False,False,2025-07
+C0244,Rahul Rao,Female,B.Tech,0.0,Kochi,Data Scientist,Company Website,"Excel, Git, HTML/CSS, Machine Learning, Python, Statistics",42,2025-01-29,Rejected,False,,False,False,False,2025-01
+C0245,Aarav Nair,Male,BCA,2.0,Singapore,Software Developer,Referral,"Excel, Java, Python, Tableau",55,2025-05-13,Rejected,False,,False,False,False,2025-05
+C0246,Divya Kumar,Male,MCA,0.0,Bengaluru,Business Analyst,Indeed,"HTML/CSS, Machine Learning, Statistics",44,2025-10-23,Rejected,False,,False,False,False,2025-10
+C0247,Aisha Joseph,Female,B.E.,2.0,Singapore,QA Engineer,LinkedIn,"Power BI, SQL, Statistics",55,2025-02-22,Applied,False,,False,False,False,2025-02
+C0248,Nisha Ahmed,Male,B.Tech,7.0,Kochi,Software Developer,Indeed,"Communication, Power BI, SQL, Statistics",81,2025-03-18,Selected,True,17.0,False,False,False,2025-03
+C0249,Aisha Ahmed,Female,M.Tech,3.0,Bengaluru,Business Analyst,Referral,"Excel, Power BI, Statistics",74,2025-03-03,Shortlisted,True,,False,False,False,2025-03
+C0250,Kavin Reddy,Male,M.Tech,1.0,Mumbai,Data Scientist,Naukri,"Java, Machine Learning, Python, SQL, Statistics",55,2025-06-09,Rejected,False,,False,False,False,2025-06
+C0251,Nisha Singh,Male,MCA,1.0,Coimbatore,HR Analyst,Referral,"AWS, Excel, HTML/CSS, Power BI, SQL, Statistics",71,2025-10-30,Selected,True,7.0,False,False,False,2025-10
+C0252,Fathima Kumar,Female,M.Tech,2.0,Chennai,HR Analyst,Job Fair,"HTML/CSS, Machine Learning, Power BI, Python, Statistics, Tableau",54,2025-01-01,Interview Scheduled,True,,False,False,False,2025-01
+C0253,Rahul Menon,Male,B.Sc,3.0,Bengaluru,HR Analyst,LinkedIn,"HTML/CSS, Java, Machine Learning, Python, Statistics, Tableau",64,2025-04-29,Rejected,False,,False,False,False,2025-04
+C0254,Rohan Nair,Male,MCA,7.0,Chennai,Data Analyst,Referral,"Excel, HTML/CSS, Java, Power BI, SQL, Tableau",98,2025-03-08,Rejected,False,,False,False,False,2025-03
+C0255,Imran Nair,Male,B.E.,2.0,Bengaluru,Business Analyst,Job Fair,"Excel, HTML/CSS, Python",67,2025-03-11,Selected,True,21.0,False,False,False,2025-03
+C0256,Meera Joseph,Female,MCA,3.0,Singapore,Data Analyst,Job Fair,"Excel, HTML/CSS, Machine Learning, Power BI, SQL, Tableau",73,2025-04-17,Shortlisted,True,,False,False,False,2025-04
+C0257,Meera Reddy,Female,M.Tech,2.0,Singapore,Software Developer,LinkedIn,"Communication, Java, SQL, Statistics",58,2025-12-31,Rejected,False,,False,False,False,2025-12
+C0258,Aarav Kumar,Female,BCA,2.0,Kochi,Data Analyst,Referral,"Excel, HTML/CSS, Machine Learning, Power BI, Python, SQL",78,2025-10-09,Selected,True,10.0,False,False,False,2025-10
+C0259,Arjun Kumar,Female,B.E.,4.0,Pune,Software Developer,Indeed,"AWS, HTML/CSS, Tableau",62,2025-11-19,Selected,True,33.0,False,False,False,2025-11
+C0260,Santhosh Ahmed,Male,MBA,2.0,Kochi,Software Developer,Naukri,"Excel, Git, Machine Learning, Python, SQL",76,2025-02-17,Interview Scheduled,True,,False,False,False,2025-02
+C0261,Rahul Kumar,Female,B.Tech,1.0,Pune,Data Scientist,Company Website,"Excel, Machine Learning, Power BI, Python, Statistics, Tableau",66,2025-03-30,Shortlisted,True,,False,False,False,2025-03
+C0262,Kavin Menon,Female,B.Sc,3.0,Kochi,HR Analyst,Indeed,"Communication, Excel, Power BI, Python, SQL, Tableau",64,2025-10-09,Interview Scheduled,True,,False,False,False,2025-10
+C0263,Vikram Patel,Female,M.Tech,4.0,Chennai,HR Analyst,Job Fair,"AWS, HTML/CSS, Java, Machine Learning, Power BI, Statistics",80,2025-07-03,Interview Scheduled,True,,False,False,False,2025-07
+C0264,Santhosh Iyer,Female,MCA,5.0,Coimbatore,Business Analyst,LinkedIn,"Java, Machine Learning, Statistics",86,2025-05-24,Selected,True,31.0,False,False,False,2025-05
+C0265,Priya Iyer,Male,B.E.,2.0,Coimbatore,Data Analyst,Indeed,"AWS, Communication, Excel, Java, Power BI, SQL",54,2025-01-29,Rejected,False,,False,False,False,2025-01
+C0266,Keerthi Reddy,Female,MBA,3.0,Singapore,HR Analyst,Job Fair,"AWS, Excel, HTML/CSS, Machine Learning, Power BI",74,2025-01-15,Rejected,False,,False,False,False,2025-01
+C0267,Rohan Bose,Female,B.Tech,4.0,Bengaluru,Data Scientist,LinkedIn,"HTML/CSS, Machine Learning, Python, SQL, Statistics",59,2025-11-05,Interview Scheduled,True,,False,False,False,2025-11
+C0268,Rahul Khan,Female,B.Sc,4.0,Hyderabad,Software Developer,Job Fair,"AWS, Excel, SQL",60,2025-06-15,Under Review,False,,False,False,False,2025-06
+C0269,Priya Rao,Male,M.Tech,3.0,Singapore,QA Engineer,Job Fair,"AWS, Git, HTML/CSS, Java, Python, Tableau",66,2025-07-11,Applied,False,,False,False,False,2025-07
+C0270,Meera Rao,Male,BCA,5.0,Singapore,HR Analyst,LinkedIn,"AWS, Communication, Excel, Git, Power BI",64,2025-10-15,Rejected,False,,False,False,False,2025-10
+C0271,Ananya Bose,Male,B.E.,3.0,Chennai,Software Developer,Job Fair,"AWS, Excel, Java, Power BI, SQL, Statistics",71,2025-10-21,Selected,True,25.0,False,False,False,2025-10
+C0272,Vikram Iyer,Female,B.Sc,4.0,Bengaluru,Software Developer,LinkedIn,"Git, Java, Machine Learning, Python",63,2025-06-13,Selected,True,7.0,False,False,False,2025-06
+C0273,Sneha Patel,Male,B.Tech,0.0,Singapore,HR Analyst,Indeed,"Communication, Machine Learning, SQL",61,2025-02-25,Rejected,False,,False,False,False,2025-02
+C0274,Aisha Reddy,Female,BCA,3.0,Singapore,Data Scientist,Referral,"AWS, Git, Machine Learning, Power BI, Python, Statistics",62,2025-02-21,Selected,True,32.0,False,False,False,2025-02
+C0275,Zoya Bose,Male,B.Sc,5.0,Bengaluru,Business Analyst,LinkedIn,"Excel, Git, Java, Python, Statistics, Tableau",76,2025-03-29,Shortlisted,True,,False,False,False,2025-03
+C0276,Sneha Rao,Male,B.Tech,0.0,Pune,HR Analyst,Job Fair,"AWS, Excel, Java, Power BI, Python, SQL",42,2025-03-26,Under Review,False,,False,False,False,2025-03
+C0277,Aarav Ahmed,Female,B.Sc,0.0,Mumbai,HR Analyst,LinkedIn,"AWS, Excel, Git, Machine Learning, SQL, Statistics",58,2025-01-26,Interview Scheduled,True,,False,False,False,2025-01
+C0278,Fathima Joseph,Female,M.Tech,0.0,Kochi,Business Analyst,LinkedIn,"Excel, Git, Python, Tableau",63,2025-01-14,Rejected,False,,False,False,False,2025-01
+C0279,Divya Bose,Male,M.Tech,4.0,Pune,Business Analyst,Referral,"Communication, Excel, Git, Python, Statistics",74,2025-12-05,Interview Scheduled,True,,False,False,False,2025-12
+C0280,Ananya Sharma,Male,B.E.,0.0,Kochi,Business Analyst,LinkedIn,"Communication, Excel, HTML/CSS, Power BI, SQL, Tableau",46,2025-08-14,Shortlisted,True,,False,False,False,2025-08
+C0281,Arjun Ahmed,Female,BCA,2.0,Coimbatore,QA Engineer,Referral,"AWS, Excel, Git, Machine Learning, Power BI, Statistics",65,2025-07-18,Rejected,False,,False,False,False,2025-07
+C0282,Aisha Ahmed,Female,MCA,0.0,Hyderabad,QA Engineer,LinkedIn,"Excel, Git, HTML/CSS, Power BI",68,2025-08-18,Shortlisted,True,,False,False,False,2025-08
+C0283,Arjun Ahmed,Male,BCA,3.0,Coimbatore,HR Analyst,Job Fair,"AWS, Java, Python, Tableau",71,2025-11-18,Under Review,False,,False,False,False,2025-11
+C0284,Ananya Khan,Male,B.Sc,4.0,Mumbai,QA Engineer,Referral,"AWS, Communication, Excel, HTML/CSS, Python, SQL",84,2025-01-07,Selected,True,25.0,False,False,False,2025-01
+C0285,Aditya Patel,Male,B.Sc,5.0,Pune,QA Engineer,Indeed,"AWS, Excel, Git, HTML/CSS, Machine Learning, SQL",81,2025-12-02,Rejected,False,,False,False,False,2025-12
+C0286,Vikram Joseph,Male,BCA,3.0,Singapore,Data Analyst,Company Website,"Excel, Git, Java, Power BI, SQL, Tableau",60,2025-01-26,Rejected,False,,False,False,False,2025-01
+C0287,Sneha Das,Female,MBA,1.0,Bengaluru,HR Analyst,Job Fair,"HTML/CSS, Java, Machine Learning, Tableau",60,2025-04-27,Rejected,False,,False,False,False,2025-04
+C0288,Meera Rao,Male,BCA,1.0,Coimbatore,Software Developer,Job Fair,"AWS, Excel, HTML/CSS, Java, SQL, Statistics",66,2025-07-28,Rejected,False,,False,False,False,2025-07
+C0289,Aisha Bose,Male,M.Tech,2.0,Chennai,Software Developer,LinkedIn,"Machine Learning, Power BI, SQL",59,2025-04-13,Interview Scheduled,True,,False,False,False,2025-04
+C0290,Zoya Ali,Female,B.E.,4.0,Mumbai,HR Analyst,Indeed,"Git, Java, Power BI, Python, SQL, Statistics",62,2025-08-26,Under Review,False,,False,False,False,2025-08
+C0291,Aisha Patel,Female,MCA,2.0,Singapore,Data Scientist,Indeed,"Communication, Machine Learning, Python, SQL, Statistics, Tableau",60,2025-05-13,Rejected,False,,False,False,False,2025-05
+C0292,Priya Das,Female,MBA,7.0,Coimbatore,Software Developer,Company Website,"Excel, Git, Java, Machine Learning, SQL, Statistics",90,2025-05-18,Shortlisted,True,,False,False,False,2025-05
+C0293,Kavin Ali,Male,B.Sc,1.0,Mumbai,Software Developer,Company Website,"Communication, HTML/CSS, Java, Machine Learning, Tableau",57,2025-12-30,Rejected,False,,False,False,False,2025-12
+C0294,Ananya Ali,Female,MCA,2.0,Pune,HR Analyst,Company Website,"AWS, Git, HTML/CSS, Statistics, Tableau",58,2025-01-04,Shortlisted,True,,False,False,False,2025-01
+C0295,Zoya Ahmed,Male,B.Sc,4.0,Singapore,Business Analyst,Naukri,"Excel, HTML/CSS, Power BI, SQL, Statistics",78,2025-05-14,Selected,True,32.0,False,False,False,2025-05
+C0296,Nisha Menon,Male,B.E.,5.0,Chennai,HR Analyst,Company Website,"Communication, Git, HTML/CSS, Power BI, SQL",85,2025-06-01,Selected,True,17.0,False,False,False,2025-06
+C0297,Vikram Rao,Female,B.Sc,6.0,Mumbai,HR Analyst,Naukri,"Excel, Machine Learning, Python, Tableau",85,2025-12-03,Interview Scheduled,True,,False,False,False,2025-12
+C0298,Imran Joseph,Female,B.Sc,1.0,Bengaluru,HR Analyst,LinkedIn,"Communication, Git, Java, Statistics, Tableau",67,2025-04-25,Rejected,False,,False,False,False,2025-04
+C0299,Meera Ahmed,Female,B.Tech,3.0,Bengaluru,Data Scientist,Referral,"Communication, Git, Machine Learning, Python, Statistics",76,2025-04-10,Shortlisted,True,,False,False,False,2025-04
+C0300,Priya Nair,Female,B.E.,3.0,Coimbatore,Software Developer,Indeed,"AWS, Excel, HTML/CSS, Java, Machine Learning, Python",87,2025-10-19,Rejected,False,,False,False,False,2025-10
+C0301,Sneha Ahmed,Male,BCA,0.0,Mumbai,Data Analyst,LinkedIn,"Communication, Excel, Machine Learning, Power BI, Python, SQL",47,2025-03-28,Interview Scheduled,True,,False,False,False,2025-03
+C0302,Aarav Menon,Female,BCA,8.0,Chennai,Data Scientist,LinkedIn,"Java, Machine Learning, Power BI, Python, SQL, Statistics",91,2025-04-13,Rejected,False,,False,False,False,2025-04
+C0303,Aisha Reddy,Male,MBA,0.0,Singapore,Software Developer,Indeed,"AWS, Communication, Excel, Python, Statistics, Tableau",60,2025-02-22,Rejected,False,,False,False,False,2025-02
+C0304,Priya Bose,Male,MBA,4.0,Singapore,Data Scientist,Referral,"HTML/CSS, Java, Machine Learning, Power BI, Python, Statistics",74,2025-12-18,Interview Scheduled,True,,False,False,False,2025-12
+C0305,Priya Sharma,Male,B.E.,0.0,Coimbatore,Data Analyst,Company Website,"AWS, Excel, HTML/CSS, Power BI, SQL, Statistics",44,2025-03-09,Applied,False,,False,False,False,2025-03
+C0306,Aarav Kumar,Female,MBA,0.0,Chennai,HR Analyst,Indeed,"AWS, Git, Python, SQL, Statistics",73,2025-11-24,Shortlisted,True,,False,False,False,2025-11
+C0307,Ananya Menon,Male,BCA,0.0,Pune,Data Scientist,LinkedIn,"Excel, HTML/CSS, Machine Learning, Power BI, Python, Statistics",47,2025-05-10,Applied,False,,False,False,False,2025-05
+C0308,Fathima Iyer,Female,MCA,3.0,Hyderabad,QA Engineer,Indeed,"Git, Python, Tableau",59,2025-02-23,Interview Scheduled,True,,False,False,False,2025-02
+C0309,Fathima Nair,Female,M.Tech,3.0,Coimbatore,Business Analyst,Indeed,"Excel, Machine Learning, Power BI, SQL, Statistics",64,2025-07-29,Rejected,False,,False,False,False,2025-07
+C0310,Nisha Ali,Male,B.Tech,3.0,Bengaluru,Data Analyst,Job Fair,"Excel, Git, Power BI, Python, SQL, Statistics",64,2025-10-21,Rejected,False,,False,False,False,2025-10
+C0311,Sneha Rao,Female,BCA,2.0,Chennai,Business Analyst,LinkedIn,"Git, Java, Tableau",72,2025-03-31,Shortlisted,True,,False,False,False,2025-03
+C0312,Arjun Nair,Male,M.Tech,0.0,Chennai,Data Analyst,LinkedIn,"Excel, HTML/CSS, Java, Machine Learning, Power BI, SQL",58,2025-03-12,Applied,False,,False,False,False,2025-03
+C0313,Rahul Rao,Female,B.Tech,4.0,Pune,Software Developer,Indeed,"Communication, Excel, HTML/CSS, Machine Learning, Python",61,2025-08-22,Under Review,False,,False,False,False,2025-08
+C0314,Rahul Ali,Male,B.Tech,0.0,Pune,Software Developer,Job Fair,"AWS, Communication, Excel, Git, Java, SQL",50,2025-09-05,Rejected,False,,False,False,False,2025-09
+C0315,Harish Singh,Female,BCA,0.0,Kochi,Data Analyst,LinkedIn,"Excel, Git, Java, Power BI, SQL, Statistics",54,2025-05-14,Shortlisted,True,,False,False,False,2025-05
+C0316,Priya Singh,Male,MBA,4.0,Coimbatore,Data Scientist,Referral,"AWS, Excel, Machine Learning, Python, SQL, Statistics",62,2025-12-06,Rejected,False,,False,False,False,2025-12
+C0317,Keerthi Menon,Male,M.Tech,4.0,Hyderabad,Data Scientist,LinkedIn,"Java, Machine Learning, Power BI, Python, Statistics, Tableau",86,2025-09-09,Under Review,False,,False,False,False,2025-09
+C0318,Aarav Sharma,Male,M.Tech,3.0,Coimbatore,Data Scientist,LinkedIn,"Git, HTML/CSS, Java, Machine Learning, Python, Statistics",82,2025-08-16,Rejected,False,,False,False,False,2025-08
+C0319,Aisha Joseph,Female,B.Tech,2.0,Chennai,Data Scientist,Naukri,"HTML/CSS, Java, Machine Learning, Power BI, Python, Statistics",57,2025-11-06,Selected,True,18.0,False,False,False,2025-11
+C0320,Meera Singh,Male,B.Sc,4.0,Kochi,Data Scientist,Company Website,"HTML/CSS, Machine Learning, Power BI, Python, SQL, Statistics",72,2025-07-06,Selected,True,33.0,False,False,False,2025-07
+C0321,Zoya Iyer,Female,B.Tech,2.0,Chennai,HR Analyst,Job Fair,"Communication, HTML/CSS, Python, Tableau",53,2025-09-10,Rejected,False,,False,False,False,2025-09
+C0322,Imran Menon,Female,M.Tech,1.0,Pune,Data Analyst,LinkedIn,"Communication, Excel, HTML/CSS, Power BI, Python, SQL",60,2025-04-08,Applied,False,,False,False,False,2025-04
+C0323,Aditya Menon,Male,B.Tech,3.0,Chennai,Data Scientist,Referral,"AWS, Excel, Git, Machine Learning, Python, Statistics",71,2025-08-10,Shortlisted,True,,False,False,False,2025-08
+C0324,Imran Khan,Female,BCA,0.0,Pune,QA Engineer,Job Fair,"Communication, HTML/CSS, Java, Tableau",78,2025-12-21,Rejected,False,,False,False,False,2025-12
+C0325,Zoya Rao,Male,BCA,0.0,Mumbai,Software Developer,Naukri,"AWS, Git, HTML/CSS, Power BI, Statistics",58,2025-10-08,Applied,False,,False,False,False,2025-10
+C0326,Divya Singh,Male,B.Sc,3.0,Hyderabad,HR Analyst,Job Fair,"HTML/CSS, Java, Python, Statistics",61,2025-11-29,Under Review,False,,False,False,False,2025-11
+C0327,Aditya Patel,Female,MCA,3.0,Pune,QA Engineer,Company Website,"Communication, Git, Python, SQL, Statistics",62,2025-10-01,Applied,False,,False,False,False,2025-10
+C0328,Kavin Khan,Female,B.Tech,2.0,Coimbatore,HR Analyst,Indeed,"Excel, Git, HTML/CSS, SQL, Tableau",80,2025-03-24,Under Review,False,,False,False,False,2025-03
+C0329,Nisha Singh,Male,M.Tech,1.0,Kochi,Business Analyst,LinkedIn,"Communication, Git, HTML/CSS, Statistics",61,2025-12-12,Interview Scheduled,True,,False,False,False,2025-12
+C0330,Vikram Iyer,Male,MBA,0.0,Chennai,HR Analyst,Job Fair,"AWS, Git, HTML/CSS, Java, SQL, Statistics",61,2025-07-18,Shortlisted,True,,False,False,False,2025-07
+C0331,Priya Menon,Female,MBA,1.0,Singapore,Software Developer,Naukri,"HTML/CSS, Machine Learning, Power BI, Tableau",63,2025-10-07,Applied,False,,False,False,False,2025-10
+C0332,Aarav Nair,Male,B.E.,4.0,Bengaluru,Software Developer,Indeed,"AWS, Excel, Git, Statistics, Tableau",70,2025-08-08,Shortlisted,True,,False,False,False,2025-08
+C0333,Fathima Khan,Male,B.E.,3.0,Chennai,HR Analyst,LinkedIn,"AWS, Git, Tableau",70,2025-06-15,Rejected,False,,False,False,False,2025-06
+C0334,Keerthi Singh,Male,M.Tech,4.0,Singapore,Data Analyst,Referral,"Communication, Excel, Power BI, SQL, Statistics",80,2025-04-05,Under Review,False,,False,False,False,2025-04
+C0335,Aarav Sharma,Male,B.Sc,5.0,Coimbatore,Data Analyst,Job Fair,"Excel, HTML/CSS, Java, Power BI, SQL, Tableau",75,2025-12-06,Selected,True,24.0,False,False,False,2025-12
+C0336,Aarav Bose,Male,B.E.,2.0,Coimbatore,Data Scientist,Job Fair,"Communication, HTML/CSS, Machine Learning, Python, Statistics, Tableau",62,2025-12-16,Shortlisted,True,,False,False,False,2025-12
+C0337,Priya Khan,Female,M.Tech,5.0,Kochi,QA Engineer,Referral,"AWS, Java, Python, Statistics",72,2025-06-01,Shortlisted,True,,False,False,False,2025-06
+C0338,Rahul Kumar,Male,B.Tech,1.0,Coimbatore,HR Analyst,Company Website,"Communication, HTML/CSS, Java, Power BI, Python, Statistics",45,2025-04-20,Rejected,False,,False,False,False,2025-04
+C0339,Vikram Ahmed,Male,B.Sc,6.0,Chennai,HR Analyst,LinkedIn,"Power BI, Python, Statistics, Tableau",91,2025-01-28,Shortlisted,True,,False,False,False,2025-01
+C0340,Santhosh Kumar,Female,MBA,4.0,Pune,Data Scientist,Referral,"Git, HTML/CSS, Machine Learning, Python, SQL, Statistics",72,2025-01-09,Shortlisted,True,,False,False,False,2025-01
+C0341,Aditya Joseph,Female,MCA,0.0,Bengaluru,Business Analyst,Indeed,"AWS, Communication, Machine Learning, Python, Tableau",42,2025-12-18,Shortlisted,True,,False,False,False,2025-12
+C0342,Keerthi Joseph,Female,B.E.,5.0,Coimbatore,Data Scientist,LinkedIn,"Excel, Git, Machine Learning, Python, Statistics, Tableau",82,2025-07-20,Interview Scheduled,True,,False,False,False,2025-07
+C0343,Sneha Bose,Female,B.Tech,4.0,Chennai,Data Analyst,Referral,"Excel, Java, Power BI, SQL, Tableau",75,2025-07-21,Selected,True,13.0,False,False,False,2025-07
+C0344,Keerthi Ali,Female,B.E.,2.0,Coimbatore,Software Developer,Company Website,"AWS, Excel, Python, SQL",67,2025-05-10,Shortlisted,True,,False,False,False,2025-05
+C0345,Zoya Sharma,Female,MBA,1.0,Bengaluru,Business Analyst,Indeed,"AWS, Excel, HTML/CSS, Java, Power BI, Python",51,2025-04-12,Under Review,False,,False,False,False,2025-04
+C0346,Sneha Patel,Female,BCA,0.0,Kochi,Business Analyst,Indeed,"AWS, Excel, HTML/CSS, Java, Statistics",56,2025-12-04,Interview Scheduled,True,,False,False,False,2025-12
+C0347,Imran Nair,Male,B.E.,1.0,Coimbatore,Business Analyst,Company Website,"Excel, Git, Java, Machine Learning, Power BI, Tableau",43,2025-11-25,Rejected,False,,False,False,False,2025-11
+C0348,Kavin Reddy,Female,MCA,0.0,Bengaluru,Data Scientist,LinkedIn,"Excel, Machine Learning, Python, Statistics, Tableau",60,2025-11-07,Interview Scheduled,True,,False,False,False,2025-11
+C0349,Santhosh Iyer,Female,B.Tech,3.0,Chennai,HR Analyst,Naukri,"AWS, Communication, HTML/CSS",59,2025-11-20,Applied,False,,False,False,False,2025-11
+C0350,Imran Singh,Female,B.Sc,5.0,Kochi,QA Engineer,Company Website,"AWS, Communication, Excel, Power BI, Tableau",76,2025-03-18,Rejected,False,,False,False,False,2025-03
+C0351,Priya Das,Female,B.Sc,3.0,Chennai,Data Scientist,Company Website,"Excel, Git, Machine Learning, Python, Statistics",68,2025-11-11,Under Review,False,,False,False,False,2025-11
+C0352,Divya Iyer,Female,MBA,2.0,Kochi,HR Analyst,Job Fair,"Machine Learning, Power BI, Python, Tableau",69,2025-01-21,Interview Scheduled,True,,False,False,False,2025-01
+C0353,Ananya Rao,Male,B.E.,5.0,Singapore,HR Analyst,Indeed,"Git, Java, SQL",74,2025-08-21,Shortlisted,True,,False,False,False,2025-08
+C0354,Aditya Bose,Female,B.Sc,4.0,Hyderabad,HR Analyst,Indeed,"AWS, Git, Python, Statistics, Tableau",66,2025-07-13,Under Review,False,,False,False,False,2025-07
+C0355,Nisha Sharma,Male,BCA,6.0,Singapore,QA Engineer,Naukri,"AWS, Excel, Machine Learning, Power BI, SQL, Statistics",75,2025-06-26,Selected,True,12.0,False,False,False,2025-06
+C0356,Rohan Rao,Female,B.E.,1.0,Hyderabad,Software Developer,LinkedIn,"Communication, Git, Power BI",76,2025-11-05,Rejected,False,,False,False,False,2025-11
+C0357,Rahul Das,Female,MBA,4.0,Kochi,Data Scientist,Referral,"Communication, Git, Machine Learning, Python, SQL, Statistics",79,2025-10-30,Selected,True,8.0,False,False,False,2025-10
+C0358,Harish Ahmed,Female,MBA,5.0,Chennai,Software Developer,Job Fair,"Excel, HTML/CSS, Tableau",95,2025-03-17,Rejected,False,,False,False,False,2025-03
+C0359,Sneha Das,Female,MBA,5.0,Mumbai,HR Analyst,Job Fair,"AWS, Communication, Excel, Git, Machine Learning, Power BI",65,2025-04-21,Applied,False,,False,False,False,2025-04
+C0360,Nisha Ahmed,Male,M.Tech,3.0,Hyderabad,QA Engineer,Company Website,"Excel, Git, Java, Machine Learning, Python",63,2025-09-19,Shortlisted,True,,False,False,False,2025-09
+C0361,Zoya Kumar,Female,B.Tech,4.0,Chennai,Software Developer,LinkedIn,"AWS, Excel, HTML/CSS, Machine Learning, Python, Tableau",82,2025-09-16,Rejected,False,,False,False,False,2025-09
+C0362,Harish Ahmed,Male,BCA,3.0,Hyderabad,Data Analyst,Job Fair,"Communication, Excel, Git, HTML/CSS, Power BI, SQL",62,2025-10-04,Rejected,False,,False,False,False,2025-10
+C0363,Vikram Ali,Female,MBA,0.0,Pune,Data Analyst,LinkedIn,"AWS, Excel, Git, Java, Power BI, SQL",49,2025-09-04,Rejected,False,,False,False,False,2025-09
+C0364,Harish Kumar,Male,B.Sc,1.0,Pune,Data Analyst,Indeed,"AWS, Excel, Power BI, Python, SQL, Statistics",57,2025-01-03,Rejected,False,,False,False,False,2025-01
+C0365,Vikram Joseph,Male,B.E.,4.0,Singapore,HR Analyst,Indeed,"AWS, Communication, Git, Tableau",73,2025-02-24,Shortlisted,True,,False,False,False,2025-02
+C0366,Priya Nair,Male,B.Sc,0.0,Mumbai,QA Engineer,Job Fair,"Communication, Git, Machine Learning, Statistics",42,2025-07-23,Applied,False,,False,False,False,2025-07
+C0367,Priya Sharma,Female,B.Sc,4.0,Singapore,Business Analyst,Naukri,"Git, Machine Learning, Power BI, Python",90,2025-07-23,Shortlisted,True,,False,False,False,2025-07
+C0368,Arjun Joseph,Female,BCA,2.0,Singapore,QA Engineer,Naukri,"Communication, Excel, SQL",56,2025-11-11,Rejected,False,,False,False,False,2025-11
+C0369,Aditya Bose,Male,MCA,0.0,Pune,Data Scientist,LinkedIn,"AWS, Java, Machine Learning, Python, SQL, Statistics",61,2025-05-15,Rejected,False,,False,False,False,2025-05
+C0370,Imran Kumar,Female,MBA,5.0,Mumbai,QA Engineer,Company Website,"Excel, Git, Machine Learning",77,2025-11-02,Interview Scheduled,True,,False,False,False,2025-11
+C0371,Nisha Menon,Female,M.Tech,1.0,Mumbai,HR Analyst,LinkedIn,"AWS, Excel, Java, SQL",47,2025-11-03,Applied,False,,False,False,False,2025-11
+C0372,Arjun Bose,Female,B.Tech,2.0,Mumbai,Software Developer,Naukri,"AWS, Communication, Java, Power BI, SQL, Statistics",69,2025-06-30,Shortlisted,True,,False,False,False,2025-06
+C0373,Santhosh Kumar,Male,B.Sc,1.0,Singapore,QA Engineer,Indeed,"AWS, Communication, Machine Learning, Power BI",59,2025-05-22,Rejected,False,,False,False,False,2025-05
+C0374,Imran Ahmed,Male,BCA,3.0,Bengaluru,Software Developer,Referral,"AWS, Java, Python, Statistics, Tableau",72,2025-09-15,Rejected,False,,False,False,False,2025-09
+C0375,Aditya Menon,Female,M.Tech,0.0,Singapore,Software Developer,Job Fair,"AWS, Git, Machine Learning, Python, SQL, Tableau",47,2025-08-23,Rejected,False,,False,False,False,2025-08
+C0376,Meera Sharma,Male,MBA,2.0,Coimbatore,HR Analyst,Naukri,"HTML/CSS, Power BI, SQL, Statistics, Tableau",71,2025-07-31,Shortlisted,True,,False,False,False,2025-07
+C0377,Kavin Ali,Female,MBA,7.0,Singapore,HR Analyst,LinkedIn,"Excel, Git, HTML/CSS, Java, Power BI, Tableau",80,2025-04-02,Applied,False,,False,False,False,2025-04
+C0378,Rahul Khan,Female,MBA,3.0,Coimbatore,Software Developer,Naukri,"AWS, HTML/CSS, Java, Power BI",70,2025-04-16,Rejected,False,,False,False,False,2025-04
+C0379,Rohan Ali,Male,B.Tech,1.0,Kochi,Data Analyst,Company Website,"AWS, Excel, Java, Machine Learning, Power BI, SQL",67,2025-10-05,Under Review,False,,False,False,False,2025-10
+C0380,Keerthi Kumar,Male,B.E.,3.0,Mumbai,Data Scientist,Indeed,"Communication, Machine Learning, Python, SQL, Statistics",72,2025-10-23,Rejected,False,,False,False,False,2025-10
+C0381,Ananya Nair,Male,M.Tech,0.0,Hyderabad,Data Scientist,Referral,"Git, Java, Machine Learning, Python, SQL, Statistics",52,2025-03-03,Rejected,False,,False,False,False,2025-03
+C0382,Divya Patel,Male,M.Tech,2.0,Mumbai,QA Engineer,LinkedIn,"AWS, Java, Machine Learning, Tableau",67,2025-05-15,Rejected,False,,False,False,False,2025-05
+C0383,Santhosh Menon,Female,B.E.,7.0,Pune,Data Scientist,Company Website,"Communication, Excel, Machine Learning, Python, Statistics, Tableau",84,2025-07-10,Rejected,False,,False,False,False,2025-07
+C0384,Aarav Patel,Male,MBA,0.0,Mumbai,Data Analyst,Naukri,"AWS, Communication, Excel, Machine Learning, Power BI, SQL",56,2025-10-12,Shortlisted,True,,False,False,False,2025-10
+C0385,Priya Kumar,Female,B.E.,3.0,Singapore,Data Scientist,Naukri,"AWS, Communication, Machine Learning, Python, SQL, Statistics",67,2025-06-03,Rejected,False,,False,False,False,2025-06
+C0386,Aarav Ahmed,Female,BCA,0.0,Bengaluru,Business Analyst,Referral,"AWS, HTML/CSS, Java, Statistics, Tableau",55,2025-06-21,Selected,True,18.0,False,False,False,2025-06
+C0387,Fathima Khan,Male,M.Tech,0.0,Coimbatore,Business Analyst,Referral,"Git, Java, Statistics, Tableau",60,2025-11-29,Interview Scheduled,True,,False,False,False,2025-11
+C0388,Arjun Sharma,Female,BCA,2.0,Mumbai,Data Analyst,Referral,"Communication, Excel, Git, Java, Power BI, SQL",75,2025-03-16,Selected,True,34.0,False,False,False,2025-03
+C0389,Divya Rao,Male,B.E.,1.0,Singapore,Business Analyst,Indeed,"AWS, Communication, Git, Machine Learning, Tableau",53,2025-05-30,Rejected,False,,False,False,False,2025-05
+C0390,Aditya Sharma,Female,B.E.,3.0,Hyderabad,Data Scientist,Naukri,"Git, Machine Learning, Power BI, Python, Statistics, Tableau",61,2025-03-06,Selected,True,12.0,False,False,False,2025-03
+C0391,Rahul Sharma,Male,BCA,3.0,Chennai,Data Analyst,LinkedIn,"AWS, Excel, Power BI, Python, SQL, Tableau",67,2025-07-23,Interview Scheduled,True,,False,False,False,2025-07
+C0392,Aisha Menon,Male,B.E.,4.0,Coimbatore,Business Analyst,Company Website,"Excel, HTML/CSS, SQL, Statistics",59,2025-08-15,Shortlisted,True,,False,False,False,2025-08
+C0393,Santhosh Das,Male,M.Tech,0.0,Kochi,Business Analyst,Referral,"AWS, Excel, HTML/CSS, Machine Learning, Statistics",53,2025-10-04,Shortlisted,True,,False,False,False,2025-10
+C0394,Imran Reddy,Male,MBA,3.0,Pune,HR Analyst,Referral,"Java, Machine Learning, Power BI, Python, Statistics",77,2025-11-24,Rejected,False,,False,False,False,2025-11
+C0395,Fathima Khan,Male,B.Sc,1.0,Hyderabad,Data Scientist,Indeed,"Java, Machine Learning, Python, Statistics, Tableau",42,2025-01-01,Selected,True,7.0,False,False,False,2025-01
+C0396,Keerthi Ahmed,Male,B.Tech,4.0,Pune,Business Analyst,Naukri,"Java, Power BI, SQL, Statistics",65,2025-11-02,Selected,True,20.0,False,False,False,2025-11
+C0397,Keerthi Khan,Male,B.E.,0.0,Pune,Software Developer,Naukri,"Communication, Power BI, Python, Statistics, Tableau",54,2025-04-23,Selected,True,16.0,False,False,False,2025-04
+C0398,Imran Reddy,Male,B.E.,0.0,Bengaluru,Data Scientist,LinkedIn,"AWS, Git, Machine Learning, Python, Statistics",52,2025-05-29,Shortlisted,True,,False,False,False,2025-05
+C0399,Vikram Patel,Male,B.Sc,0.0,Chennai,Software Developer,LinkedIn,"Excel, Python, Tableau",52,2025-10-01,Interview Scheduled,True,,False,False,False,2025-10
+C0400,Imran Rao,Female,B.Tech,0.0,Coimbatore,HR Analyst,LinkedIn,"Communication, Excel, Java, Machine Learning, Power BI, Tableau",48,2025-01-08,Shortlisted,True,,False,False,False,2025-01
+C0401,Kavin Bose,Male,B.Tech,3.0,Hyderabad,Business Analyst,LinkedIn,"Excel, Machine Learning, Statistics",69,2025-07-20,Under Review,False,,False,False,False,2025-07
+C0402,Ananya Singh,Female,M.Tech,5.0,Chennai,Data Scientist,LinkedIn,"Git, Machine Learning, Power BI, Python, SQL, Statistics",70,2025-05-08,Rejected,False,,False,False,False,2025-05
+C0403,Ananya Reddy,Male,BCA,2.0,Mumbai,Data Scientist,Job Fair,"Git, HTML/CSS, Machine Learning, Python, Statistics",70,2025-03-23,Interview Scheduled,True,,False,False,False,2025-03
+C0404,Aarav Patel,Male,B.Sc,3.0,Coimbatore,HR Analyst,Indeed,"Communication, Java, Power BI, Python",74,2025-01-27,Rejected,False,,False,False,False,2025-01
+C0405,Rahul Nair,Female,B.Tech,0.0,Pune,QA Engineer,Naukri,"AWS, HTML/CSS, Machine Learning",53,2025-01-05,Shortlisted,True,,False,False,False,2025-01
+C0406,Keerthi Khan,Female,B.E.,2.0,Kochi,Software Developer,LinkedIn,"Excel, Git, HTML/CSS, Java, SQL",63,2025-11-13,Selected,True,29.0,False,False,False,2025-11
+C0407,Rahul Reddy,Female,BCA,2.0,Coimbatore,Software Developer,Indeed,"Communication, Java, Machine Learning, Power BI, SQL",64,2025-10-13,Selected,True,30.0,False,False,False,2025-10
+C0408,Imran Reddy,Female,MBA,1.0,Kochi,Data Scientist,Referral,"AWS, Excel, Machine Learning, Power BI, Python, Statistics",72,2025-10-05,Rejected,False,,False,False,False,2025-10
+C0409,Aarav Das,Male,MCA,4.0,Hyderabad,Data Analyst,Referral,"Communication, Excel, Machine Learning, Power BI, SQL, Statistics",85,2025-05-15,Selected,True,35.0,False,False,False,2025-05
+C0410,Meera Nair,Male,B.E.,5.0,Singapore,QA Engineer,Company Website,"Excel, Git, Machine Learning, Power BI, Statistics, Tableau",83,2025-12-04,Rejected,False,,False,False,False,2025-12
+C0411,Aisha Iyer,Female,B.Sc,4.0,Bengaluru,HR Analyst,LinkedIn,"Excel, Git, SQL",65,2025-12-04,Shortlisted,True,,False,False,False,2025-12
+C0412,Nisha Das,Female,B.E.,2.0,Bengaluru,Data Scientist,LinkedIn,"Git, Machine Learning, Python, SQL, Statistics, Tableau",60,2025-11-25,Under Review,False,,False,False,False,2025-11
+C0413,Aisha Joseph,Male,B.E.,3.0,Kochi,Data Analyst,Job Fair,"Excel, Git, Java, Power BI, SQL, Statistics",86,2025-02-10,Selected,True,18.0,False,False,False,2025-02
+C0414,Keerthi Ahmed,Female,B.Tech,5.0,Bengaluru,QA Engineer,Naukri,"Git, Power BI, Python, Statistics",93,2025-02-09,Under Review,False,,False,False,False,2025-02
+C0415,Sneha Bose,Female,MCA,1.0,Coimbatore,Software Developer,Referral,"AWS, HTML/CSS, Java, Machine Learning, Python, Statistics",63,2025-04-02,Applied,False,,False,False,False,2025-04
+C0416,Rohan Singh,Male,M.Tech,1.0,Hyderabad,Software Developer,Referral,"Excel, Git, Java, Machine Learning, Statistics",48,2025-09-16,Shortlisted,True,,False,False,False,2025-09
+C0417,Keerthi Bose,Male,BCA,3.0,Pune,Business Analyst,Naukri,"AWS, Communication, Power BI, Statistics",68,2025-06-15,Rejected,False,,False,False,False,2025-06
+C0418,Harish Patel,Male,BCA,3.0,Kochi,Business Analyst,Job Fair,"AWS, SQL, Tableau",66,2025-01-01,Rejected,False,,False,False,False,2025-01
+C0419,Harish Singh,Female,B.Sc,3.0,Coimbatore,Data Analyst,LinkedIn,"Excel, HTML/CSS, Power BI, SQL, Statistics, Tableau",69,2025-06-11,Applied,False,,False,False,False,2025-06
+C0420,Meera Sharma,Male,B.Tech,4.0,Kochi,Data Analyst,Indeed,"AWS, Excel, Git, Java, Power BI, SQL",65,2025-03-12,Under Review,False,,False,False,False,2025-03
+C0421,Aisha Rao,Male,B.E.,4.0,Bengaluru,QA Engineer,Company Website,"AWS, Machine Learning, Python, Tableau",79,2025-09-05,Rejected,False,,False,False,False,2025-09
+C0422,Aditya Kumar,Male,M.Tech,3.0,Chennai,Data Analyst,Job Fair,"Communication, Excel, HTML/CSS, Power BI, Python, SQL",70,2025-06-21,Rejected,False,,False,False,False,2025-06
+C0423,Imran Khan,Female,B.Tech,2.0,Singapore,QA Engineer,Referral,"Communication, Excel, Power BI, SQL, Statistics",61,2025-03-18,Under Review,False,,False,False,False,2025-03
+C0424,Keerthi Ahmed,Male,BCA,2.0,Mumbai,Software Developer,Naukri,"Java, Machine Learning, Python, SQL",49,2025-03-17,Interview Scheduled,True,,False,False,False,2025-03
+C0425,Aditya Menon,Female,BCA,7.0,Pune,Data Analyst,Naukri,"Excel, HTML/CSS, Machine Learning, Power BI, SQL, Statistics",97,2025-03-08,Rejected,False,,False,False,False,2025-03
+C0426,Sneha Ahmed,Male,MCA,6.0,Coimbatore,QA Engineer,Indeed,"AWS, Git, HTML/CSS, Java, Python, Statistics",91,2025-05-17,Interview Scheduled,True,,False,False,False,2025-05
+C0427,Zoya Joseph,Male,B.E.,1.0,Singapore,Business Analyst,Indeed,"Excel, Java, Tableau",61,2025-12-02,Rejected,False,,False,False,False,2025-12
+C0428,Ananya Rao,Female,B.E.,4.0,Kochi,QA Engineer,LinkedIn,"Excel, Git, Java, Python",64,2025-04-30,Rejected,False,,False,False,False,2025-04
+C0429,Fathima Kumar,Male,MCA,5.0,Hyderabad,Software Developer,Naukri,"Java, Python, Tableau",76,2025-05-28,Selected,True,21.0,False,False,False,2025-05
+C0430,Aditya Das,Female,MBA,6.0,Coimbatore,Software Developer,LinkedIn,"AWS, Excel, Machine Learning, SQL, Statistics",89,2025-09-25,Rejected,False,,False,False,False,2025-09
+C0431,Vikram Menon,Male,B.E.,5.0,Chennai,Business Analyst,Indeed,"Communication, HTML/CSS, Machine Learning, Python, SQL",72,2025-12-23,Rejected,False,,False,False,False,2025-12
+C0432,Zoya Singh,Female,B.Tech,1.0,Mumbai,Data Analyst,Naukri,"Communication, Excel, Power BI, Python, SQL, Statistics",63,2025-11-29,Shortlisted,True,,False,False,False,2025-11
+C0433,Meera Nair,Male,B.E.,1.0,Kochi,Software Developer,Referral,"Power BI, SQL, Statistics",53,2025-12-31,Under Review,False,,False,False,False,2025-12
+C0434,Aisha Menon,Male,MBA,6.0,Hyderabad,Data Scientist,LinkedIn,"Git, Java, Machine Learning, Python, Statistics, Tableau",81,2025-12-17,Interview Scheduled,True,,False,False,False,2025-12
+C0435,Arjun Rao,Male,M.Tech,0.0,Chennai,Data Scientist,Job Fair,"Communication, Excel, Java, Machine Learning, Python, Statistics",42,2025-05-24,Rejected,False,,False,False,False,2025-05
+C0436,Imran Singh,Female,MBA,0.0,Coimbatore,QA Engineer,Indeed,"AWS, Communication, Java, Tableau",66,2025-10-21,Rejected,False,,False,False,False,2025-10
+C0437,Sneha Bose,Female,MBA,1.0,Hyderabad,Software Developer,Company Website,"Excel, HTML/CSS, Statistics, Tableau",83,2025-12-17,Rejected,False,,False,False,False,2025-12
+C0438,Aarav Khan,Male,MCA,5.0,Hyderabad,HR Analyst,Indeed,"Excel, HTML/CSS, Java",98,2025-10-13,Interview Scheduled,True,,False,False,False,2025-10
+C0439,Aarav Khan,Male,BCA,4.0,Mumbai,Data Scientist,Referral,"Excel, HTML/CSS, Machine Learning, Power BI, Python, Statistics",77,2025-11-23,Under Review,False,,False,False,False,2025-11
+C0440,Harish Joseph,Male,MCA,1.0,Coimbatore,QA Engineer,Company Website,"Java, Machine Learning, Python",60,2025-04-29,Selected,True,11.0,False,False,False,2025-04
+C0441,Sneha Khan,Female,MBA,5.0,Singapore,HR Analyst,LinkedIn,"Excel, Git, Machine Learning, Power BI, SQL, Statistics",74,2025-07-18,Under Review,False,,False,False,False,2025-07
+C0442,Rohan Joseph,Male,BCA,0.0,Coimbatore,Business Analyst,Company Website,"AWS, Excel, Machine Learning, Python",59,2025-04-14,Rejected,False,,False,False,False,2025-04
+C0443,Ananya Ali,Male,BCA,1.0,Pune,Software Developer,Naukri,"Communication, HTML/CSS, Java, SQL, Statistics, Tableau",56,2025-11-08,Interview Scheduled,True,,False,False,False,2025-11
+C0444,Aditya Bose,Male,B.E.,3.0,Pune,Data Analyst,Job Fair,"Excel, Git, Power BI, SQL, Statistics, Tableau",72,2025-01-21,Interview Scheduled,True,,False,False,False,2025-01
+C0445,Imran Joseph,Male,BCA,2.0,Hyderabad,Business Analyst,Referral,"Excel, HTML/CSS, Statistics",64,2025-11-10,Under Review,False,,False,False,False,2025-11
+C0446,Aarav Patel,Male,MBA,5.0,Bengaluru,Data Analyst,LinkedIn,"Communication, Excel, HTML/CSS, Java, Power BI, SQL",63,2025-10-27,Rejected,False,,False,False,False,2025-10
+C0447,Imran Menon,Male,MBA,0.0,Coimbatore,QA Engineer,Job Fair,"Excel, Git, Java, Python, Statistics",44,2025-02-16,Selected,True,10.0,False,False,False,2025-02
+C0448,Priya Bose,Male,MCA,3.0,Pune,Data Analyst,Company Website,"Communication, Excel, HTML/CSS, Power BI, SQL, Statistics",54,2025-09-19,Applied,False,,False,False,False,2025-09
+C0449,Meera Rao,Male,M.Tech,1.0,Hyderabad,QA Engineer,LinkedIn,"Communication, HTML/CSS, SQL, Tableau",46,2025-03-16,Under Review,False,,False,False,False,2025-03
+C0450,Imran Ali,Male,MBA,3.0,Hyderabad,Business Analyst,LinkedIn,"AWS, HTML/CSS, SQL, Tableau",65,2025-03-09,Shortlisted,True,,False,False,False,2025-03
+C0451,Sneha Ali,Female,M.Tech,2.0,Chennai,QA Engineer,Company Website,"AWS, Git, Machine Learning, Power BI",81,2025-09-10,Interview Scheduled,True,,False,False,False,2025-09
+C0452,Priya Patel,Female,MCA,1.0,Chennai,QA Engineer,Indeed,"AWS, Git, Power BI, SQL, Statistics",64,2025-10-08,Rejected,False,,False,False,False,2025-10
+C0453,Priya Patel,Male,B.Sc,4.0,Chennai,HR Analyst,LinkedIn,"Communication, Git, Java, Python, SQL",83,2025-01-17,Rejected,False,,False,False,False,2025-01
+C0454,Aditya Joseph,Female,MBA,2.0,Hyderabad,QA Engineer,Job Fair,"Java, Python, SQL, Statistics, Tableau",63,2025-10-24,Rejected,False,,False,False,False,2025-10
+C0455,Harish Ahmed,Female,M.Tech,2.0,Bengaluru,Data Scientist,Indeed,"HTML/CSS, Java, Machine Learning, Python, Statistics, Tableau",68,2025-03-10,Interview Scheduled,True,,False,False,False,2025-03
+C0456,Zoya Joseph,Male,B.E.,5.0,Chennai,HR Analyst,LinkedIn,"AWS, Machine Learning, Tableau",75,2025-11-19,Selected,True,20.0,False,False,False,2025-11
+C0457,Meera Iyer,Female,MCA,1.0,Singapore,Business Analyst,Job Fair,"AWS, Excel, Git, Machine Learning, Statistics, Tableau",60,2025-11-11,Selected,True,14.0,False,False,False,2025-11
+C0458,Rohan Nair,Female,B.Tech,0.0,Kochi,Data Analyst,Company Website,"AWS, Communication, Excel, Git, Power BI, SQL",60,2025-03-02,Under Review,False,,False,False,False,2025-03
+C0459,Keerthi Nair,Female,MBA,2.0,Coimbatore,Data Analyst,Company Website,"Excel, HTML/CSS, Power BI, SQL, Statistics, Tableau",70,2025-05-11,Rejected,False,,False,False,False,2025-05
+C0460,Rohan Bose,Male,MBA,0.0,Singapore,Data Analyst,Indeed,"Excel, Java, Power BI, SQL",50,2025-10-19,Applied,False,,False,False,False,2025-10
+C0461,Imran Khan,Male,M.Tech,4.0,Chennai,Data Scientist,Company Website,"Git, Java, Machine Learning, Python, Statistics",64,2025-09-04,Shortlisted,True,,False,False,False,2025-09
+C0462,Divya Sharma,Female,B.Tech,3.0,Mumbai,HR Analyst,Referral,"HTML/CSS, Java, Power BI, SQL, Statistics",67,2025-12-14,Rejected,False,,False,False,False,2025-12
+C0463,Zoya Sharma,Male,M.Tech,1.0,Chennai,Business Analyst,Indeed,"AWS, Communication, Excel, HTML/CSS",53,2025-07-12,Shortlisted,True,,False,False,False,2025-07
+C0464,Meera Iyer,Male,M.Tech,0.0,Singapore,HR Analyst,Company Website,"Communication, Git, Java, Machine Learning, Power BI, Python",56,2025-05-20,Interview Scheduled,True,,False,False,False,2025-05
+C0465,Fathima Bose,Female,B.Tech,3.0,Singapore,Software Developer,Naukri,"Machine Learning, SQL, Statistics",64,2025-04-14,Rejected,False,,False,False,False,2025-04
+C0466,Kavin Rao,Female,B.Sc,0.0,Kochi,Software Developer,Company Website,"Excel, Git, Java, Python, Statistics",42,2025-09-26,Applied,False,,False,False,False,2025-09
+C0467,Ananya Singh,Male,BCA,3.0,Bengaluru,Data Scientist,LinkedIn,"Java, Machine Learning, Python, SQL, Statistics",75,2025-01-23,Shortlisted,True,,False,False,False,2025-01
+C0468,Imran Menon,Female,MCA,4.0,Mumbai,Data Analyst,Company Website,"AWS, Excel, HTML/CSS, Power BI, SQL, Tableau",94,2025-04-18,Selected,True,31.0,False,False,False,2025-04
+C0469,Keerthi Nair,Male,B.E.,5.0,Hyderabad,Business Analyst,Indeed,"Java, Power BI, Statistics",78,2025-01-08,Rejected,False,,False,False,False,2025-01
+C0470,Keerthi Ali,Female,MBA,1.0,Mumbai,Software Developer,Referral,"AWS, Java, Tableau",65,2025-03-29,Rejected,False,,False,False,False,2025-03
+C0471,Sneha Ahmed,Female,B.Tech,5.0,Kochi,Software Developer,Job Fair,"Communication, Python, SQL",70,2025-01-26,Rejected,False,,False,False,False,2025-01
+C0472,Santhosh Patel,Female,MCA,2.0,Kochi,HR Analyst,Company Website,"Git, Machine Learning, Power BI, Python, Statistics",70,2025-06-09,Applied,False,,False,False,False,2025-06
+C0473,Aditya Patel,Male,BCA,2.0,Bengaluru,HR Analyst,Referral,"Excel, Git, Machine Learning, Power BI, Statistics, Tableau",55,2025-12-17,Shortlisted,True,,False,False,False,2025-12
+C0474,Priya Reddy,Male,BCA,0.0,Kochi,Business Analyst,LinkedIn,"Git, Java, Machine Learning",52,2025-09-01,Under Review,False,,False,False,False,2025-09
+C0475,Meera Singh,Male,MCA,5.0,Hyderabad,QA Engineer,Referral,"Java, Python, Statistics",75,2025-07-27,Rejected,False,,False,False,False,2025-07
+C0476,Kavin Joseph,Male,MCA,0.0,Pune,Data Scientist,LinkedIn,"Communication, Java, Machine Learning, Python, Statistics",57,2025-05-05,Shortlisted,True,,False,False,False,2025-05
+C0477,Ananya Das,Male,MCA,5.0,Singapore,Data Scientist,Referral,"Git, HTML/CSS, Machine Learning, Python, Statistics",85,2025-05-01,Applied,False,,False,False,False,2025-05
+C0478,Rohan Ali,Female,MCA,0.0,Bengaluru,Business Analyst,Naukri,"AWS, Communication, Git, HTML/CSS, Python",56,2025-04-01,Under Review,False,,False,False,False,2025-04
+C0479,Imran Singh,Male,B.E.,4.0,Hyderabad,Data Analyst,Job Fair,"Excel, Git, HTML/CSS, Power BI, SQL",68,2025-11-22,Rejected,False,,False,False,False,2025-11
+C0480,Arjun Das,Female,MCA,1.0,Kochi,Data Scientist,LinkedIn,"AWS, HTML/CSS, Machine Learning, Python, Statistics, Tableau",55,2025-12-15,Interview Scheduled,True,,False,False,False,2025-12
+C0481,Aarav Rao,Male,MCA,2.0,Pune,QA Engineer,Naukri,"Java, SQL, Statistics",55,2025-05-31,Rejected,False,,False,False,False,2025-05
+C0482,Aditya Ahmed,Female,M.Tech,3.0,Mumbai,Data Analyst,Naukri,"AWS, Communication, Excel, HTML/CSS, Power BI, SQL",72,2025-05-01,Applied,False,,False,False,False,2025-05
+C0483,Aarav Sharma,Female,B.E.,3.0,Kochi,HR Analyst,LinkedIn,"AWS, Communication, Excel, Java, Python, Tableau",67,2025-10-12,Interview Scheduled,True,,False,False,False,2025-10
+C0484,Imran Bose,Male,MBA,0.0,Kochi,Software Developer,Company Website,"Communication, Excel, Git",53,2025-03-11,Selected,True,34.0,False,False,False,2025-03
+C0485,Aarav Das,Male,B.E.,5.0,Kochi,QA Engineer,Referral,"Communication, Excel, HTML/CSS, Java, Power BI, Tableau",98,2025-10-10,Under Review,False,,False,False,False,2025-10
+C0486,Ananya Das,Male,B.E.,3.0,Mumbai,HR Analyst,Indeed,"AWS, HTML/CSS, Java, Machine Learning, SQL",64,2025-10-07,Under Review,False,,False,False,False,2025-10
+C0487,Nisha Ali,Female,B.Tech,3.0,Hyderabad,HR Analyst,Company Website,"AWS, Git, Machine Learning, Python, Statistics",79,2025-09-27,Rejected,False,,False,False,False,2025-09
+C0488,Fathima Das,Male,MBA,5.0,Mumbai,HR Analyst,Company Website,"HTML/CSS, Machine Learning, Statistics",79,2025-06-25,Shortlisted,True,,False,False,False,2025-06
+C0489,Santhosh Patel,Female,B.Sc,5.0,Mumbai,Data Scientist,Indeed,"AWS, HTML/CSS, Machine Learning, Python, Statistics, Tableau",77,2025-01-19,Rejected,False,,False,False,False,2025-01
+C0490,Zoya Reddy,Male,B.Sc,4.0,Chennai,HR Analyst,Indeed,"AWS, Python, Statistics, Tableau",77,2025-02-12,Selected,True,11.0,False,False,False,2025-02
+C0491,Vikram Khan,Female,B.Tech,1.0,Bengaluru,Business Analyst,Company Website,"Excel, Git, Java, Machine Learning",53,2025-10-30,Shortlisted,True,,False,False,False,2025-10
+C0492,Aditya Iyer,Male,B.E.,4.0,Chennai,Data Scientist,Indeed,"AWS, Communication, Excel, Machine Learning, Python, Statistics",83,2025-02-13,Shortlisted,True,,False,False,False,2025-02
+C0493,Aisha Patel,Male,MBA,2.0,Hyderabad,HR Analyst,LinkedIn,"Git, Python, Tableau",76,2025-06-26,Interview Scheduled,True,,False,False,False,2025-06
+C0494,Vikram Patel,Male,BCA,3.0,Mumbai,Data Scientist,Referral,"Communication, Git, HTML/CSS, Machine Learning, Python, Statistics",60,2025-09-30,Interview Scheduled,True,,False,False,False,2025-09
+C0495,Sneha Das,Male,B.Sc,1.0,Kochi,Data Analyst,Indeed,"Excel, Java, Power BI, Python, SQL, Statistics",62,2025-06-11,Rejected,False,,False,False,False,2025-06
+C0496,Priya Nair,Female,B.Sc,5.0,Mumbai,Business Analyst,Naukri,"AWS, Git, HTML/CSS, Java, Machine Learning, Power BI",86,2025-05-11,Rejected,False,,False,False,False,2025-05
+C0497,Nisha Rao,Male,B.Tech,4.0,Bengaluru,HR Analyst,LinkedIn,"Git, Java, Machine Learning",60,2025-02-20,Under Review,False,,False,False,False,2025-02
+C0498,Zoya Menon,Female,B.E.,4.0,Chennai,Business Analyst,LinkedIn,"AWS, Git, Power BI",78,2025-02-17,Rejected,False,,False,False,False,2025-02
+C0499,Priya Reddy,Male,B.Tech,3.0,Bengaluru,HR Analyst,Naukri,"AWS, Excel, Git, HTML/CSS, Java, Python",73,2025-03-08,Rejected,False,,False,False,False,2025-03
+C0500,Arjun Reddy,Female,MBA,0.0,Bengaluru,Data Scientist,Company Website,"Git, HTML/CSS, Java, Machine Learning, Python, Statistics",42,2025-05-22,Shortlisted,True,,False,False,False,2025-05

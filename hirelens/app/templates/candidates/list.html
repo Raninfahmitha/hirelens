@@ -1,0 +1,38 @@
+{% extends 'base.html' %}{% from '_macros.html' import badge, track, avatar, meter, pager %}
+{% block title %}Candidates{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Candidates</h1><p>{{ page.total }} {{ 'match' if args else 'in the talent pool' }}</p></div>
+  <a class="btn btn-primary" href="{{ url_for('candidates.create') }}"><i class="bi bi-person-plus"></i> Add candidate</a></div>
+<div class="panel">
+  <form class="filters" method="get">
+    <div class="row g-2 align-items-end">
+      <div class="col-lg-3"><label class="form-label" for="q">Search</label><input class="form-control form-control-sm" id="q" name="q" value="{{ args.q or '' }}" placeholder="Name, email, ID or skill"></div>
+      <div class="col-6 col-lg-2"><label class="form-label" for="job">Applied for</label><select class="form-select form-select-sm" id="job" name="job"><option value="">Any role</option>{% for j in facets.jobs %}<option {{ 'selected' if args.job == j }}>{{ j }}</option>{% endfor %}</select></div>
+      <div class="col-6 col-lg-2"><label class="form-label" for="status">Status</label><select class="form-select form-select-sm" id="status" name="status"><option value="">Any status</option>{% for s in ['Applied','Under Review','Shortlisted','Interview Scheduled','Selected','Rejected'] %}<option {{ 'selected' if args.status == s }}>{{ s }}</option>{% endfor %}</select></div>
+      <div class="col-6 col-lg-2"><label class="form-label" for="skill">Skill</label><select class="form-select form-select-sm" id="skill" name="skill"><option value="">Any skill</option>{% for s in facets.skills %}<option {{ 'selected' if args.skill == s }}>{{ s }}</option>{% endfor %}</select></div>
+      <div class="col-6 col-lg-3"><label class="form-label">Experience (years)</label><div class="input-group input-group-sm"><input class="form-control" name="min_exp" type="number" step="0.5" min="0" placeholder="Min" value="{{ args.min_exp or '' }}" aria-label="Minimum experience"><input class="form-control" name="max_exp" type="number" step="0.5" min="0" placeholder="Max" value="{{ args.max_exp or '' }}" aria-label="Maximum experience"></div></div>
+      <div class="col-6 col-lg-2"><label class="form-label" for="city">City</label><select class="form-select form-select-sm" id="city" name="city"><option value="">Any city</option>{% for c in facets.cities %}<option {{ 'selected' if args.city == c }}>{{ c }}</option>{% endfor %}</select></div>
+      <div class="col-6 col-lg-2"><label class="form-label" for="education">Education</label><select class="form-select form-select-sm" id="education" name="education"><option value="">Any</option>{% for e in educations %}<option {{ 'selected' if args.education == e }}>{{ e }}</option>{% endfor %}</select></div>
+      <div class="col-6 col-lg-2"><label class="form-label" for="source">Source</label><select class="form-select form-select-sm" id="source" name="source"><option value="">Any</option>{% for s in sources %}<option {{ 'selected' if args.source == s }}>{{ s }}</option>{% endfor %}</select></div>
+      <div class="col-6 col-lg-2"><label class="form-label" for="sort">Sort by</label><select class="form-select form-select-sm" id="sort" name="sort">{% for v, l in [('new','Newest'),('name','Name'),('exp','Experience'),('score','Resume score')] %}<option value="{{ v }}" {{ 'selected' if args.sort == v }}>{{ l }}</option>{% endfor %}</select></div>
+      <div class="col-lg-2 d-flex gap-2"><button class="btn btn-primary btn-sm flex-fill" type="submit">Apply</button>{% if args %}<a class="btn btn-outline-secondary btn-sm" href="{{ url_for('candidates.index') }}">Clear</a>{% endif %}</div>
+    </div>
+  </form>
+  <div class="table-responsive"><table class="table table-hover">
+    <thead><tr><th>Candidate</th><th>Applied for</th><th>Stage</th><th class="num">Exp.</th><th>Education</th><th>Resume score</th><th>Top skills</th></tr></thead>
+    <tbody>
+    {% for c in page.items %}{% set a = c.applications[0] if c.applications else None %}
+      <tr>
+        <td><a class="d-flex align-items-center gap-2 text-reset" href="{{ url_for('candidates.detail', cid=c.id) }}">{{ avatar(c.name) }}<span><b class="d-block">{{ c.name }}</b><small class="muted">{{ c.city }} · {{ c.source }}</small></span></a></td>
+        <td>{% if a %}{{ a.job.title }}<small class="d-block muted">{{ a.job.code }}{% if c.applications|length > 1 %} +{{ c.applications|length - 1 }}{% endif %}</small>{% else %}<span class="muted">Not applied</span>{% endif %}</td>
+        <td>{% if a %}{{ badge(a.status) }}<div class="mt-1">{{ track(a.status) }}</div>{% endif %}</td>
+        <td class="num">{{ c.experience_years|round(1) }}</td>
+        <td>{{ c.education }}</td>
+        <td>{{ meter(c.resume_score) }}{{ c.resume_score if c.resume_score is not none else '-' }}</td>
+        <td>{% for s in c.skill_names[:3] %}<span class="chip">{{ s }}</span>{% endfor %}{% if c.skill_names|length > 3 %}<span class="muted small">+{{ c.skill_names|length - 3 }}</span>{% endif %}</td>
+      </tr>
+    {% else %}<tr><td colspan="7" class="empty">No candidates match these filters.</td></tr>{% endfor %}
+    </tbody></table></div>
+  {{ pager(page, 'candidates.index', args) }}
+</div>
+{% endblock %}

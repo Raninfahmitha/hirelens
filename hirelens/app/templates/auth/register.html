@@ -1,0 +1,14 @@
+{% extends 'auth/_layout.html' %}{% from '_macros.html' import csrf %}{% block title %}Create account{% endblock %}
+{% block form %}
+<h1 class="h3 mb-1">Create a recruiter account</h1><p class="muted mb-4">Admin access is granted by an existing administrator.</p>
+<form method="post" novalidate>{{ csrf() }}
+  <div class="mb-3"><label class="form-label" for="name">Full name</label><input class="form-control" id="name" name="name" value="{{ form.get('name', '') }}" required autofocus></div>
+  <div class="mb-3"><label class="form-label" for="email">Work email</label><input class="form-control" id="email" name="email" type="email" value="{{ form.get('email', '') }}" required></div>
+  <div class="row g-3 mb-4">
+    <div class="col-sm-6"><label class="form-label" for="password">Password</label><input class="form-control" id="password" name="password" type="password" autocomplete="new-password" required><div class="form-hint">8+ characters, letters and numbers.</div></div>
+    <div class="col-sm-6"><label class="form-label" for="confirm">Confirm password</label><input class="form-control" id="confirm" name="confirm" type="password" autocomplete="new-password" required></div>
+  </div>
+  <button class="btn btn-primary w-100" type="submit">Create account</button>
+</form>
+<p class="mt-4 mb-0 muted">Already registered? <a href="{{ url_for('auth.login') }}">Sign in</a></p>
+{% endblock %}

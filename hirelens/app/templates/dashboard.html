@@ -1,0 +1,94 @@
+{% extends 'base.html' %}{% from '_macros.html' import badge, meter, avatar, track %}
+{% block title %}Overview{% endblock %}
+{% block content %}
+{% set k = data.kpis %}
+<div class="page-head">
+  <div><h1>Recruitment overview</h1><p><h1>Hiring at a glance</h1>
+<p>
+  A snapshot of your recruitment pipeline —
+  {{ k.total_applications }} applications across
+  {{ k.vacancies }} vacancies, with
+  {{ k.open_vacancies }} currently open.
+</p></p></div>
+  <div class="d-flex gap-2">
+    <a class="btn btn-outline-secondary btn-sm" href="{{ url_for('main.export_applications') }}"><i class="bi bi-download"></i> Export dataset</a>
+    <a class="btn btn-outline-secondary btn-sm" href="{{ url_for('main.analytics_page') }}">Full analytics</a>
+  </div>
+</div>
+
+{% if data.empty %}<div class="panel empty">No applications yet. Add a candidate or run <code>flask seed</code> to load the demo dataset.</div>{% else %}
+<section class="kpis" aria-label="Key metrics">
+  <div class="kpi"><div class="v">{{ k.total_applications }}</div><div class="l">Total applications</div></div>
+  <div class="kpi"><div class="v">{{ k.shortlisting_rate }}<small>%</small></div><div class="l">Shortlisting rate</div></div>
+  <div class="kpi"><div class="v">{{ k.selection_rate }}<small>%</small></div><div class="l">Selection rate</div></div>
+  <div class="kpi"><div class="v">{{ k.rejection_rate }}<small>%</small></div><div class="l">Rejection rate</div></div>
+  <div class="kpi"><div class="v">{{ k.avg_time_to_hire if k.avg_time_to_hire is not none else '-' }}<small>days</small></div><div class="l">Average time-to-hire</div></div>
+  <div class="kpi"><div class="v">{{ k.interview_to_selection }}<small>%</small></div><div class="l">Interview to selection</div></div>
+</section>
+
+<div class="row g-3 mb-3">
+  <div class="col-xl-7">
+    <div class="panel h-100">
+      <div class="panel-head"><h2>Hiring funnel</h2><small>Applications that ever reached each stage</small></div>
+      <div class="funnel">
+        {% for f in data.funnel %}
+        <div class="f-row">
+          <div class="f-label">{{ f.stage }}</div>
+          <div class="f-bar" role="img" aria-label="{{ f.stage }}: {{ f.count }}"><span style="width: {{ [f.pct_of_applied, 9] | max }}%">{{ f.count }}</span></div>
+          <div class="f-step">{% if loop.first %}100% of applicants{% else %}<b>{{ f.step_conversion }}%</b> of previous stage{% endif %}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+  <div class="col-xl-5">
+    <div class="panel h-100">
+      <div class="panel-head"><h2>Monthly applications and hires</h2></div>
+      <div class="panel-body"><div class="chart-box"><canvas id="trend"></canvas></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="row g-3">
+  <div class="col-xl-7">
+    <div class="panel">
+      <div class="panel-head"><h2>Recommended for review</h2><small>Best-matching pending applicants in open vacancies</small></div>
+      <div class="table-responsive"><table class="table table-hover">
+        <thead><tr><th>Candidate</th><th>Vacancy</th><th class="num">Skill match</th><th class="num">Suitability</th><th>Stage</th></tr></thead>
+        <tbody>
+        {% for a in recommended %}
+          <tr>
+            <td><a class="d-flex align-items-center gap-2 text-reset" href="{{ url_for('applications.detail', aid=a.id) }}">{{ avatar(a.candidate.name) }}<span><b class="d-block">{{ a.candidate.name }}</b><small class="muted">{{ a.candidate.experience_years|round(1) }} yrs · {{ a.candidate.city }}</small></span></a></td>
+            <td>{{ a.job.title }}<small class="d-block muted">{{ a.job.code }}</small></td>
+            <td class="num">{{ a.skill_match|round|int }}%</td>
+            <td class="num"><b>{{ a.suitability|round|int }}</b></td>
+            <td>{{ badge(a.status) }}</td>
+          </tr>
+        {% else %}<tr><td colspan="5" class="empty">Nothing pending.</td></tr>{% endfor %}
+        </tbody></table></div>
+    </div>
+  </div>
+  <div class="col-xl-5">
+    <div class="panel">
+      <div class="panel-head"><h2>Latest application updates</h2></div>
+      <div class="panel-body">
+        <ul class="timeline mb-0">
+        {% for h in recent %}
+          <li class="{{ 'final-selected' if h.to_status == 'Selected' }} {{ 'final-rejected' if h.to_status == 'Rejected' }}">
+            <a href="{{ url_for('applications.detail', aid=h.application_id) }}"><b>{{ h.application.candidate.name }}</b></a> moved to {{ badge(h.to_status) }}
+            <div class="when">{{ h.application.job.title }} · {{ h.changed_at|datetime }}</div>
+          </li>
+        {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+{% endif %}
+<script type="application/json" id="data">{{ data|tojson }}</script>
+{% endblock %}
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+<script>HL.trend('trend', HL.data().monthly);</script>
+{% endblock %}

@@ -1,0 +1,62 @@
+{% from '_macros.html' import csrf %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="csrf-token" content="{{ csrf_token() }}">
+  <title>{% block title %}{% endblock %} · HireLens</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314293d'/%3E%3Cpath d='M7 9h18l-6 7v6l-6 3v-9z' fill='%235fc4d0'/%3E%3C/svg%3E">
+</head>
+<body>
+{% set ep = request.endpoint or '' %}
+<div class="shell">
+  <aside class="rail" id="rail">
+    <a class="brand" href="{{ url_for('main.dashboard') }}">
+      <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1f4663"/><path d="M7 9h18l-6 7v6l-6 3v-9z" fill="#5fc4d0"/></svg>HireLens
+    </a>
+    <div class="group">Insights</div>
+    <a class="item {{ 'active' if ep == 'main.dashboard' }}" href="{{ url_for('main.dashboard') }}"><i class="bi bi-grid-1x2"></i>Overview</a>
+    <a class="item {{ 'active' if ep == 'main.analytics_page' }}" href="{{ url_for('main.analytics_page') }}"><i class="bi bi-bar-chart-line"></i>Analytics</a>
+    <div class="group">Recruiting</div>
+    <a class="item {{ 'active' if ep.startswith('candidates.') }}" href="{{ url_for('candidates.index') }}"><i class="bi bi-people"></i>Candidates</a>
+    <a class="item {{ 'active' if ep.startswith('jobs.') }}" href="{{ url_for('jobs.index') }}"><i class="bi bi-briefcase"></i>Vacancies</a>
+    <a class="item {{ 'active' if ep.startswith('applications.') }}" href="{{ url_for('applications.index') }}"><i class="bi bi-kanban"></i>Applications</a>
+    {% if current_user.is_admin %}
+    <div class="group">Administration</div>
+    <a class="item {{ 'active' if ep == 'admin.users' }}" href="{{ url_for('admin.users') }}"><i class="bi bi-person-gear"></i>Users &amp; audit</a>
+    <a class="item {{ 'active' if ep == 'admin.model' }}" href="{{ url_for('admin.model') }}"><i class="bi bi-cpu"></i>Shortlist model</a>
+    {% endif %}
+    <div class="me">
+      <b>{{ current_user.name }}</b><span class="text-capitalize">{{ current_user.role }}</span>
+      <form method="post" action="{{ url_for('auth.logout') }}" class="mt-2">{{ csrf() }}<button type="submit"><i class="bi bi-box-arrow-right"></i> Sign out</button></form>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="btn btn-outline-secondary btn-sm menu-btn" aria-label="Menu"><i class="bi bi-list"></i></button>
+      <form class="search" action="{{ url_for('candidates.index') }}" role="search">
+        <i class="bi bi-search"></i><input class="form-control form-control-sm" name="q" placeholder="Search candidates by name, email or skill" aria-label="Search candidates">
+      </form>
+      <span class="ms-auto d-flex gap-2">
+        <a class="btn btn-outline-secondary btn-sm" href="{{ url_for('jobs.create') }}"><i class="bi bi-plus-lg"></i> Vacancy</a>
+        <a class="btn btn-primary btn-sm" href="{{ url_for('candidates.create') }}"><i class="bi bi-person-plus"></i> Add candidate</a>
+      </span>
+    </header>
+    <div class="toast-stack">
+      {% with msgs = get_flashed_messages(with_categories=true) %}{% for cat, m in msgs %}
+        <div class="alert alert-{{ cat if cat != 'message' else 'info' }} alert-dismissible fade show shadow-sm" role="alert">{{ m }}<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button></div>
+      {% endfor %}{% endwith %}
+    </div>
+    <main class="content">{% block content %}{% endblock %}</main>
+  </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,18 @@
+{% extends 'base.html' %}{% from '_macros.html' import csrf, skill_chips %}{% block title %}Vacancies{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Vacancies</h1><p>{{ jobs|length }} {{ status.lower() if status else '' }} requisitions</p></div>
+  <a class="btn btn-primary" href="{{ url_for('jobs.create') }}"><i class="bi bi-plus-lg"></i> New vacancy</a></div>
+<div class="panel">
+  <div class="filters d-flex gap-2 flex-wrap">
+    {% for v, l in [('', 'All'), ('Open', 'Open'), ('Closed', 'Closed')] %}<a class="btn btn-sm {{ 'btn-primary' if status == v else 'btn-outline-secondary' }}" href="{{ url_for('jobs.index', status=v) }}">{{ l }}</a>{% endfor %}
+  </div>
+  <div class="table-responsive"><table class="table table-hover"><thead><tr><th>Vacancy</th><th>Location</th><th>Required skills</th><th class="num">Min exp.</th><th class="num">Applicants</th><th>Filled</th><th>Status</th></tr></thead><tbody>
+  {% for j in jobs %}<tr onclick="location='{{ url_for('jobs.detail', jid=j.id) }}'" style="cursor:pointer">
+    <td><a href="{{ url_for('jobs.detail', jid=j.id) }}"><b>{{ j.title }}</b></a><small class="d-block muted">{{ j.code }} · {{ j.department }}</small></td>
+    <td>{{ j.location }}</td><td>{{ skill_chips(j.required) }}</td><td class="num">{{ j.min_experience|round(1) }}</td>
+    <td class="num">{{ counts.get(j.id, 0) }}</td>
+    <td style="min-width:130px"><span class="meter"><b style="width: {{ [100 * selected.get(j.id, 0) / j.openings, 100] | min }}%"></b></span>{{ selected.get(j.id, 0) }}/{{ j.openings }}</td>
+    <td><span class="st {{ 'st-selected' if j.status == 'Open' else 'st-applied' }}">{{ j.status }}</span></td></tr>
+  {% else %}<tr><td colspan="7" class="empty">No vacancies.</td></tr>{% endfor %}</tbody></table></div>
+</div>
+{% endblock %}

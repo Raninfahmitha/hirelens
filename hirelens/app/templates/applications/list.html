@@ -1,0 +1,26 @@
+{% extends 'base.html' %}{% from '_macros.html' import badge, track, avatar, pager %}{% block title %}Applications{% endblock %}
+{% block content %}
+<div class="page-head"><div><h1>Application tracking</h1><p>Every candidate-to-vacancy link and where it stands.</p></div></div>
+<div class="d-flex gap-2 flex-wrap mb-3">
+  <a class="btn btn-sm {{ 'btn-primary' if not args.status else 'btn-outline-secondary' }}" href="{{ url_for('applications.index', job=args.job, sort=args.sort) }}">All <b>{{ counts.values()|sum }}</b></a>
+  {% for s in ['Applied','Under Review','Shortlisted','Interview Scheduled','Selected','Rejected'] %}
+    <a class="btn btn-sm {{ 'btn-primary' if args.status == s else 'btn-outline-secondary' }}" href="{{ url_for('applications.index', status=s, job=args.job, sort=args.sort) }}">{{ s }} <b>{{ counts.get(s, 0) }}</b></a>{% endfor %}
+</div>
+<div class="panel">
+  <form class="filters d-flex gap-2 flex-wrap align-items-end" method="get">
+    {% if args.status %}<input type="hidden" name="status" value="{{ args.status }}">{% endif %}
+    <div><label class="form-label" for="job">Vacancy</label><select class="form-select form-select-sm" id="job" name="job" onchange="this.form.submit()"><option value="">All vacancies</option>{% for j in jobs %}<option value="{{ j.id }}" {{ 'selected' if args.job|string == j.id|string }}>{{ j.title }} · {{ j.code }}</option>{% endfor %}</select></div>
+    <div><label class="form-label" for="sort">Sort by</label><select class="form-select form-select-sm" id="sort" name="sort" onchange="this.form.submit()">{% for v, l in [('', 'Last updated'), ('match', 'Suitability'), ('prob', 'Shortlist likelihood')] %}<option value="{{ v }}" {{ 'selected' if (args.sort or '') == v }}>{{ l }}</option>{% endfor %}</select></div>
+  </form>
+  <div class="table-responsive"><table class="table table-hover"><thead><tr><th>Candidate</th><th>Vacancy</th><th>Stage</th><th class="num">Skill match</th><th class="num">Suitability</th><th class="num" title="Model estimate for pending applications">Shortlist likelihood</th><th>Updated</th></tr></thead><tbody>
+  {% for a in page.items %}<tr onclick="location='{{ url_for('applications.detail', aid=a.id) }}'" style="cursor:pointer">
+    <td><a class="d-flex align-items-center gap-2 text-reset" href="{{ url_for('applications.detail', aid=a.id) }}">{{ avatar(a.candidate.name) }}<b>{{ a.candidate.name }}</b></a></td>
+    <td>{{ a.job.title }}<small class="d-block muted">{{ a.job.code }}</small></td>
+    <td>{{ badge(a.status) }}<div class="mt-1">{{ track(a.status) }}</div></td>
+    <td class="num">{{ a.skill_match|round|int }}%</td><td class="num"><b>{{ a.suitability|round|int }}</b></td>
+    <td class="num">{{ (a.shortlist_prob * 100)|round|int ~ '%' if a.shortlist_prob is not none else '-' }}</td>
+    <td>{{ a.updated_at|ago }}</td></tr>
+  {% else %}<tr><td colspan="7" class="empty">No applications match.</td></tr>{% endfor %}</tbody></table></div>
+  {{ pager(page, 'applications.index', args) }}
+</div>
+{% endblock %}

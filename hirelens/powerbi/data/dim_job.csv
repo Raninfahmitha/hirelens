@@ -1,0 +1,13 @@
+JobKey,JobCode,JobTitle,Department,Location,MinExperience,Openings,JobStatus
+1,DA-SI-2025,Data Analyst,Analytics,Singapore,1.0,2,Closed
+2,DA-IN-2025,Data Analyst,Analytics,India (Hybrid),1.0,21,Open
+3,DS-SI-2025,Data Scientist,Analytics,Singapore,2.0,4,Open
+4,DS-IN-2025,Data Scientist,Analytics,India (Hybrid),2.0,8,Closed
+5,SD-SI-2025,Software Developer,Engineering,Singapore,1.0,1,Closed
+6,SD-IN-2025,Software Developer,Engineering,India (Hybrid),1.0,14,Open
+7,QA-SI-2025,QA Engineer,Engineering,Singapore,0.0,2,Closed
+8,QA-IN-2025,QA Engineer,Engineering,India (Hybrid),0.0,10,Open
+9,BA-SI-2025,Business Analyst,Business,Singapore,2.0,4,Open
+10,BA-IN-2025,Business Analyst,Business,India (Hybrid),2.0,14,Open
+11,HR-SI-2025,HR Analyst,People,Singapore,1.0,1,Open
+12,HR-IN-2025,HR Analyst,People,India (Hybrid),1.0,13,Open

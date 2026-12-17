@@ -1,0 +1,37 @@
+{% extends 'base.html' %}{% from '_macros.html' import csrf, badge, track, avatar, verdict, skill_chips %}{% block title %}{{ job.title }}{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>{{ job.title }} <span class="st {{ 'st-selected' if job.status == 'Open' else 'st-applied' }} ms-2 align-middle">{{ job.status }}</span></h1>
+    <p>{{ job.code }} · {{ job.department }} · {{ job.location }} · {{ job.openings }} opening{{ 's' if job.openings != 1 }} · min. {{ job.min_experience|round(1) }} yrs</p></div>
+  <div class="d-flex gap-2">
+    <a class="btn btn-outline-secondary btn-sm" href="{{ url_for('jobs.edit', jid=job.id) }}"><i class="bi bi-pencil"></i> Edit</a>
+    <form method="post" action="{{ url_for('jobs.toggle', jid=job.id) }}" data-confirm="{{ 'Close this vacancy?' if job.status == 'Open' else 'Reopen this vacancy?' }}">{{ csrf() }}
+      <button class="btn btn-outline-secondary btn-sm">{{ 'Close vacancy' if job.status == 'Open' else 'Reopen' }}</button></form>
+    {% if current_user.is_admin %}<form method="post" action="{{ url_for('jobs.delete', jid=job.id) }}" data-confirm="Delete this vacancy and its applications?">{{ csrf() }}<button class="btn btn-outline-danger btn-sm"><i class="bi bi-trash"></i></button></form>{% endif %}
+  </div>
+</div>
+<div class="row g-3 mb-3">
+  <div class="col-lg-8"><div class="panel h-100"><div class="panel-body">
+    <p class="mb-3">{{ job.description or 'No description.' }}</p>
+    <div class="mb-2"><span class="muted me-2">Required</span>{{ skill_chips(job.required, 'ok') }}</div>
+    <div><span class="muted me-2">Preferred</span>{{ skill_chips(job.preferred) }}</div></div></div></div>
+  <div class="col-lg-4"><div class="panel h-100"><div class="panel-body">
+    <div class="d-flex flex-wrap gap-2">{% for s, n in counts.items() %}<a class="text-decoration-none" href="{{ url_for('jobs.detail', jid=job.id, status=s) }}">{{ badge(s) }} <b>{{ n }}</b></a>{% endfor %}</div></div></div></div>
+</div>
+
+{% if pool %}<div class="panel mb-3"><div class="panel-head"><h2>Suggested from the talent pool</h2><small>Strong matches who have not applied to this vacancy</small></div>
+  <div class="table-responsive"><table class="table"><tbody>{% for c, m in pool %}<tr>
+    <td><a class="d-flex align-items-center gap-2 text-reset" href="{{ url_for('candidates.detail', cid=c.id) }}">{{ avatar(c.name) }}<span><b class="d-block">{{ c.name }}</b><small class="muted">{{ c.experience_years|round(1) }} yrs · {{ c.city }}</small></span></a></td>
+    <td class="num">{{ m.skill_match|round|int }}% match</td><td class="num"><b>{{ m.suitability|round|int }}</b></td>
+    <td class="text-end"><form method="post" action="{{ url_for('candidates.apply', cid=c.id) }}">{{ csrf() }}<input type="hidden" name="job_id" value="{{ job.id }}"><button class="btn btn-outline-secondary btn-sm">Add to pipeline</button></form></td></tr>{% endfor %}</tbody></table></div></div>{% endif %}
+
+<div class="panel"><div class="panel-head"><h2>Applicants ranked by suitability</h2><small>{{ rows|length }}{{ ' ' ~ status if status }} applicants{% if status %} · <a href="{{ url_for('jobs.detail', jid=job.id) }}">clear filter</a>{% endif %}</small></div>
+  <div class="table-responsive"><table class="table table-hover"><thead><tr><th class="num">#</th><th>Candidate</th><th>Stage</th><th class="num">Skill match</th><th class="num">Suitability</th><th>Missing skills</th><th>Recommendation</th></tr></thead><tbody>
+  {% for a, m in rows %}<tr>
+    <td class="num muted">{{ loop.index }}</td>
+    <td><a class="d-flex align-items-center gap-2 text-reset" href="{{ url_for('applications.detail', aid=a.id) }}">{{ avatar(a.candidate.name) }}<span><b class="d-block">{{ a.candidate.name }}</b><small class="muted">{{ a.candidate.experience_years|round(1) }} yrs</small></span></a></td>
+    <td>{{ badge(a.status) }}</td><td class="num">{{ m.skill_match|round|int }}%</td><td class="num"><b>{{ m.suitability|round|int }}</b></td>
+    <td>{% for s in m.missing %}<span class="chip {{ 'miss' if s in m.missing_mandatory else 'warn' }}">{{ s }}</span>{% else %}<span class="muted">None</span>{% endfor %}</td>
+    <td>{{ verdict(m) }}</td></tr>
+  {% else %}<tr><td colspan="7" class="empty">No applicants.</td></tr>{% endfor %}</tbody></table></div></div>
+{% endblock %}

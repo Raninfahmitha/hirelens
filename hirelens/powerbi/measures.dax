@@ -1,0 +1,64 @@
+// HireLens - Power BI measures.  Model: see data_model.md.  Load the CSVs from powerbi/data/ (flask export-powerbi).
+
+// ---- Volume
+Total Applications = COUNTROWS ( fact_applications )
+Selected = CALCULATE ( [Total Applications], fact_applications[Status] = "Selected" )
+Rejected = CALCULATE ( [Total Applications], fact_applications[Status] = "Rejected" )
+Active Pipeline =
+    CALCULATE ( [Total Applications],
+        fact_applications[Status] IN { "Applied", "Under Review", "Shortlisted", "Interview Scheduled" } )
+
+// ---- Funnel: counts applications that EVER reached a stage (uses the history table)
+Reached Stage =
+    VAR _stage = SELECTEDVALUE ( dim_stage[Stage] )
+    RETURN CALCULATE (
+        DISTINCTCOUNT ( fact_application_history[ApplicationID] ),
+        fact_application_history[ToStatus] = _stage )
+Shortlisted =
+    CALCULATE ( DISTINCTCOUNT ( fact_application_history[ApplicationID] ),
+        fact_application_history[ToStatus] = "Shortlisted" )
+Interviewed =
+    CALCULATE ( DISTINCTCOUNT ( fact_application_history[ApplicationID] ),
+        fact_application_history[ToStatus] = "Interview Scheduled" )
+
+// ---- Rates
+Shortlisting Rate = DIVIDE ( [Shortlisted], [Total Applications], 0 )
+Selection Rate = DIVIDE ( [Selected], [Total Applications], 0 )
+Rejection Rate = DIVIDE ( [Rejected], [Total Applications], 0 )
+Interview to Selection = DIVIDE ( [Selected], [Interviewed], 0 )
+Stage Conversion =
+    VAR _prev = CALCULATE ( [Reached Stage], FILTER ( ALL ( dim_stage ), dim_stage[Order] = MAX ( dim_stage[Order] ) - 1 ) )
+    RETURN DIVIDE ( [Reached Stage], _prev )
+
+// ---- Time to hire (days from application to selection)
+Avg Time to Hire = CALCULATE ( AVERAGE ( fact_applications[TimeToHireDays] ), fact_applications[Status] = "Selected" )
+Median Time to Hire = CALCULATE ( MEDIAN ( fact_applications[TimeToHireDays] ), fact_applications[Status] = "Selected" )
+P90 Time to Hire = CALCULATE ( PERCENTILE.INC ( fact_applications[TimeToHireDays], 0.9 ), fact_applications[Status] = "Selected" )
+
+// ---- Vacancies
+Vacancies = DISTINCTCOUNT ( dim_job[JobKey] )
+Open Vacancies = CALCULATE ( [Vacancies], dim_job[JobStatus] = "Open" )
+Applications per Vacancy = DIVIDE ( [Total Applications], [Vacancies], 0 )
+Fill Rate = DIVIDE ( [Selected], SUM ( dim_job[Openings] ), 0 )
+
+// ---- Source effectiveness
+Source Selection Rate = [Selection Rate]    // slice by dim_candidate[Source]
+Best Source =
+    MAXX ( TOPN ( 1, VALUES ( dim_candidate[Source] ), [Selection Rate], DESC ), dim_candidate[Source] )
+
+// ---- Candidate quality & matching
+Avg Experience = AVERAGE ( dim_candidate[ExperienceYears] )
+Avg Resume Score = AVERAGE ( dim_candidate[ResumeScore] )
+Avg Skill Match % = AVERAGE ( fact_applications[SkillMatchPct] ) / 100
+Avg Suitability = AVERAGE ( fact_applications[Suitability] )
+
+// ---- Skills demand vs supply
+Candidates With Skill = DISTINCTCOUNT ( bridge_candidate_skill[CandidateKey] )
+Vacancies Requiring Skill = DISTINCTCOUNT ( bridge_job_skill[JobKey] )
+Skill Coverage = DIVIDE ( [Candidates With Skill], DISTINCTCOUNT ( dim_candidate[CandidateKey] ), 0 )
+
+// ---- Time intelligence (mark dim_date[Date] as the date table)
+Applications MoM % =
+    VAR _prev = CALCULATE ( [Total Applications], DATEADD ( dim_date[Date], -1, MONTH ) )
+    RETURN DIVIDE ( [Total Applications] - _prev, _prev )
+Hires YTD = CALCULATE ( [Selected], DATESYTD ( dim_date[Date] ) )
